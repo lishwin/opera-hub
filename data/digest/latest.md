@@ -1,47 +1,42 @@
-📰 歌剧日报 · 2026-11-21
+📰 歌剧日报 · 2026-11-22
 
 ▍今日要闻
-- Ruth Leon recommmends… Paul Taylor Dance Company –  How love sounds ｜ Slipped Disc  https://slippedisc.com/2026/11/ruth-leon-recommmends-how-love-sounds/?utm_source=rss&utm_medium=rss&utm_campaign=ruth-leon-recommmends-how-love-sounds
-- Washington National Opera 2026-27 Review: Nixon in China ｜ OperaWire  https://operawire.com/washington-national-opera-2026-27-review-nixon-in-china/
-- Tage Alter Musik in Herne 2026 Review: Feste Veneziane ｜ OperaWire  https://operawire.com/tage-alter-musik-in-herne-2026-review-feste-veneziane/
-- University of Memphis Opera to Present ‘Le Nozze di Figaro’ ｜ OperaWire  https://operawire.com/university-of-memphis-opera-to-present-le-nozze-di-figaro/
-- Chor Leoni Announces ‘Christmas’ Concert ｜ OperaWire  https://operawire.com/chor-leoni-announces-christmas-concert/
-- LA Opera Announces Social Impact Advisory Council ｜ OperaWire  https://operawire.com/la-opera-announces-social-impact-advisory-council/
-- Opera North Reveals More Information Regarding About Nottingham Tragedy & Cancelations ｜ OperaWire  https://operawire.com/opera-north-reveals-more-information-regarding-victim-of-nottingham-tragedy/
-- Carriage Works Announces 2027 Bay 20 Season ｜ OperaWire  https://operawire.com/carriage-works-announces-2027-bay-20-season/
-- Adam Smith, Jennifer Rowley, Kim Jung-hoon, Oh Mi-sun to Headline Korean National Opera’s ‘Don Carlos’ ｜ OperaWire  https://operawire.com/adam-smith-jennifer-rowley-kim-jung-hoon-oh-mi-sun-to-headline-korean-national-operas-don-carlos/
-- Baritone Anas Séguin Responds to Racist Review in Le Point ｜ OperaWire  https://operawire.com/baritone-anas-seguin-responds-to-racist-review-in-le-point/
-- Salzburg lands Austrian sponsor ｜ Slipped Disc  https://slippedisc.com/2026/11/salzburg-lands-austrian-sponsor/?utm_source=rss&utm_medium=rss&utm_campaign=salzburg-lands-austrian-sponsor
-- Opera North fatality was a delivery driver ｜ Slipped Disc  https://slippedisc.com/2026/11/opera-north-fatality-was-a-delivery-driver/?utm_source=rss&utm_medium=rss&utm_campaign=opera-north-fatality-was-a-delivery-driver
-- Dude tells Yale musicians to play ‘less educated’ ｜ Slipped Disc  https://slippedisc.com/2026/11/dude-tells-yale-musicians-to-play-less-educated/?utm_source=rss&utm_medium=rss&utm_campaign=dude-tells-yale-musicians-to-play-less-educated
-- Opera receives special award for muddling along ｜ Slipped Disc  https://slippedisc.com/2026/11/opera-receives-special-award-for-muddling-along/?utm_source=rss&utm_medium=rss&utm_campaign=opera-receives-special-award-for-muddling-along
+- Canadian Opera Company to Present ‘The Turn of the Screw’ ｜ OperaWire  https://operawire.com/canadian-opera-company-to-present-the-turn-of-the-screw/
+- Opera for Children ｜ Slipped Disc  https://slippedisc.com/2026/11/operavision-67/?utm_source=rss&utm_medium=rss&utm_campaign=operavision-67
+- Lisette Oropesa Leads Metropolitan Opera’s ‘Maria Stuarda’ ｜ OperaWire  https://operawire.com/lisette-oropesa-leads-metropolitan-operas-maria-stuarda/
+- Teatro Real, Lawrence Brownlee, Francesca Zambello, Madison Leonard, Andreas Schager & Louise Alder Lead 2026 International Opera Award Winners ｜ OperaWire  https://operawire.com/teatro-real-lawrence-brownlee-francesca-zambello-madison-leonard-andreas-schager-louise-alder-lead-2026-international-opera-award-winners/
+- Pope stays for rehearsal ｜ Slipped Disc  https://slippedisc.com/2026/11/pope-stays-for-rehearsal/?utm_source=rss&utm_medium=rss&utm_campaign=pope-stays-for-rehearsal
+- ‘We won’t pay for an opera to put on a circus’ ｜ Slipped Disc  https://slippedisc.com/2026/11/we-wont-pay-for-an-opera-to-put-on-a-circus/?utm_source=rss&utm_medium=rss&utm_campaign=we-wont-pay-for-an-opera-to-put-on-a-circus
+- Kent Nagano is 75 ｜ Slipped Disc  https://slippedisc.com/2026/11/kent-nagano-is-75/?utm_source=rss&utm_medium=rss&utm_campaign=kent-nagano-is-75
+- France gives Yannick a rare order ｜ Slipped Disc  https://slippedisc.com/2026/11/france-gives-yannick-a-rare-order/?utm_source=rss&utm_medium=rss&utm_campaign=france-gives-yannick-a-rare-order
+- Sonya Yoncheva, Felicity Lott, Justina Gringyte & Benjamin Bernheim Lead New CD/DVD Releases ｜ OperaWire  https://operawire.com/sonya-yoncheva-felicity-lott-justina-gringyte-benjamin-bernheim-lead-new-cd-dvd-releases/
+- Federico Longhi, Franco Vassallo & Hansung Yoo Headline Oper im Steinbruch’s 2027 Season ｜ OperaWire  https://operawire.com/federico-longhi-franco-vassallo-hansung-yoo-headline-oper-im-steinbruchs-2027-season/
+- Austin Symphony Orchestra to Present the ‘Messiah’ ｜ OperaWire  https://operawire.com/austin-symphony-orchestra-to-present-the-messiah/
+- San Francisco Opera 2026-27 Review: Strauss in Concert ｜ OperaWire  https://operawire.com/san-francisco-opera-2026-27-review-strauss-in-concert/
+- Body and soul ｜ Parterre Box  https://pbx.fm/2d9t
+- Correcting the record ｜ Parterre Box  https://pbx.fm/2d9m
+- Goose-pimply all over ｜ Parterre Box  https://pbx.fm/2d89
 
 ▍排期更新
-- 2026-11-21 伦敦皇家歌剧院：Carmen  https://www.rbo.org.uk/production/carmen-damiano-michieletto
-- 2026-11-21 伦敦皇家歌剧院：Make and Believe: Crafts and Dressing up  https://www.rbo.org.uk/production/make-and-believe
-- 2026-11-21 伦敦皇家歌剧院：Tinsel and Tales: Stories around the Tree  https://www.rbo.org.uk/production/tinsel-and-tales
-- 2026-11-21 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-21/
-- 2026-11-21 维也纳国家歌剧院：Open Adult Ballet Class  https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-11-21/
-- 2026-11-21 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-21/
-- 2026-11-21 米兰斯卡拉歌剧院：Balanchine Bausch Stravinsky (George Balanchine / Pina Bausch)  https://www.teatroallascala.org/en/season/2025-2026/ballet/balanchine-bausch-stravinsky.html
-- 2026-11-21 巴黎歌剧院：Répétition publique : Dans les pas de Gilbert Mayer — École de Danse  https://www.operadeparis.fr/saison-26-27/repetition/repetition-publique-ecole-de-danse-1
-- 2026-11-21 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
-- 2026-11-21 苏黎世歌剧院：Workshop für Familien «Romeo und Julia»  https://www.opernhaus.ch/spielplan/kalendarium/familien-workshop-romeo-und-julia/
-- 2026-11-21 苏黎世歌剧院：Rachmaninow – Die drei Opern  https://www.opernhaus.ch/spielplan/kalendarium/rachmaninov-die-drei-opern/
-- 2026-11-21 芝加哥抒情歌剧院：Don Pasquale  https://www.lyricopera.org/shows/upcoming/2026-27/don-pasquale/
-- 2026-11-21 旧金山歌剧院：The Marriage of Figaro (Wolfgang Amadeus Mozart)  https://www.sfopera.com/operas/the-marriage-of-figaro/
-- 2026-11-21 悉尼歌剧院：Future Classics 2026  https://www.sydneyoperahouse.com/classical-music/future-classics
-- 2026-11-21 悉尼歌剧院：World O World: VOX 25th Anniversary  https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/world-o-world-vox-25th-anniversary
+- 2026-11-22 伦敦皇家歌剧院：Pride of the ROH  https://www.rbo.org.uk/tickets-and-events/pride-of-the-roh-dates
+- 2026-11-22 维也纳国家歌剧院：Ensemble­matinee im Mahler-Saal  https://www.wiener-staatsoper.at/en/calendar/detail/ensemblematinee-im-mahler-saal/2026-11-22/
+- 2026-11-22 维也纳国家歌剧院：Ariadne auf Naxos (Richard Strauss)  https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-11-22/
+- 2026-11-22 米兰斯卡拉歌剧院：Benjamin Bernheim (Recital subscription)  https://www.teatroallascala.org/en/season/2025-2026/concerts/voice-recital/benjamin-bernheim.html
+- 2026-11-22 苏黎世歌剧院：Workshop für Familien «Romeo und Julia»  https://www.opernhaus.ch/spielplan/kalendarium/familien-workshop-romeo-und-julia/
+- 2026-11-22 苏黎世歌剧院：Elektra (Richard Strauss)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
+- 2026-11-22 芝加哥抒情歌剧院：Wagner: Myth & Music  https://www.lyricopera.org/shows/upcoming/2026-27/Wagner-Myth-and-Music/
+- 2026-11-22 旧金山歌剧院：SF Opera Chorus in Concert  https://www.sfopera.com/seasons/san-francisco-opera-chorus-in-concert/
+- 2026-11-22 悉尼歌剧院：Simone Young conducts Götterdämmerung  https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/simone-young-gotterdammerung
+- 2026-11-23 伦敦皇家歌剧院：Recitals at Lunch  https://www.rbo.org.uk/production/recitals-at-lunch
+- 2026-11-23 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
+- 2026-11-23 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-23/
+- 2026-11-23 米兰斯卡拉歌剧院：L'elisir d'amore for children  https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
+- 2026-11-23 米兰斯卡拉歌剧院：Treble Voices Chorus of the Teatro alla Scala Academy  https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/treble-voices-chorus-of-the-teatro-alla-scala-academy-charity-evening.html
+- 2026-11-24 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
 
 ▍艺术家动态
-- 古斯塔沃·杜达梅尔（指挥）
-  · Dude tells Yale musicians to play ‘less educated’  https://slippedisc.com/2026/11/dude-tells-yale-musicians-to-play-less-educated/?utm_source=rss&utm_medium=rss&utm_campaign=dude-tells-yale-musicians-to-play-less-educated
+- 里卡多·穆蒂（指挥）
+  · Pope stays for rehearsal  https://slippedisc.com/2026/11/pope-stays-for-rehearsal/?utm_source=rss&utm_medium=rss&utm_campaign=pope-stays-for-rehearsal
 - 基里尔·别特连科（指挥）
   · Kirill Petrenko / Le Sacre du Printemps (Symphony Concerts B)  https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/kirill-petrenko-le-sacre-du-printemps.html
   · Kirill Petrenko / Le Sacre du Printemps (Symphony Concerts C)  https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/kirill-petrenko-le-sacre-du-printemps.html
@@ -53,26 +48,22 @@
   · Diana Damrau (Recital subscription)  https://www.teatroallascala.org/en/season/2026-2027/concerts/voice-recital/diana-damrau.html
 - 彼得·贝恰拉（歌唱家）
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
+- 德米特里·切尔尼亚科夫（导演）
+  · Goose-pimply all over  https://pbx.fm/2d89
 
 ▍未来 7 天值得关注
-- 2026-11-21 伦敦皇家歌剧院：Carmen  https://www.rbo.org.uk/production/carmen-damiano-michieletto
-- 2026-11-21 伦敦皇家歌剧院：Make and Believe: Crafts and Dressing up  https://www.rbo.org.uk/production/make-and-believe
-- 2026-11-21 伦敦皇家歌剧院：Tinsel and Tales: Stories around the Tree  https://www.rbo.org.uk/production/tinsel-and-tales
-- 2026-11-21 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-21/
-- 2026-11-21 维也纳国家歌剧院：Open Adult Ballet Class  https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-11-21/
-- 2026-11-21 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-21/
-- 2026-11-21 米兰斯卡拉歌剧院：Balanchine Bausch Stravinsky (George Balanchine / Pina Bausch)  https://www.teatroallascala.org/en/season/2025-2026/ballet/balanchine-bausch-stravinsky.html
-- 2026-11-21 巴黎歌剧院：Répétition publique : Dans les pas de Gilbert Mayer — École de Danse  https://www.operadeparis.fr/saison-26-27/repetition/repetition-publique-ecole-de-danse-1
-- 2026-11-21 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
-- 2026-11-21 苏黎世歌剧院：Workshop für Familien «Romeo und Julia»  https://www.opernhaus.ch/spielplan/kalendarium/familien-workshop-romeo-und-julia/
-- 2026-11-21 苏黎世歌剧院：Rachmaninow – Die drei Opern  https://www.opernhaus.ch/spielplan/kalendarium/rachmaninov-die-drei-opern/
-- 2026-11-21 芝加哥抒情歌剧院：Don Pasquale  https://www.lyricopera.org/shows/upcoming/2026-27/don-pasquale/
-- 2026-11-21 旧金山歌剧院：The Marriage of Figaro (Wolfgang Amadeus Mozart)  https://www.sfopera.com/operas/the-marriage-of-figaro/
-- 2026-11-21 悉尼歌剧院：Future Classics 2026  https://www.sydneyoperahouse.com/classical-music/future-classics
-- 2026-11-21 悉尼歌剧院：World O World: VOX 25th Anniversary  https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/world-o-world-vox-25th-anniversary
+- 2026-11-22 伦敦皇家歌剧院：Pride of the ROH  https://www.rbo.org.uk/tickets-and-events/pride-of-the-roh-dates
+- 2026-11-22 维也纳国家歌剧院：Ensemble­matinee im Mahler-Saal  https://www.wiener-staatsoper.at/en/calendar/detail/ensemblematinee-im-mahler-saal/2026-11-22/
+- 2026-11-22 维也纳国家歌剧院：Ariadne auf Naxos (Richard Strauss)  https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-11-22/
+- 2026-11-22 米兰斯卡拉歌剧院：Benjamin Bernheim (Recital subscription)  https://www.teatroallascala.org/en/season/2025-2026/concerts/voice-recital/benjamin-bernheim.html
+- 2026-11-22 苏黎世歌剧院：Workshop für Familien «Romeo und Julia»  https://www.opernhaus.ch/spielplan/kalendarium/familien-workshop-romeo-und-julia/
+- 2026-11-22 苏黎世歌剧院：Elektra (Richard Strauss)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
+- 2026-11-22 芝加哥抒情歌剧院：Wagner: Myth & Music  https://www.lyricopera.org/shows/upcoming/2026-27/Wagner-Myth-and-Music/
+- 2026-11-22 旧金山歌剧院：SF Opera Chorus in Concert  https://www.sfopera.com/seasons/san-francisco-opera-chorus-in-concert/
+- 2026-11-22 悉尼歌剧院：Simone Young conducts Götterdämmerung  https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/simone-young-gotterdammerung
+- 2026-11-23 伦敦皇家歌剧院：Recitals at Lunch  https://www.rbo.org.uk/production/recitals-at-lunch
+- 2026-11-23 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
+- 2026-11-23 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-23/
+- 2026-11-23 米兰斯卡拉歌剧院：L'elisir d'amore for children  https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
+- 2026-11-23 米兰斯卡拉歌剧院：Treble Voices Chorus of the Teatro alla Scala Academy  https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/treble-voices-chorus-of-the-teatro-alla-scala-academy-charity-evening.html
+- 2026-11-24 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan

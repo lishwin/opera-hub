@@ -117,7 +117,7 @@
         "date": "2026-11-16T14:00:31+00:00"
       }
     ],
-    "last_updated": "2026-11-21T07:59:46+00:00"
+    "last_updated": "2026-11-22T07:44:25+00:00"
   },
   {
     "id": "riccardo-muti",
@@ -151,9 +151,15 @@
         "title": "Festival Internazionale di Musica e Arte Sacra Announces 25th Edition",
         "url": "https://operawire.com/festival-internazionale-di-musica-e-arte-sacra-announces-25th-edition/",
         "date": "2026-11-09T06:00:39+00:00"
+      },
+      {
+        "type": "新闻",
+        "title": "Pope stays for rehearsal",
+        "url": "https://slippedisc.com/2026/11/pope-stays-for-rehearsal/?utm_source=rss&utm_medium=rss&utm_campaign=pope-stays-for-rehearsal",
+        "date": "2026-11-21T18:27:16+00:00"
       }
     ],
-    "last_updated": "2026-11-09T07:36:40+00:00"
+    "last_updated": "2026-11-22T07:44:25+00:00"
   },
   {
     "id": "kirill-petrenko",
@@ -183,7 +189,7 @@
         "date": "2027-11-15"
       }
     ],
-    "last_updated": "2026-11-21T07:59:46+00:00"
+    "last_updated": "2026-11-22T07:44:25+00:00"
   },
   {
     "id": "diana-damrau",
@@ -207,7 +213,7 @@
         "date": "2026-10-09T20:54:48+00:00"
       }
     ],
-    "last_updated": "2026-11-21T07:59:46+00:00"
+    "last_updated": "2026-11-22T07:44:25+00:00"
   },
   {
     "id": "piotr-beczala",
@@ -225,7 +231,7 @@
         "date": "2026-09-22T04:00:30+00:00"
       }
     ],
-    "last_updated": "2026-11-21T07:59:46+00:00"
+    "last_updated": "2026-11-22T07:44:25+00:00"
   },
   {
     "id": "antonio-pappano",
@@ -280,5 +286,17 @@
       }
     ],
     "last_updated": "2026-11-13T07:34:15+00:00"
+  },
+  {
+    "id": "dmitri-tcherniakov",
+    "mentions": [
+      {
+        "type": "新闻",
+        "title": "Goose-pimply all over",
+        "url": "https://pbx.fm/2d89",
+        "date": "2026-11-20T14:00:31+00:00"
+      }
+    ],
+    "last_updated": "2026-11-22T07:44:25+00:00"
   }
 ]
