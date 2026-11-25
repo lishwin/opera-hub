@@ -1,22 +1,22 @@
-📰 歌剧日报 · 2026-11-24
+📰 歌剧日报 · 2026-11-25
 
 ▍今日要闻
-- Sky Arts & NOW to Premiere ‘Dangerous Debussy’ Documentary ｜ OperaWire  https://operawire.com/sky-arts-now-to-premiere-dangeroous-debussy-documentary/
-- Q & A: Bass Matt Boehler on Transitioning from Acting to Singing & Rossini’s ‘Petite Messe Solennelle’ ｜ OperaWire  https://operawire.com/q-a-bass-matt-boehler-on-transitioning-from-acting-to-singing-rossinis-petite-messe-solennelle/
-- Carnegie Hall 2026-27 Review: Mezzo-Soprano Rihab Chaieb & Pianist Ammiel Bushakevitz ｜ OperaWire  https://operawire.com/carnegie-hall-2026-27-review-mezzo-soprano-rihab-chaieb-pianist-ammiel-bushakevitz/
-- Which opera? Which director? ｜ Slipped Disc  https://slippedisc.com/2026/11/which-opera-which-director/?utm_source=rss&utm_medium=rss&utm_campaign=which-opera-which-director
-- Glyndebourne Festival 2026 Review: Spark ｜ OperaWire  https://operawire.com/glyndebourne-festival-autumn-2026-review-spark/
-- Royal Ballet & Opera 2026-27 Review: Dark Nights – Elaine Mitchener ｜ OperaWire  https://operawire.com/royal-ballet-opera-2026-27-review-dark-nights-elaine-mitchener/
-- LA Phil’s CEO takes to the stage ｜ Slipped Disc  https://slippedisc.com/2026/11/la-phils-ceo-takes-to-the-stage/?utm_source=rss&utm_medium=rss&utm_campaign=la-phils-ceo-takes-to-the-stage
-- Opera sends audience home amid Nutcracker fiasco ｜ Slipped Disc  https://slippedisc.com/2026/11/opera-sends-audience-home-amid-nutcracker-fiasco/?utm_source=rss&utm_medium=rss&utm_campaign=opera-sends-audience-home-amid-nutcracker-fiasco
-- Paris Opéra is accused of erasing Jewish character ｜ Slipped Disc  https://slippedisc.com/2026/11/paris-opera-is-accused-of-erasing-jewish-character/?utm_source=rss&utm_medium=rss&utm_campaign=paris-opera-is-accused-of-erasing-jewish-character
+- Vienna mourns activist, 98 ｜ Slipped Disc  https://slippedisc.com/2026/11/vienna-mourns-activist-98/?utm_source=rss&utm_medium=rss&utm_campaign=vienna-mourns-activist-98
+- Essential Opera, Opera Mariposa & Others Team Up for ‘Immuno-Inclusivity in Opera’ ｜ OperaWire  https://operawire.com/essential-opera-opera-mariposa-others-team-up-for-immuno-inclusivity-in-opera/
+- Opera Praktikos Named in Theatre Row’s Inaugural Studio Residency ｜ OperaWire  https://operawire.com/opera-praktikos-named-in-theatre-rows-inaugural-studio-residency/
+- Blasted! ｜ Parterre Box  https://pbx.fm/2dbi
+- Mysterious skin ｜ Parterre Box  https://pbx.fm/2dbt
+- Youth Opera Company to Present ‘Brave Little Slate’ ｜ OperaWire  https://operawire.com/youth-opera-company-to-present-brave-little-slate/
+- Bampton Classical Opera to Present ‘Il Matrimonio Segreto’ ｜ OperaWire  https://operawire.com/bampton-classical-opera-to-present-il-matrimonio-segreto/
+- OperaDelaware to Present ‘Amahl and the Night Visitors’ ｜ OperaWire  https://operawire.com/operadelaware-to-present-amahl-and-the-night-visitors/
+- Michelle Mariposa & Minghao Liu Headline Opera Theatre of Saint Louis’s ‘La Cenerentola’ ｜ OperaWire  https://operawire.com/michelle-mariposa-minghao-liu-headline-opera-theatre-of-saint-louiss-la-cenerentola/
+- Hong Kong City Hall to Present ‘La Bohème’ ｜ OperaWire  https://operawire.com/hong-kong-city-hall-to-present-la-boheme/
+- Soprano María Martín Campos Wins Top Prize at Concurso Internacional de Música de les Corts ｜ OperaWire  https://operawire.com/soprano-maria-martin-campos-wins-top-prize-at-concurso-internacional-de-musica-de-les-corts/
+- Cause for Reflection: Capriccio at the Royal Academy of Music ｜ Opera Today  https://operatoday.com/2026/11/cause-for-reflection-capriccio-at-the-royal-academy-of-music/
+- Finn star: I almost quit last year ｜ Slipped Disc  https://slippedisc.com/2026/11/finn-baton-i-almost-quit-last-year/?utm_source=rss&utm_medium=rss&utm_campaign=finn-baton-i-almost-quit-last-year
+- Opera Forge’s Powerful Walküre at Duke’s Hall ｜ Opera Today  https://operatoday.com/2026/11/opera-forges-powerful-walkure-at-dukes-hall/
 
 ▍排期更新
-- 2026-11-24 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
-- 2026-11-24 维也纳国家歌剧院：Madama Butterfly (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/madama-butterfly/2026-11-24/
-- 2026-11-24 巴黎歌剧院：La Clémence de Titus — Wolfgang Amadeus Mozart  https://www.operadeparis.fr/saison-26-27/opera/la-clemence-de-titus
-- 2026-11-24 苏黎世歌剧院：open space stimme  https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/
-- 2026-11-24 芝加哥抒情歌剧院：Don Pasquale  https://www.lyricopera.org/shows/upcoming/2026-27/don-pasquale/
 - 2026-11-25 伦敦皇家歌剧院：Manon  https://www.rbo.org.uk/production/manon-kenneth-macmillan
 - 2026-11-25 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
         
@@ -33,6 +33,17 @@
 - 2026-11-26 苏黎世歌剧院：Alice im Wunderland  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
 - 2026-11-26 苏黎世歌剧院：Elektra (Richard Strauss)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
 - 2026-11-27 伦敦皇家歌剧院：Friends Rehearsals  https://www.rbo.org.uk/production/friends-rehearsals
+- 2026-11-27 伦敦皇家歌剧院：Live at Lunch  https://www.rbo.org.uk/production/live-at-lunch
+- 2026-11-27 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-27/
+- 2026-11-27 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-27/
+- 2026-11-27 巴黎歌剧院：Turandot — Giacomo Puccini  https://www.operadeparis.fr/saison-26-27/opera/turandot
+- 2026-11-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -48,11 +59,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-11-24 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
-- 2026-11-24 维也纳国家歌剧院：Madama Butterfly (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/madama-butterfly/2026-11-24/
-- 2026-11-24 巴黎歌剧院：La Clémence de Titus — Wolfgang Amadeus Mozart  https://www.operadeparis.fr/saison-26-27/opera/la-clemence-de-titus
-- 2026-11-24 苏黎世歌剧院：open space stimme  https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/
-- 2026-11-24 芝加哥抒情歌剧院：Don Pasquale  https://www.lyricopera.org/shows/upcoming/2026-27/don-pasquale/
 - 2026-11-25 伦敦皇家歌剧院：Manon  https://www.rbo.org.uk/production/manon-kenneth-macmillan
 - 2026-11-25 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
         
@@ -69,3 +75,14 @@
 - 2026-11-26 苏黎世歌剧院：Alice im Wunderland  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
 - 2026-11-26 苏黎世歌剧院：Elektra (Richard Strauss)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
 - 2026-11-27 伦敦皇家歌剧院：Friends Rehearsals  https://www.rbo.org.uk/production/friends-rehearsals
+- 2026-11-27 伦敦皇家歌剧院：Live at Lunch  https://www.rbo.org.uk/production/live-at-lunch
+- 2026-11-27 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-27/
+- 2026-11-27 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-27/
+- 2026-11-27 巴黎歌剧院：Turandot — Giacomo Puccini  https://www.operadeparis.fr/saison-26-27/opera/turandot
+- 2026-11-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
