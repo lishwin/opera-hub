@@ -1,32 +1,22 @@
-📰 歌剧日报 · 2026-11-25
+📰 歌剧日报 · 2026-11-26
 
 ▍今日要闻
-- Vienna mourns activist, 98 ｜ Slipped Disc  https://slippedisc.com/2026/11/vienna-mourns-activist-98/?utm_source=rss&utm_medium=rss&utm_campaign=vienna-mourns-activist-98
-- Essential Opera, Opera Mariposa & Others Team Up for ‘Immuno-Inclusivity in Opera’ ｜ OperaWire  https://operawire.com/essential-opera-opera-mariposa-others-team-up-for-immuno-inclusivity-in-opera/
-- Opera Praktikos Named in Theatre Row’s Inaugural Studio Residency ｜ OperaWire  https://operawire.com/opera-praktikos-named-in-theatre-rows-inaugural-studio-residency/
-- Blasted! ｜ Parterre Box  https://pbx.fm/2dbi
-- Mysterious skin ｜ Parterre Box  https://pbx.fm/2dbt
-- Youth Opera Company to Present ‘Brave Little Slate’ ｜ OperaWire  https://operawire.com/youth-opera-company-to-present-brave-little-slate/
-- Bampton Classical Opera to Present ‘Il Matrimonio Segreto’ ｜ OperaWire  https://operawire.com/bampton-classical-opera-to-present-il-matrimonio-segreto/
-- OperaDelaware to Present ‘Amahl and the Night Visitors’ ｜ OperaWire  https://operawire.com/operadelaware-to-present-amahl-and-the-night-visitors/
-- Michelle Mariposa & Minghao Liu Headline Opera Theatre of Saint Louis’s ‘La Cenerentola’ ｜ OperaWire  https://operawire.com/michelle-mariposa-minghao-liu-headline-opera-theatre-of-saint-louiss-la-cenerentola/
-- Hong Kong City Hall to Present ‘La Bohème’ ｜ OperaWire  https://operawire.com/hong-kong-city-hall-to-present-la-boheme/
-- Soprano María Martín Campos Wins Top Prize at Concurso Internacional de Música de les Corts ｜ OperaWire  https://operawire.com/soprano-maria-martin-campos-wins-top-prize-at-concurso-internacional-de-musica-de-les-corts/
-- Cause for Reflection: Capriccio at the Royal Academy of Music ｜ Opera Today  https://operatoday.com/2026/11/cause-for-reflection-capriccio-at-the-royal-academy-of-music/
-- Finn star: I almost quit last year ｜ Slipped Disc  https://slippedisc.com/2026/11/finn-baton-i-almost-quit-last-year/?utm_source=rss&utm_medium=rss&utm_campaign=finn-baton-i-almost-quit-last-year
-- Opera Forge’s Powerful Walküre at Duke’s Hall ｜ Opera Today  https://operatoday.com/2026/11/opera-forges-powerful-walkure-at-dukes-hall/
+- Live Peter Grimes from Helsinki ｜ Slipped Disc  https://slippedisc.com/2026/11/operavision-68/?utm_source=rss&utm_medium=rss&utm_campaign=operavision-68
+- Alexey Zelenkov & Marily Santoro Lead Teatro Comunale di Ferrara’s ‘Macbeth’ ｜ OperaWire  https://operawire.com/alexey-zelenkov-marily-santoro-lead-teatro-comunale-di-ferraras-macbeth/
+- Opéra de Montréal 2026-27 Review: Werther ｜ OperaWire  https://operawire.com/opera-de-montreal-2026-27-review-werther/
+- Aurel Dawidiuk Appointed Principal Guest Conductor of Dresden Philharmonic ｜ OperaWire  https://operawire.com/aurel-dawidiuk-appointed-principal-guest-conductor-of-dresden-philharmonic/
+- Teatro Civico Roberto De Silva di Rho to Present ‘La Bohème’ ｜ OperaWire  https://operawire.com/teatro-civico-roberto-de-silva-di-rho-to-present-la-boheme/
+- Clay Hilley & Aigul Akhmetshina Lead Metropolitan Opera’s HD of ‘Samson et Dalila’ ｜ OperaWire  https://operawire.com/clay-hilley-aigul-akhmetshina-lead-metropolitan-operas-hd-of-samson-et-dalila/
+- Rachel Willis-Sørensen & Clay Hilley Lead Canadian Opera Company’s ‘Ariadne auf Naxos’ ｜ OperaWire  https://operawire.com/rachel-willis-sorensen-clay-hilley-lead-canadian-opera-companys-ariadne-auf-naxos/
+- Khori Dastoor on the Houston Grand Opera & Building the Company’s Legacy ｜ OperaWire  https://operawire.com/khori-dastoor-on-the-houston-grand-opera-building-the-companys-legacy/
+- Carlo Vistoli Suffers Accident During Performance at ‘L’incoronazione di Poppea’ in Berlin ｜ OperaWire  https://operawire.com/carlo-vistoli-suffers-accident-during-performance-at-lincoronazione-di-poppea-in-berlin/
+- Donizetti Opera Festival 2026 Review: Alahor in Granata ｜ OperaWire  https://operawire.com/donizetti-opera-festival-2026-review-alahor-in-granata/
+- Bayerische Staatsoper 2026-27 Review: La Bohème ｜ OperaWire  https://operawire.com/bayerische-staatsoper-2026-27-review-la-boheme/
+- Moravian mishegoss ｜ Parterre Box  https://pbx.fm/2dcu
+- Demon king ｜ Parterre Box  https://pbx.fm/2czy
+- The tenor broke a leg. So the conductor sang ｜ Slipped Disc  https://slippedisc.com/2026/11/the-tenor-broke-a-leg-so-the-conductor-sang/?utm_source=rss&utm_medium=rss&utm_campaign=the-tenor-broke-a-leg-so-the-conductor-sang
 
 ▍排期更新
-- 2026-11-25 伦敦皇家歌剧院：Manon  https://www.rbo.org.uk/production/manon-kenneth-macmillan
-- 2026-11-25 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-25/
-- 2026-11-25 维也纳国家歌剧院：Ariadne auf Naxos (Richard Strauss)  https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-11-25/
-- 2026-11-25 苏黎世歌剧院：open space tanz  https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/
 - 2026-11-26 维也纳国家歌剧院：No Performance  
 - 2026-11-26 巴黎歌剧院：Concert-rencontre du 26 novembre — « A travers nous, les chants demeurent »  https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-26-novembre
 - 2026-11-26 巴黎歌剧院：Toï toï toï : École de danse  https://www.operadeparis.fr/saison-26-27/rencontre/toi-toi-toi-ecole-de-danse
@@ -44,6 +34,10 @@
 - 2026-11-27 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-27/
 - 2026-11-27 巴黎歌剧院：Turandot — Giacomo Puccini  https://www.operadeparis.fr/saison-26-27/opera/turandot
 - 2026-11-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-11-27 芝加哥抒情歌剧院：Don Pasquale  https://www.lyricopera.org/shows/upcoming/2026-27/don-pasquale/
+- 2026-11-27 旧金山歌剧院：The Marriage of Figaro (Wolfgang Amadeus Mozart)  https://www.sfopera.com/operas/the-marriage-of-figaro/
+- 2026-11-28 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
+- 2026-11-28 维也纳国家歌剧院：Chamber Music  https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-11-28/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -59,16 +53,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-11-25 伦敦皇家歌剧院：Manon  https://www.rbo.org.uk/production/manon-kenneth-macmillan
-- 2026-11-25 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-25/
-- 2026-11-25 维也纳国家歌剧院：Ariadne auf Naxos (Richard Strauss)  https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-11-25/
-- 2026-11-25 苏黎世歌剧院：open space tanz  https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/
 - 2026-11-26 维也纳国家歌剧院：No Performance  
 - 2026-11-26 巴黎歌剧院：Concert-rencontre du 26 novembre — « A travers nous, les chants demeurent »  https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-26-novembre
 - 2026-11-26 巴黎歌剧院：Toï toï toï : École de danse  https://www.operadeparis.fr/saison-26-27/rencontre/toi-toi-toi-ecole-de-danse
@@ -86,3 +70,7 @@
 - 2026-11-27 维也纳国家歌剧院：Luisa Miller (Giuseppe Verdi)  https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-27/
 - 2026-11-27 巴黎歌剧院：Turandot — Giacomo Puccini  https://www.operadeparis.fr/saison-26-27/opera/turandot
 - 2026-11-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-11-27 芝加哥抒情歌剧院：Don Pasquale  https://www.lyricopera.org/shows/upcoming/2026-27/don-pasquale/
+- 2026-11-27 旧金山歌剧院：The Marriage of Figaro (Wolfgang Amadeus Mozart)  https://www.sfopera.com/operas/the-marriage-of-figaro/
+- 2026-11-28 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
+- 2026-11-28 维也纳国家歌剧院：Chamber Music  https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-11-28/
