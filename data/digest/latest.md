@@ -1,30 +1,15 @@
-📰 歌剧日报 · 2026-11-28
+📰 歌剧日报 · 2026-11-29
 
 ▍今日要闻
-- Artist of the Week: André Heller-Lopes ｜ OperaWire  https://operawire.com/artist-of-the-week-andre-heller-lopes-2/
-- Olga Pudova, Kathryn Lewek, Rolando Villazón, Morris Robinson, David Portillo Lead Metropolitan Opera’s Holiday Season ‘The Magic Flute’ ｜ OperaWire  https://operawire.com/olga-pudova-kathryn-lewek-rolando-villazon-morris-robinson-david-portillo-lead-metropolitan-operas-holiday-season-the-magic-flute/
-- Anna Netrebko to Star in Hungarian State Opera’s Verdi Gala ｜ OperaWire  https://operawire.com/anna-netrebko-to-star-in-hungarian-state-operas-verdi-gala/
-- Cast Change: Luciano Ganci Replaces Arsen Soghomonyan in Verdi’s ‘Otello’ at Teatro alla Scala ｜ OperaWire  https://operawire.com/cast-change-luciano-ganci-replaces-arsen-soghomonyan-in-verdis-otello-at-teatro-alla-scala/
-- French conductor quits German orchestra ｜ Slipped Disc  https://slippedisc.com/2026/11/french-conductor-quits-german-orchestra/?utm_source=rss&utm_medium=rss&utm_campaign=french-conductor-quits-german-orchestra
-- Anita Rachvelishvili’s Lawsuit Against Metropolitan Opera ‘Amicably Resolved’ ｜ OperaWire  https://operawire.com/anita-rachvelishvilis-lawsuit-against-metropolitan-opera-amicably-resolved/
-- A Blitch in the system ｜ Parterre Box  https://pbx.fm/2ddo
-- Candide yams ｜ Parterre Box  https://pbx.fm/2ddp
-- Just in: Chief conductor walks out on Danes ｜ Slipped Disc  https://slippedisc.com/2026/11/just-in-chief-conductor-walks-out-on-danes/?utm_source=rss&utm_medium=rss&utm_campaign=just-in-chief-conductor-walks-out-on-danes
-- Soprano sacked when pregnant makes a muted return ｜ Slipped Disc  https://slippedisc.com/2026/11/soprano-sacked-when-pregnant-makes-muted-debut/?utm_source=rss&utm_medium=rss&utm_campaign=soprano-sacked-when-pregnant-makes-muted-debut
+- How to Watch Teatro alla Scala’s Opening Night ‘Otello’ Starring Brian Jagde ｜ OperaWire  https://operawire.com/how-to-watch-teatro-alla-scalas-opening-night-otello-starring-brian-jagde/
+- Polish National Opera 2026-27 Review: Salome ｜ OperaWire  https://operawire.com/polish-national-opera-2026-27-review-salome/
+- Staatsoper Unter den Linden Berlin 2026-2027 Review: L’incoronazione di Poppea ｜ OperaWire  https://operawire.com/staatsoper-unter-den-linden-berlin-2026-2027-review-lincoronazione-di-poppea/
+- Royal Northern College of Music Awards Fellowships, Memberships, & Honorary Doctorate ｜ OperaWire  https://operawire.com/royal-northern-college-of-music-awards-fellowships-memberships-honorary-doctorate/
+- Strike Called by Trade Union for Opening Night of Teatro alla Scala ｜ OperaWire  https://operawire.com/strike-called-by-trade-union-for-opening-night-of-teatro-alla-scala/
+- Petrenko treats Israel to 3 major premieres ｜ Slipped Disc  https://slippedisc.com/2026/11/petrenko-treats-israel-to-3-major-premieres/?utm_source=rss&utm_medium=rss&utm_campaign=petrenko-treats-israel-to-3-major-premieres
+- Dear Alma, My conductor b-f is cheating on me ｜ Slipped Disc  https://slippedisc.com/2026/11/dear-alma-my-conducor-b-f-is-cheating-on-me/?utm_source=rss&utm_medium=rss&utm_campaign=dear-alma-my-conducor-b-f-is-cheating-on-me
 
 ▍排期更新
-- 2026-11-28 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
-- 2026-11-28 维也纳国家歌剧院：Chamber Music  https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-11-28/
-- 2026-11-28 维也纳国家歌剧院：Open Adult Ballet Class  https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-11-28/
-- 2026-11-28 维也纳国家歌剧院：Ariadne auf Naxos (Richard Strauss)  https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-11-28/
-- 2026-11-28 巴黎歌剧院：Méditerranée  https://www.operadeparis.fr/saison-26-27/concert-et-recital/mediterranee
-- 2026-11-28 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
-- 2026-11-28 苏黎世歌剧院：Mit Squillo ins Zauberland Oper  https://www.opernhaus.ch/spielplan/kalendarium/ohrwurm-squillo/
-- 2026-11-28 苏黎世歌剧院：Workshop Ballette entdecken «Romeo und Julia»  https://www.opernhaus.ch/spielplan/kalendarium/workshop-ballette-entdecken-romeo-und-julia/
-- 2026-11-28 苏黎世歌剧院：imprO-Opera «Die Welt der Wagner-Opern»  https://www.opernhaus.ch/spielplan/kalendarium/impro-opera-738/
-- 2026-11-28 苏黎世歌剧院：Rachmaninow – Die drei Opern  https://www.opernhaus.ch/spielplan/kalendarium/rachmaninov-die-drei-opern/
-- 2026-11-28 芝加哥抒情歌剧院：Disney's Encanto In Concert Live to Film  https://www.lyricopera.org/shows/upcoming/2026-27/disneys-encanto-in-concert-live-to-film/
-- 2026-11-28 悉尼歌剧院：Nandi: Lord of Rhythm  https://www.sydneyoperahouse.com/classical-music/nandi-lord-rhythm
 - 2026-11-29 伦敦皇家歌剧院：Family Sundays  https://www.rbo.org.uk/production/family-sundays
 - 2026-11-29 伦敦皇家歌剧院：Opera on the Terrace  https://www.opentable.co.uk/r/cicoria-by-angela-hartnett-london
 - 2026-11-29 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
@@ -34,14 +19,24 @@
     
         
             Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-29/
+- 2026-11-29 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-11-29/
+- 2026-11-29 米兰斯卡拉歌剧院：Filarmonica della Scala / Timothy Brock  https://www.filarmonica.it/en/eventi/fotogrammi-2026-brock---teatro-alla-scala-29-novembre-2026
+- 2026-11-29 慕尼黑巴伐利亚国家歌剧院：DIE ZAUBERFLÖTE (Wolfgang Amadeus Mozart)  https://www.staatsoper.de/stuecke/die-zauberfloete/2026-11-29-1700-16150
+- 2026-11-29 慕尼黑巴伐利亚国家歌剧院：Ballett extra: Nosferatu – Eine Symphonie des Grauens (Friedrich Wilhelm Murnau, 1922)  https://www.staatsoper.de/stuecke/ballett-extra/2026-11-29-1800-16685
+- 2026-11-29 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-11-29 苏黎世歌剧院：imprO-Opera «Die Welt der Wagner-Opern»  https://www.opernhaus.ch/spielplan/kalendarium/impro-opera-738/
+- 2026-11-29 苏黎世歌剧院：Das Rheingold (Richard Wagner Opernhaustag)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
+- 2026-11-29 芝加哥抒情歌剧院：Disney's Encanto In Concert Live to Film  https://www.lyricopera.org/shows/upcoming/2026-27/disneys-encanto-in-concert-live-to-film/
+- 2026-11-29 旧金山歌剧院：The Marriage of Figaro (Wolfgang Amadeus Mozart)  https://www.sfopera.com/operas/the-marriage-of-figaro/
+- 2026-11-29 悉尼歌剧院：Yasamin Shahhosseini  https://www.sydneyoperahouse.com/utzon-music-2026/yasamin-shahhosseini
+- 2026-11-29 悉尼歌剧院：Hamed Sadeghi  https://www.sydneyoperahouse.com/utzon-music-2026/hamed-sadeghi
+- 2026-11-30 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
   · Kirill Petrenko / Le Sacre du Printemps (Symphony Concerts B)  https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/kirill-petrenko-le-sacre-du-printemps.html
   · Kirill Petrenko / Le Sacre du Printemps (Symphony Concerts C)  https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/kirill-petrenko-le-sacre-du-printemps.html
   · Kirill Petrenko / Berliner Philharmoniker (Guest orchestras subscritpion)  https://www.teatroallascala.org/en/season/2026-2027/concerts/guest-orchestras/berliner-philharmoniker-kirill-petrenko.html
-- 安娜·奈瑞贝科（歌唱家）
-  · Anna Netrebko to Star in Hungarian State Opera’s Verdi Gala  https://operawire.com/anna-netrebko-to-star-in-hungarian-state-operas-verdi-gala/
 - 乔纳斯·考夫曼（歌唱家）
   · Recital Jonas Kaufmann  https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-01-26/
 - 迪安娜·达姆娆（歌唱家）
@@ -51,18 +46,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-11-28 伦敦皇家歌剧院：Visionaries: Robbins and MacMillan  https://www.rbo.org.uk/production/visionaries-robbins-and-macmillan
-- 2026-11-28 维也纳国家歌剧院：Chamber Music  https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-11-28/
-- 2026-11-28 维也纳国家歌剧院：Open Adult Ballet Class  https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-11-28/
-- 2026-11-28 维也纳国家歌剧院：Ariadne auf Naxos (Richard Strauss)  https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-11-28/
-- 2026-11-28 巴黎歌剧院：Méditerranée  https://www.operadeparis.fr/saison-26-27/concert-et-recital/mediterranee
-- 2026-11-28 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
-- 2026-11-28 苏黎世歌剧院：Mit Squillo ins Zauberland Oper  https://www.opernhaus.ch/spielplan/kalendarium/ohrwurm-squillo/
-- 2026-11-28 苏黎世歌剧院：Workshop Ballette entdecken «Romeo und Julia»  https://www.opernhaus.ch/spielplan/kalendarium/workshop-ballette-entdecken-romeo-und-julia/
-- 2026-11-28 苏黎世歌剧院：imprO-Opera «Die Welt der Wagner-Opern»  https://www.opernhaus.ch/spielplan/kalendarium/impro-opera-738/
-- 2026-11-28 苏黎世歌剧院：Rachmaninow – Die drei Opern  https://www.opernhaus.ch/spielplan/kalendarium/rachmaninov-die-drei-opern/
-- 2026-11-28 芝加哥抒情歌剧院：Disney's Encanto In Concert Live to Film  https://www.lyricopera.org/shows/upcoming/2026-27/disneys-encanto-in-concert-live-to-film/
-- 2026-11-28 悉尼歌剧院：Nandi: Lord of Rhythm  https://www.sydneyoperahouse.com/classical-music/nandi-lord-rhythm
 - 2026-11-29 伦敦皇家歌剧院：Family Sundays  https://www.rbo.org.uk/production/family-sundays
 - 2026-11-29 伦敦皇家歌剧院：Opera on the Terrace  https://www.opentable.co.uk/r/cicoria-by-angela-hartnett-london
 - 2026-11-29 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
@@ -72,3 +55,15 @@
     
         
             Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-11-29/
+- 2026-11-29 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-11-29/
+- 2026-11-29 米兰斯卡拉歌剧院：Filarmonica della Scala / Timothy Brock  https://www.filarmonica.it/en/eventi/fotogrammi-2026-brock---teatro-alla-scala-29-novembre-2026
+- 2026-11-29 慕尼黑巴伐利亚国家歌剧院：DIE ZAUBERFLÖTE (Wolfgang Amadeus Mozart)  https://www.staatsoper.de/stuecke/die-zauberfloete/2026-11-29-1700-16150
+- 2026-11-29 慕尼黑巴伐利亚国家歌剧院：Ballett extra: Nosferatu – Eine Symphonie des Grauens (Friedrich Wilhelm Murnau, 1922)  https://www.staatsoper.de/stuecke/ballett-extra/2026-11-29-1800-16685
+- 2026-11-29 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-11-29 苏黎世歌剧院：imprO-Opera «Die Welt der Wagner-Opern»  https://www.opernhaus.ch/spielplan/kalendarium/impro-opera-738/
+- 2026-11-29 苏黎世歌剧院：Das Rheingold (Richard Wagner Opernhaustag)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
+- 2026-11-29 芝加哥抒情歌剧院：Disney's Encanto In Concert Live to Film  https://www.lyricopera.org/shows/upcoming/2026-27/disneys-encanto-in-concert-live-to-film/
+- 2026-11-29 旧金山歌剧院：The Marriage of Figaro (Wolfgang Amadeus Mozart)  https://www.sfopera.com/operas/the-marriage-of-figaro/
+- 2026-11-29 悉尼歌剧院：Yasamin Shahhosseini  https://www.sydneyoperahouse.com/utzon-music-2026/yasamin-shahhosseini
+- 2026-11-29 悉尼歌剧院：Hamed Sadeghi  https://www.sydneyoperahouse.com/utzon-music-2026/hamed-sadeghi
+- 2026-11-30 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
