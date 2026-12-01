@@ -123,7 +123,7 @@
         "date": "2026-11-16T14:00:31+00:00"
       }
     ],
-    "last_updated": "2026-11-30T09:24:54+00:00"
+    "last_updated": "2026-12-01T17:02:18+00:00"
   },
   {
     "id": "riccardo-muti",
@@ -201,7 +201,7 @@
         "date": "2026-11-28T18:22:27+00:00"
       }
     ],
-    "last_updated": "2026-11-29T08:15:25+00:00"
+    "last_updated": "2026-12-01T17:02:18+00:00"
   },
   {
     "id": "diana-damrau",
@@ -225,7 +225,7 @@
         "date": "2026-10-09T20:54:48+00:00"
       }
     ],
-    "last_updated": "2026-11-30T09:24:54+00:00"
+    "last_updated": "2026-12-01T17:02:18+00:00"
   },
   {
     "id": "piotr-beczala",
@@ -249,7 +249,7 @@
         "date": "2026-11-27T07:00:03+00:00"
       }
     ],
-    "last_updated": "2026-11-30T09:24:54+00:00"
+    "last_updated": "2026-12-01T17:02:18+00:00"
   },
   {
     "id": "antonio-pappano",
@@ -313,9 +313,45 @@
         "title": "Anna Netrebko to Star in Hungarian State Opera’s Verdi Gala",
         "url": "https://operawire.com/anna-netrebko-to-star-in-hungarian-state-operas-verdi-gala/",
         "date": "2026-11-27T22:19:55+00:00"
+      },
+      {
+        "type": "新闻",
+        "title": "Teatro Real de Madrid 2026-27 Review: Duke Bluebeard’s Castle",
+        "url": "https://operawire.com/teatro-real-de-madrid-2026-27-review-duke-bluebeards-castle/",
+        "date": "2026-12-01T15:07:13+00:00"
+      },
+      {
+        "type": "演出",
+        "title": "Turandot (Giacomo Puccini)",
+        "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-10/",
+        "date": "2027-02-10"
+      },
+      {
+        "type": "演出",
+        "title": "Turandot (Giacomo Puccini)",
+        "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-14/",
+        "date": "2027-02-14"
+      },
+      {
+        "type": "演出",
+        "title": "Turandot (Giacomo Puccini)",
+        "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-17/",
+        "date": "2027-02-17"
+      },
+      {
+        "type": "演出",
+        "title": "Turandot (Giacomo Puccini)",
+        "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-20/",
+        "date": "2027-02-20"
+      },
+      {
+        "type": "演出",
+        "title": "Turandot (Giacomo Puccini)",
+        "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-23/",
+        "date": "2027-02-23"
       }
     ],
-    "last_updated": "2026-11-28T08:41:54+00:00"
+    "last_updated": "2026-12-01T17:02:18+00:00"
   },
   {
     "id": "dmitri-tcherniakov",

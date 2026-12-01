@@ -1,161 +1,124 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T09:24:54+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T17:02:18+00:00",
   "news": [
     {
       "source": "OperaWire",
-      "title": "Canadian Actors’ Equity Association to File Grievance Against Calgary Opera After Firing Gabriel Sanchez-Ortega",
-      "url": "https://operawire.com/canadian-actors-equity-association-to-file-grievance-against-calgary-opera-after-firing-gabriel-sanchez-ortega/",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Q & A: Eleonora Buratto on the Teatro alla Scala’s Opening Night & Singing Desdemona in Verdi’s ‘Otello’",
-      "url": "https://operawire.com/q-a-eleonora-buratto-on-the-teatro-alla-scalas-opening-night-singing-desdemona-in-verdis-otello/",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Janáček Brno Festival 2026 Review: Katya Kabanova",
-      "url": "https://operawire.com/janacek-brno-festival-2026-review-katya-kabanova/",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Glenn Gould Foundation & CBC Partner to Broadcast ‘Elton John: The Glenn Gould Prize’",
-      "url": "https://operawire.com/glenn-gould-foundation-cbc-partner-to-broadcast-elton-john-the-glenn-gould-prize/",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Michael Spyres, Jake Arditti, Anna Prohaska, Key’mon Winkfield Murrah, Jeanine De Bique & Samuel Mataele Lead 2027 Bayreuth Baroque Opera Festival",
-      "url": "https://operawire.com/michael-spyres-jake-arditti-anna-prohaska-keymon-winkfield-murrah-jeanine-de-bique-samuel-mataele-lead-2027-bayreuth-baroque-opera-festival/",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "OperaWire",
-      "title": "San Francisco Opera Guild Presents a New Holiday Opera & Family Celebration",
-      "url": "https://operawire.com/san-francisco-opera-guild-presents-a-new-holiday-opera-family-celebration/",
-      "date": "2026-11-30"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Sean Panikkar to Perform in Metropolitan Opera’s ‘Das Rheingold’ & ‘Satyagraha’",
-      "url": "https://operawire.com/sean-panikkar-to-perform-in-metropolitan-operas-das-rheingold-satyagraha/",
-      "date": "2026-11-29"
+      "title": "Teatro Real de Madrid 2026-27 Review: Duke Bluebeard’s Castle",
+      "url": "https://operawire.com/teatro-real-de-madrid-2026-27-review-duke-bluebeards-castle/",
+      "date": "2026-12-01"
     },
     {
       "source": "Parterre Box",
-      "title": "Eugene Onegin at the Komische Oper",
-      "url": "https://pbx.fm/2dg1",
-      "date": "2026-11-29"
+      "title": "Un tantin di carità",
+      "url": "https://pbx.fm/2dgn",
+      "date": "2026-12-01"
     },
     {
       "source": "Parterre Box",
-      "title": "Unmoored",
-      "url": "https://pbx.fm/2dg2",
-      "date": "2026-11-29"
+      "title": "Teleport me back to Ingmar Bergman’s Rake’s Progress",
+      "url": "https://pbx.fm/2d62",
+      "date": "2026-12-01"
     },
     {
       "source": "Slipped Disc",
-      "title": "Hamburg makes amends with soprano, seven months pregnant",
-      "url": "https://slippedisc.com/2026/11/hamburg-atones-with-soprano-seven-months-pregnant/?utm_source=rss&utm_medium=rss&utm_campaign=hamburg-atones-with-soprano-seven-months-pregnant",
-      "date": "2026-11-29"
+      "title": "Is there a doctor in the opera house?",
+      "url": "https://slippedisc.com/2026/12/is-there-a-doctor-in-the-opera-house/?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-doctor-in-the-opera-house",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Giacomo Sagripanti Founds Sagripanti Opera Academy",
+      "url": "https://operawire.com/giacomo-sagripanti-founds-sagripanti-opera-academy/",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Dalibor Jenis Leads Teatro Pergolesi di Jesi’s New Production of ‘Nabucco’",
+      "url": "https://operawire.com/dalibor-jenis-leads-teatro-pergolesi-di-jesis-new-production-of-nabucco/",
+      "date": "2026-12-01"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "‘The female Sibelius’ gets her opera staged at last",
+      "url": "https://slippedisc.com/2026/11/the-female-sibelius-gets-her-opera-staged-at-last/?utm_source=rss&utm_medium=rss&utm_campaign=the-female-sibelius-gets-her-opera-staged-at-last",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Donizetti Opera Festival 2026 Review: L’esule di Roma",
+      "url": "https://operawire.com/donizetti-opera-festival-2026-review-lesule-di-roma/",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "Parterre Box",
+      "title": "Wagner act",
+      "url": "https://pbx.fm/2dgu",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "Parterre Box",
+      "title": "Pompadour and circumstances",
+      "url": "https://pbx.fm/2dff",
+      "date": "2026-11-30"
+    },
+    {
+      "source": "Opera Today",
+      "title": "George Benjamin, Lessons in Love and Violence",
+      "url": "https://operatoday.com/2026/11/george-benjamin-lessons-in-love-and-violence/",
+      "date": "2026-11-30"
     }
   ],
-  "schedule_updates": [
-    {
-      "date": "2026-11-30",
-      "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
-    },
-    {
-      "date": "2026-11-30",
-      "house": "维也纳国家歌剧院",
-      "title": "Luisa Miller (Giuseppe Verdi)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-30/"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "维也纳国家歌剧院",
-      "title": "Ariadne auf Naxos (Richard Strauss)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-12-01/"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "苏黎世歌剧院",
-      "title": "open space stimme",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "伦敦皇家歌剧院",
-      "title": "Insights: Sir Peter Wright and The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/insights-sir-peter-wright-and-the-nutcracker"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "维也纳国家歌剧院",
-      "title": "No Performance",
-      "url": ""
-    },
-    {
-      "date": "2026-12-02",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "苏黎世歌剧院",
-      "title": "Elektra (Richard Strauss)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "苏黎世歌剧院",
-      "title": "open space tanz",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "苏黎世歌剧院",
-      "title": "Workshop-Reihe «Modern Times - Puccini und Chaplin im Vergleich»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/ws-modern-times/"
-    },
-    {
-      "date": "2026-12-02",
-      "house": "悉尼歌剧院",
-      "title": "Harry Potter and the Philosopher’s Stone",
-      "url": "https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/harry-potter-philosophers-stone"
-    },
-    {
-      "date": "2026-12-03",
-      "house": "伦敦皇家歌剧院",
-      "title": "Friends Rehearsals",
-      "url": "https://www.rbo.org.uk/production/friends-rehearsals"
-    }
-  ],
+  "schedule_updates": [],
   "artists": [
+    {
+      "name": "基里尔·别特连科",
+      "category": "指挥",
+      "mentions": [
+        {
+          "type": "演出",
+          "title": "Kirill Petrenko / Le Sacre du Printemps (Symphony Concerts B)",
+          "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/kirill-petrenko-le-sacre-du-printemps.html",
+          "date": "2027-10-06"
+        },
+        {
+          "type": "演出",
+          "title": "Kirill Petrenko / Le Sacre du Printemps (Symphony Concerts C)",
+          "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/kirill-petrenko-le-sacre-du-printemps.html",
+          "date": "2027-10-07"
+        },
+        {
+          "type": "演出",
+          "title": "Kirill Petrenko / Berliner Philharmoniker (Guest orchestras subscritpion)",
+          "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/guest-orchestras/berliner-philharmoniker-kirill-petrenko.html",
+          "date": "2027-11-15"
+        }
+      ]
+    },
+    {
+      "name": "安娜·奈瑞贝科",
+      "category": "歌唱家",
+      "mentions": [
+        {
+          "type": "演出",
+          "title": "Turandot (Giacomo Puccini)",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-17/",
+          "date": "2027-02-17"
+        },
+        {
+          "type": "演出",
+          "title": "Turandot (Giacomo Puccini)",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-20/",
+          "date": "2027-02-20"
+        },
+        {
+          "type": "演出",
+          "title": "Turandot (Giacomo Puccini)",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-23/",
+          "date": "2027-02-23"
+        }
+      ]
+    },
     {
       "name": "乔纳斯·考夫曼",
       "category": "歌唱家",
@@ -177,6 +140,12 @@
           "title": "Diana Damrau",
           "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-diana-damrau",
           "date": "2027-06-06"
+        },
+        {
+          "type": "演出",
+          "title": "Diana Damrau (Recital subscription)",
+          "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/voice-recital/diana-damrau.html",
+          "date": "2027-06-13"
         }
       ]
     },
@@ -195,42 +164,6 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-11-30",
-      "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
-    },
-    {
-      "date": "2026-11-30",
-      "house": "维也纳国家歌剧院",
-      "title": "Luisa Miller (Giuseppe Verdi)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/luisa-miller/2026-11-30/"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "维也纳国家歌剧院",
-      "title": "Ariadne auf Naxos (Richard Strauss)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-12-01/"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-01",
-      "house": "苏黎世歌剧院",
-      "title": "open space stimme",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
-    },
-    {
       "date": "2026-12-02",
       "house": "伦敦皇家歌剧院",
       "title": "Insights: Sir Peter Wright and The Nutcracker",
@@ -247,6 +180,12 @@
       "house": "维也纳国家歌剧院",
       "title": "No Performance",
       "url": ""
+    },
+    {
+      "date": "2026-12-02",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "I Virtuosi del Teatro alla Scala",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/i-virtuosi-del-teatro-alla-scala-vidas.html"
     },
     {
       "date": "2026-12-02",
@@ -283,6 +222,36 @@
       "house": "伦敦皇家歌剧院",
       "title": "Friends Rehearsals",
       "url": "https://www.rbo.org.uk/production/friends-rehearsals"
+    },
+    {
+      "date": "2026-12-03",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-03",
+      "house": "维也纳国家歌剧院",
+      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-03/"
+    },
+    {
+      "date": "2026-12-03",
+      "house": "维也纳国家歌剧院",
+      "title": "Recital Xabier Anduaga",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/recital/2026-12-03/"
+    },
+    {
+      "date": "2026-12-03",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-03",
+      "house": "悉尼歌剧院",
+      "title": "Harry Potter and the Philosopher’s Stone",
+      "url": "https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/harry-potter-philosophers-stone"
     }
   ]
 }
