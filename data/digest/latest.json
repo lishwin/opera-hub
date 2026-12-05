@@ -1,141 +1,69 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T01:43:12+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:45:59+00:00",
   "news": [
     {
       "source": "OperaWire",
-      "title": "Musiktheater im Revier to Present ‘Der Räuber Hotzenplotz’",
-      "url": "https://operawire.com/musiktheater-im-revier-to-present-der-rauber-hotzenplotz/",
-      "date": "2026-12-03"
+      "title": "Tri-Cities Opera Launches TCO Creative Lab",
+      "url": "https://operawire.com/tri-cities-opera-launches-tco-creative-lab/",
+      "date": "2026-12-05"
     },
     {
       "source": "OperaWire",
-      "title": "Merola Opera Program Announces 2027 Selected Participants",
-      "url": "https://operawire.com/merola-opera-program-announces-2027-selected-participants/",
-      "date": "2026-12-03"
+      "title": "Luca Salsi Among Winners of Third Annual Premio Galleria",
+      "url": "https://operawire.com/luca-salsi-among-winners-of-third-annual-premio-galleria/",
+      "date": "2026-12-05"
     },
     {
       "source": "OperaWire",
-      "title": "80 Workers from Teatro Regio di Torino Call on Theater to Halt Collaboration with Israeli Opera",
-      "url": "https://operawire.com/80-workers-from-teatro-regio-di-torino-call-on-theater-to-halt-collaboration-with-israeli-opera/",
-      "date": "2026-12-03"
+      "title": "OperaWire at 10 Years: Writers & Collaborators Chime In",
+      "url": "https://operawire.com/operawire-at-10-years-writers-collaborators-chime-in/",
+      "date": "2026-12-05"
     },
     {
       "source": "OperaWire",
-      "title": "Riccardo Muti to Receive Lifetime Achievement Award at OPER! Awards",
-      "url": "https://operawire.com/riccardo-muti-to-receive-lifetime-achievement-award-at-oper-awards/",
-      "date": "2026-12-03"
+      "title": "Jonathan Tetelman Announced for Society of the Four Arts’ 2027 Esther B. O’Keeffe Speaker Series",
+      "url": "https://operawire.com/jonathan-tetelman-announced-for-society-of-the-four-arts-2027-esther-b-okeeffe-speaker-series/",
+      "date": "2026-12-05"
     },
     {
       "source": "OperaWire",
-      "title": "Teatro alla Scala Drops Blackface for New ‘Otello’ Production",
-      "url": "https://operawire.com/teatro-alla-scala-drops-blackface-for-new-otello-production/",
-      "date": "2026-12-03"
+      "title": "Wiener Staatsoper Announces Concert in Support of Ukraine",
+      "url": "https://operawire.com/wiener-staatsoper-announces-concert-in-support-of-ukraine/",
+      "date": "2026-12-05"
     },
     {
       "source": "OperaWire",
-      "title": "Obituary: Opernhaus Zürich Conductor Ralf Weikert Dies at 86",
-      "url": "https://operawire.com/obituary-opernhaus-zurich-conductor-ralf-weikert-dies-at-86/",
-      "date": "2026-12-03"
+      "title": "Rachel Willis-Sørensen, Slávka Zámečníková, Jasmin White, Theo Hoffman, Sasha Cooke, Iurii Samoilov, Emma Marhefka & Stéphane Degout Lead Festival d’Aix en Provence’s 2027 Season",
+      "url": "https://operawire.com/rachel-willis-sorensen-slavka-zamecnikova-jasmin-white-theo-hoffman-sasha-cooke-iurii-samoilov-emma-marhefka-stephane-degout-lead-festival-daix-en-provence/",
+      "date": "2026-12-05"
     },
     {
       "source": "OperaWire",
-      "title": "Classical Music World Unites in Condemning Attack on National Opera of Ukraine",
-      "url": "https://operawire.com/classical-music-world-unites-in-condemning-attack-on-national-opera-of-ukraine/",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "OperaWire",
-      "title": "National Opera of Ukraine Announces Programming Changes Following Russian Drone Attack",
-      "url": "https://operawire.com/national-opera-of-ukraine-announces-programming-changes-following-russian-drone-attack/",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Berlin Philharmonic attacks Russia’s drone strike on Kyiv Opera",
-      "url": "https://slippedisc.com/2026/12/berlin-philharmonic-attacks-russias-drone-strike-on-kyiv-opera/?utm_source=rss&utm_medium=rss&utm_campaign=berlin-philharmonic-attacks-russias-drone-strike-on-kyiv-opera",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Metropolitan Opera 2026-27 Review: Samson et Dalila",
-      "url": "https://operawire.com/metropolitan-opera-2026-27-review-samson-et-dalila/",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Theatre for a New Audience 2026-27 Review: Elektra",
-      "url": "https://operawire.com/theatre-for-a-new-audience-2026-27-review-elektra/",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "La Scala goes white for Otello",
-      "url": "https://slippedisc.com/2026/12/la-scala-goes-white-for-otello/?utm_source=rss&utm_medium=rss&utm_campaign=la-scala-goes-white-for-otello",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Italian opera union blocks sending sets to Tel Aviv",
-      "url": "https://slippedisc.com/2026/12/italian-opera-union-blocks-sending-sets-for-tel-aviv/?utm_source=rss&utm_medium=rss&utm_campaign=italian-opera-union-blocks-sending-sets-for-tel-aviv",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "The Met denounces Russia’s war crime against Kyiv opera",
-      "url": "https://slippedisc.com/2026/12/the-met-denounces-russias-war-crime-against-kyiv-opera/?utm_source=rss&utm_medium=rss&utm_campaign=the-met-denounces-russias-war-crime-against-kyiv-opera",
-      "date": "2026-12-03"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Russian drone kills musician at Kyiv opera house",
-      "url": "https://slippedisc.com/2026/12/russian-drone-kills-musician-ay-kyiv-opera-house/?utm_source=rss&utm_medium=rss&utm_campaign=russian-drone-kills-musician-ay-kyiv-opera-house",
-      "date": "2026-12-03"
+      "title": "Royal Northern College of Music Announces 2026 Honorary Awards for Leading Musicians",
+      "url": "https://operawire.com/royal-northern-college-of-music-announces-2026-honorary-awards-for-leading-musicians/",
+      "date": "2026-12-05"
     },
     {
       "source": "Parterre Box",
-      "title": "Teleport me back to Maria Callas in La traviata",
-      "url": "https://pbx.fm/2d68",
-      "date": "2026-12-03"
+      "title": "Nobody knows the trouble she’s seen",
+      "url": "https://pbx.fm/2dh6",
+      "date": "2026-12-04"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "Anne-Sophie Mutter ‘upholds Bavarian Constitution’",
+      "url": "https://slippedisc.com/2026/12/anne-sophie-mutter-upholds-bavarian-constitution/?utm_source=rss&utm_medium=rss&utm_campaign=anne-sophie-mutter-upholds-bavarian-constitution",
+      "date": "2026-12-04"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "Influencer defends Netrebko",
+      "url": "https://slippedisc.com/2026/12/influencer-defends-netrebko/?utm_source=rss&utm_medium=rss&utm_campaign=influencer-defends-netrebko",
+      "date": "2026-12-04"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-04",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-04/"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello - UNDER30 Preview (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello-under30-preview.html"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "苏黎世歌剧院",
-      "title": "Das Rheingold (Richard Wagner)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "悉尼歌剧院",
-      "title": "Harry Potter and the Philosopher’s Stone",
-      "url": "https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/harry-potter-philosophers-stone"
-    },
     {
       "date": "2026-12-05",
       "house": "伦敦皇家歌剧院",
@@ -189,21 +117,45 @@
       "house": "维也纳国家歌剧院",
       "title": "Matinee zu Damnation de Faust",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-damnation-de-faust/2026-12-06/"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "维也纳国家歌剧院",
+      "title": "La Bohème (Giacomo Puccini)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-06/"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "L'elisir d'amore for children",
+      "url": "https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "L'elisir d'amore for children (Gaetano Donizetti)",
+      "url": "https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "巴黎歌剧院",
+      "title": "Lumière — Midi musical",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/lumiere"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "苏黎世歌剧院",
+      "title": "4. Kammerkonzert",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "苏黎世歌剧院",
+      "title": "ZURICH TALKS DANCE",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/zurich-talks-dance/"
     }
   ],
   "artists": [
-    {
-      "name": "里卡多·穆蒂",
-      "category": "指挥",
-      "mentions": [
-        {
-          "type": "新闻",
-          "title": "Riccardo Muti to Receive Lifetime Achievement Award at OPER! Awards",
-          "url": "https://operawire.com/riccardo-muti-to-receive-lifetime-achievement-award-at-oper-awards/",
-          "date": "2026-12-03T19:21:34+00:00"
-        }
-      ]
-    },
     {
       "name": "基里尔·别特连科",
       "category": "指挥",
@@ -269,6 +221,12 @@
       "category": "歌唱家",
       "mentions": [
         {
+          "type": "新闻",
+          "title": "Anne-Sophie Mutter ‘upholds Bavarian Constitution’",
+          "url": "https://slippedisc.com/2026/12/anne-sophie-mutter-upholds-bavarian-constitution/?utm_source=rss&utm_medium=rss&utm_campaign=anne-sophie-mutter-upholds-bavarian-constitution",
+          "date": "2026-12-04T10:55:39+00:00"
+        },
+        {
           "type": "演出",
           "title": "Diana Damrau",
           "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-diana-damrau",
@@ -296,42 +254,6 @@
     }
   ],
   "upcoming_7": [
-    {
-      "date": "2026-12-04",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-04/"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello - UNDER30 Preview (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello-under30-preview.html"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "苏黎世歌剧院",
-      "title": "Das Rheingold (Richard Wagner)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
-    },
-    {
-      "date": "2026-12-04",
-      "house": "悉尼歌剧院",
-      "title": "Harry Potter and the Philosopher’s Stone",
-      "url": "https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/harry-potter-philosophers-stone"
-    },
     {
       "date": "2026-12-05",
       "house": "伦敦皇家歌剧院",
@@ -385,6 +307,42 @@
       "house": "维也纳国家歌剧院",
       "title": "Matinee zu Damnation de Faust",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-damnation-de-faust/2026-12-06/"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "维也纳国家歌剧院",
+      "title": "La Bohème (Giacomo Puccini)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-06/"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "L'elisir d'amore for children",
+      "url": "https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "L'elisir d'amore for children (Gaetano Donizetti)",
+      "url": "https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "巴黎歌剧院",
+      "title": "Lumière — Midi musical",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/lumiere"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "苏黎世歌剧院",
+      "title": "4. Kammerkonzert",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/"
+    },
+    {
+      "date": "2026-12-06",
+      "house": "苏黎世歌剧院",
+      "title": "ZURICH TALKS DANCE",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/zurich-talks-dance/"
     }
   ]
 }
