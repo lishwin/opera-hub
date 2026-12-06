@@ -1,60 +1,12 @@
 {
-  "updated_at": "2026-12-05T08:45:59+00:00",
+  "updated_at": "2026-12-06T08:31:12+00:00",
   "stats": {
     "houses": 14,
-    "performances": 946,
+    "performances": 939,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-05",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "维也纳国家歌剧院",
-      "title": "Open Adult Ballet Class",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-12-05/"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "维也纳国家歌剧院",
-      "title": "Richard Strauss Ariadne auf Naxos (Richard Strauss)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/ariadne-auf-naxos/2026-12-05/"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "巴黎歌剧院",
-      "title": "Démonstrations de l'École de Danse",
-      "url": "https://www.operadeparis.fr/saison-26-27/ballet/demonstrations-de-lecole-de-danse"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "苏黎世歌剧院",
-      "title": "Richard Strauss Elektra (Richard Strauss)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "悉尼歌剧院",
-      "title": "Harry Potter and the Philosopher’s Stone",
-      "url": "https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2026-season/harry-potter-philosophers-stone"
-    },
-    {
-      "date": "2026-12-05",
-      "house": "悉尼歌剧院",
-      "title": "SPAIN: SONG, PASSION AND FLAMENCO",
-      "url": "https://www.sydneyoperahouse.com/classical-music/spain-song-passion-and-flamenco"
-    },
     {
       "date": "2026-12-06",
       "house": "维也纳国家歌剧院",
@@ -486,6 +438,54 @@
       "house": "米兰斯卡拉歌剧院",
       "title": "L'elisir d'amore for children",
       "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Filarmonica della Scala's concert conducted by Michele Gamba",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "巴黎歌剧院",
+      "title": "Maurice Ravel / Thomas Adès / Edward Elgar",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "苏黎世歌剧院",
+      "title": "Liederabend Bryn Terfel",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "维也纳国家歌剧院",
+      "title": "Wolfgang Amadeus Mozart Die Zauber­flöte (Wolfgang Amadeus Mozart)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Rudolf Nureyev The Nutcracker - UNDER30 Preview (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
     }
   ]
 }
