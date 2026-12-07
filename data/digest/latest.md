@@ -1,36 +1,40 @@
-📰 歌剧日报 · 2026-12-06
+📰 歌剧日报 · 2026-12-07
 
 ▍今日要闻
-- Teatro Grattacielo Receives Support Grant from Howard Gilman Foundation ｜ OperaWire  https://operawire.com/teatro-grattacielo-receives-support-grant-from-howard-gilman-foundation/
-- FEDORA Prizes Announce 2027 Opera Nominees ｜ OperaWire  https://operawire.com/fedora-prizes-announce-2027-opera-nominees/
-- Opera Rara Announces 2027 Programming Highlights ｜ OperaWire  https://operawire.com/opera-rara-announces-2027-programming-highlights/
-- Salzburg Festival Under Fire for Hiring Vladislav Sulimsky ｜ OperaWire  https://operawire.com/salzburg-festival-under-fire-for-hiring-vladislav-sulimsky/
-- Q & A: Brian Jagde on Otello & Opening the Teatro alla Scala’s New Season for the Second Time ｜ OperaWire  https://operawire.com/q-a-brian-jagde-on-otello-opening-the-teatro-alla-scalas-new-season-for-the-second-time/
-- Alastair Macaulay:  From A Masked Ball to Antarctica ｜ Slipped Disc  https://slippedisc.com/2026/12/alastair-macaulay-19/?utm_source=rss&utm_medium=rss&utm_campaign=alastair-macaulay-19
-- Jose Carreras, 80 today ｜ Slipped Disc  https://slippedisc.com/2026/12/jose-carreras-80-today/?utm_source=rss&utm_medium=rss&utm_campaign=jose-carreras-80-today
-- Clay Hilley to Star in Metropolitan Opera’s New Ring Cycle ｜ OperaWire  https://operawire.com/clay-hilley-to-star-in-metropolitan-operas-new-ring-cycle/
-- Teatro all Scala Dedicates Anteprima of ‘Otello’ to National Opera of Ukraine ｜ OperaWire  https://operawire.com/teatro-all-scala-dedicates-anteprima-of-otello-to-national-opera-of-ukraine/
-- Met Opera’s ‘Lincoln in the Bardo’ Headed to Cinemas for President’s Day Weekend ｜ OperaWire  https://operawire.com/met-operas-lincoln-in-the-bardo-headed-to-cinemas-for-presidents-day-weekend/
-- Unspeakable, sung ｜ Parterre Box  https://pbx.fm/2dix
-- Tenor Viñas International Singing Competition Announces Dates & Statistics for 64th Edition ｜ OperaWire  https://operawire.com/tenor-vinas-international-singing-competition-announces-dates-statistics-for-64th-edition/
-- Teleport me back to Tetrazzini’s debut as Violetta at Covent Garden ｜ Parterre Box  https://pbx.fm/2d6c
+- Maria Teresa Leva, Matteo Desole & Alexandra Flood Lead Opera Australia’s ‘La Bohème’ ｜ OperaWire  https://operawire.com/maria-teresa-leva-matteo-desole-alexandra-flood-lead-opera-australias-la-boheme/
+- Benjamin Appl to Be Featured in Death of Classical’s Winter/Spring 2027 Season ｜ OperaWire  https://operawire.com/benjamin-appl-to-be-featured-in-death-of-classicals-winter-spring-2027-season/
+- Dorian Wind Quintet to Present Lee Hoiby’s ‘Bon Appétit!’ ｜ OperaWire  https://operawire.com/dorian-wind-quintet-to-present-lee-hoibys-bon-appetit/
+- CD Review: OperaRara’s “La Rondine” ｜ OperaWire  https://operawire.com/cd-review-operararas-la-rondine/
+- Ópera de Bellas Artes to Present Unique Double Bill ｜ OperaWire  https://operawire.com/opera-de-bellas-artes-to-present-unique-double-bill/
+- Bayerische Staatsoper 2026-27 Review: Die Zauberflöte ｜ OperaWire  https://operawire.com/bayerische-staatsoper-2026-27-review-die-zauberflote/
+- Glenn Seven Allen & Candace Lynn Matthews to Headline ‘A Dark Little Christmas’ ｜ OperaWire  https://operawire.com/glenn-seven-allen-candace-lynn-matthews-to-headline-a-dark-little-christmas/
+- Teatro Real de Madrid 2026-27 Review: Le Nozze di Figaro (Cast B) ｜ OperaWire  https://operawire.com/teatro-real-de-madrid-2026-27-review-le-nozze-di-figaro-cast-b/
+- Let freedom ring ｜ Parterre Box  https://pbx.fm/2diw
+- Teleport me back to the 1937 Salzburg Festival ｜ Parterre Box  https://pbx.fm/2d6f
+- Salzburg gets flak for casting a Putin lackey ｜ Slipped Disc  https://slippedisc.com/2026/12/salzburg-gets-flak-for-casting-a-putin-lackey/?utm_source=rss&utm_medium=rss&utm_campaign=salzburg-gets-flak-for-casting-a-putin-lackey
 
 ▍排期更新
-- 2026-12-06 维也纳国家歌剧院：Matinee zu Damnation de Faust  https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-damnation-de-faust/2026-12-06/
-- 2026-12-06 维也纳国家歌剧院：La Bohème (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-06/
-- 2026-12-06 米兰斯卡拉歌剧院：L'elisir d'amore for children  https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
-- 2026-12-06 米兰斯卡拉歌剧院：L'elisir d'amore for children (Gaetano Donizetti)  https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
-- 2026-12-06 巴黎歌剧院：Lumière — Midi musical  https://www.operadeparis.fr/saison-26-27/concert-et-recital/lumiere
-- 2026-12-06 苏黎世歌剧院：4. Kammerkonzert  https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/
-- 2026-12-06 苏黎世歌剧院：ZURICH TALKS DANCE  https://www.opernhaus.ch/spielplan/kalendarium/zurich-talks-dance/
-- 2026-12-06 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
-- 2026-12-06 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-06 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
 - 2026-12-07 伦敦皇家歌剧院：Recitals at Lunch  https://www.rbo.org.uk/production/recitals-at-lunch
 - 2026-12-07 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 - 2026-12-07 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-07/
 - 2026-12-07 米兰斯卡拉歌剧院：Otello - Opening Night (7 December) (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello-opening-night-7-december.html
 - 2026-12-07 巴黎歌剧院：Parle-moi de Carmen  https://www.operadeparis.fr/saison-26-27/jeune-public/parle-moi-de-carmen
+- 2026-12-07 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-07 苏黎世歌剧院：4. Kammerkonzert  https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/
+- 2026-12-08 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-08 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-08/
+- 2026-12-08 维也纳国家歌剧院：La Bohème (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/
+- 2026-12-08 慕尼黑巴伐利亚国家歌剧院：LA TRAVIATA (Giuseppe Verdi)  https://www.staatsoper.de/stuecke/la-traviata/2026-12-08-1900-16158
+- 2026-12-08 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-08 苏黎世歌剧院：open space stimme  https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/
+- 2026-12-09 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-09 维也纳国家歌剧院：No Performance  
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -50,18 +54,24 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-06 维也纳国家歌剧院：Matinee zu Damnation de Faust  https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-damnation-de-faust/2026-12-06/
-- 2026-12-06 维也纳国家歌剧院：La Bohème (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-06/
-- 2026-12-06 米兰斯卡拉歌剧院：L'elisir d'amore for children  https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
-- 2026-12-06 米兰斯卡拉歌剧院：L'elisir d'amore for children (Gaetano Donizetti)  https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
-- 2026-12-06 巴黎歌剧院：Lumière — Midi musical  https://www.operadeparis.fr/saison-26-27/concert-et-recital/lumiere
-- 2026-12-06 苏黎世歌剧院：4. Kammerkonzert  https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/
-- 2026-12-06 苏黎世歌剧院：ZURICH TALKS DANCE  https://www.opernhaus.ch/spielplan/kalendarium/zurich-talks-dance/
-- 2026-12-06 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
-- 2026-12-06 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-06 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
 - 2026-12-07 伦敦皇家歌剧院：Recitals at Lunch  https://www.rbo.org.uk/production/recitals-at-lunch
 - 2026-12-07 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
 - 2026-12-07 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-07/
 - 2026-12-07 米兰斯卡拉歌剧院：Otello - Opening Night (7 December) (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello-opening-night-7-december.html
 - 2026-12-07 巴黎歌剧院：Parle-moi de Carmen  https://www.operadeparis.fr/saison-26-27/jeune-public/parle-moi-de-carmen
+- 2026-12-07 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-07 苏黎世歌剧院：4. Kammerkonzert  https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/
+- 2026-12-08 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-08 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-08/
+- 2026-12-08 维也纳国家歌剧院：La Bohème (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/
+- 2026-12-08 慕尼黑巴伐利亚国家歌剧院：LA TRAVIATA (Giuseppe Verdi)  https://www.staatsoper.de/stuecke/la-traviata/2026-12-08-1900-16158
+- 2026-12-08 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-08 苏黎世歌剧院：open space stimme  https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/
+- 2026-12-09 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-09 维也纳国家歌剧院：No Performance  

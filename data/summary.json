@@ -1,72 +1,12 @@
 {
-  "updated_at": "2026-12-06T08:31:12+00:00",
+  "updated_at": "2026-12-07T09:22:25+00:00",
   "stats": {
     "houses": 14,
-    "performances": 939,
+    "performances": 967,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-06",
-      "house": "维也纳国家歌剧院",
-      "title": "Matinee zu Damnation de Faust",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-damnation-de-faust/2026-12-06/"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "维也纳国家歌剧院",
-      "title": "Giacomo Puccini La Bohème (Giacomo Puccini)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-06/"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "L'elisir d'amore for children",
-      "url": "https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Gaetano Donizetti L'elisir d'amore for children (Gaetano Donizetti)",
-      "url": "https://www.teatroallascala.org/en/season/2025-2026/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "巴黎歌剧院",
-      "title": "Lumière — Midi musical",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/lumiere"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "苏黎世歌剧院",
-      "title": "4. Kammerkonzert",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "苏黎世歌剧院",
-      "title": "ZURICH TALKS DANCE",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/zurich-talks-dance/"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "苏黎世歌剧院",
-      "title": "Pierangelo Valtinoni Alice im Wunderland (Pierangelo Valtinoni)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-06",
-      "house": "苏黎世歌剧院",
-      "title": "Cathy Marston Romeo und Julia (Cathy Marston)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/"
-    },
     {
       "date": "2026-12-07",
       "house": "伦敦皇家歌剧院",
@@ -126,6 +66,12 @@
       "house": "维也纳国家歌剧院",
       "title": "Giacomo Puccini La Bohème (Giacomo Puccini)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/"
+    },
+    {
+      "date": "2026-12-08",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Giuseppe Verdi LA TRAVIATA (Giuseppe Verdi)",
+      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-08-1900-16158"
     },
     {
       "date": "2026-12-08",
@@ -201,6 +147,12 @@
     },
     {
       "date": "2026-12-10",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Beyond Holy Night: Ein Weihnachtskonzert",
+      "url": "https://www.staatsoper.de/stuecke/beyond-holy-night-ein-weihnachtskonzert-2/2026-12-10-1900-16449"
+    },
+    {
+      "date": "2026-12-10",
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
@@ -246,6 +198,12 @@
       "house": "维也纳国家歌剧院",
       "title": "John Cranko Onegin (John Cranko)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-11/"
+    },
+    {
+      "date": "2026-12-11",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Giuseppe Verdi LA TRAVIATA (Giuseppe Verdi)",
+      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-11-1900-16159"
     },
     {
       "date": "2026-12-11",
@@ -306,6 +264,30 @@
       "house": "维也纳国家歌剧院",
       "title": "Wolfgang Amadeus Mozart Die Zauber­flöte (Wolfgang Amadeus Mozart)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-12/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht",
+      "url": "https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-1500-16160"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "John Neumeier DER NUSSKNACKER (John Neumeier)",
+      "url": "https://www.staatsoper.de/stuecke/der-nussknacker/2026-12-12-1930-16161"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Beyond Holy Night: Ein Weihnachtskonzert",
+      "url": "https://www.staatsoper.de/stuecke/beyond-holy-night-ein-weihnachtskonzert-2/2026-12-12-1900-16450"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht",
+      "url": "https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-2000-16162"
     },
     {
       "date": "2026-12-12",
@@ -378,6 +360,12 @@
       "house": "巴黎歌剧院",
       "title": "Parle-moi de Carmen, mes parents et moi",
       "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/parle-moi-de-carmen-mes-parents-et-moi"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "慕尼黑巴伐利亚国家歌剧院",
+      "title": "Giuseppe Verdi LA TRAVIATA (Giuseppe Verdi)",
+      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-13-1800-16164"
     },
     {
       "date": "2026-12-13",
@@ -486,6 +474,18 @@
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "Giacomo Puccini Manon Lescaut (Giacomo Puccini)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "open space stimme",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
     }
   ]
 }
