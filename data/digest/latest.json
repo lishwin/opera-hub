@@ -1,117 +1,81 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:22:25+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T11:36:45+00:00",
   "news": [
     {
-      "source": "OperaWire",
-      "title": "Maria Teresa Leva, Matteo Desole & Alexandra Flood Lead Opera Australia’s ‘La Bohème’",
-      "url": "https://operawire.com/maria-teresa-leva-matteo-desole-alexandra-flood-lead-opera-australias-la-boheme/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Benjamin Appl to Be Featured in Death of Classical’s Winter/Spring 2027 Season",
-      "url": "https://operawire.com/benjamin-appl-to-be-featured-in-death-of-classicals-winter-spring-2027-season/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Dorian Wind Quintet to Present Lee Hoiby’s ‘Bon Appétit!’",
-      "url": "https://operawire.com/dorian-wind-quintet-to-present-lee-hoibys-bon-appetit/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "OperaWire",
-      "title": "CD Review: OperaRara’s “La Rondine”",
-      "url": "https://operawire.com/cd-review-operararas-la-rondine/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Ópera de Bellas Artes to Present Unique Double Bill",
-      "url": "https://operawire.com/opera-de-bellas-artes-to-present-unique-double-bill/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Bayerische Staatsoper 2026-27 Review: Die Zauberflöte",
-      "url": "https://operawire.com/bayerische-staatsoper-2026-27-review-die-zauberflote/",
-      "date": "2026-12-07"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Glenn Seven Allen & Candace Lynn Matthews to Headline ‘A Dark Little Christmas’",
-      "url": "https://operawire.com/glenn-seven-allen-candace-lynn-matthews-to-headline-a-dark-little-christmas/",
-      "date": "2026-12-06"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Teatro Real de Madrid 2026-27 Review: Le Nozze di Figaro (Cast B)",
-      "url": "https://operawire.com/teatro-real-de-madrid-2026-27-review-le-nozze-di-figaro-cast-b/",
-      "date": "2026-12-06"
+      "source": "Opera Today",
+      "title": "A Blistering Performance of Kaija Saariaho’s Adriana Mater from English National Opera",
+      "url": "https://operatoday.com/2026/12/a-blistering-performance-of-kaija-saariahos-adriana-mater-from-english-national-opera/",
+      "date": "2026-12-08"
     },
     {
       "source": "Parterre Box",
-      "title": "Let freedom ring",
-      "url": "https://pbx.fm/2diw",
-      "date": "2026-12-06"
-    },
-    {
-      "source": "Parterre Box",
-      "title": "Teleport me back to the 1937 Salzburg Festival",
-      "url": "https://pbx.fm/2d6f",
-      "date": "2026-12-06"
+      "title": "Teleport me back to Rise and Fall of the City of Mahagonny in 1995",
+      "url": "https://pbx.fm/2d6l",
+      "date": "2026-12-08"
     },
     {
       "source": "Slipped Disc",
-      "title": "Salzburg gets flak for casting a Putin lackey",
-      "url": "https://slippedisc.com/2026/12/salzburg-gets-flak-for-casting-a-putin-lackey/?utm_source=rss&utm_medium=rss&utm_campaign=salzburg-gets-flak-for-casting-a-putin-lackey",
-      "date": "2026-12-06"
+      "title": "Meloni abstains as La Scala opens with Ukraine moment",
+      "url": "https://slippedisc.com/2026/12/meloni-abstains-as-la-scala-opens-with-ukraine-memorial/?utm_source=rss&utm_medium=rss&utm_campaign=meloni-abstains-as-la-scala-opens-with-ukraine-memorial",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Franco Vassallo, Kateřina Kněžíková, Jessica Pratt, Lisette Oropesa, Lawrence Brownlee & Elīna Garanča Lead Teatro Colon’s 2027 Season",
+      "url": "https://operawire.com/franco-vassallo-katerina-knezikova-jessica-pratt-lisette-oropesa-lawrence-brownlee-elina-garanca-lead-teatro-colons-2027-season/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Las Vegas Sinfonietta to Showcase ‘Holiday Classics, Night in Vienna!’",
+      "url": "https://operawire.com/las-vegas-sinfonietta-to-showcase-holiday-classics-night-in-vienna/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Best of 2026: OperaWire’s Top Ten Rising Stars 2026",
+      "url": "https://operawire.com/best-of-2026-operawires-top-ten-rising-stars-2026/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Bergen International Festival Announces 75th Anniversary Season Featuring Victoria Randem & Christina Nilsson",
+      "url": "https://operawire.com/bergen-international-festival-announces-75th-anniversary-season-featuring-victoria-randem-christina-nilsson/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "London Opera Ensemble to Premiere With ‘Rodelinda’",
+      "url": "https://operawire.com/london-opera-ensemble-to-premiere-with-rodelinda/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Royal Ballet & Opera 2026-27 Review: Un Ballo in Maschera",
+      "url": "https://operawire.com/royal-ballet-opera-2026-27-review-un-ballo-in-maschera/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Metropolitan Opera’s First-Ever ‘The Magic Flute’ HD Transmission Returns to Cinemas",
+      "url": "https://operawire.com/metropolitan-operas-first-ever-the-magic-flute-hd-transmission-returns-to-cinemas/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "OperaWire Celebrates 10 Years on New Podcast",
+      "url": "https://operawire.com/operawire-celebrates-10-years-on-new-podcast/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "Boston’s Nelsons campaigners gear up for Christmas",
+      "url": "https://slippedisc.com/2026/12/boston-nelsons-capmaigners-gear-up-for-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=boston-nelsons-capmaigners-gear-up-for-christmas",
+      "date": "2026-12-07"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-07",
-      "house": "伦敦皇家歌剧院",
-      "title": "Recitals at Lunch",
-      "url": "https://www.rbo.org.uk/production/recitals-at-lunch"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-07/"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello - Opening Night (7 December) (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello-opening-night-7-december.html"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "巴黎歌剧院",
-      "title": "Parle-moi de Carmen",
-      "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/parle-moi-de-carmen"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "苏黎世歌剧院",
-      "title": "4. Kammerkonzert",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/"
-    },
     {
       "date": "2026-12-08",
       "house": "伦敦皇家歌剧院",
@@ -129,12 +93,6 @@
       "house": "维也纳国家歌剧院",
       "title": "La Bohème (Giacomo Puccini)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "LA TRAVIATA (Giuseppe Verdi)",
-      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-08-1900-16158"
     },
     {
       "date": "2026-12-08",
@@ -159,6 +117,54 @@
       "house": "维也纳国家歌剧院",
       "title": "No Performance",
       "url": ""
+    },
+    {
+      "date": "2026-12-09",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-09",
+      "house": "苏黎世歌剧院",
+      "title": "open space tanz",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/"
+    },
+    {
+      "date": "2026-12-09",
+      "house": "悉尼歌剧院",
+      "title": "Handel’s Messiah",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "维也纳国家歌剧院",
+      "title": "No Performance",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "house": "维也纳国家歌剧院",
+      "title": "Konzert Opernstudio + Kyiv Operetta",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "巴黎歌剧院",
+      "title": "Concert-rencontre du 10 décembre — « Broadway Dream »",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-10-decembre"
     }
   ],
   "artists": [
@@ -255,48 +261,6 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-07",
-      "house": "伦敦皇家歌剧院",
-      "title": "Recitals at Lunch",
-      "url": "https://www.rbo.org.uk/production/recitals-at-lunch"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-07/"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello - Opening Night (7 December) (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello-opening-night-7-december.html"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "巴黎歌剧院",
-      "title": "Parle-moi de Carmen",
-      "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/parle-moi-de-carmen"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-07",
-      "house": "苏黎世歌剧院",
-      "title": "4. Kammerkonzert",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/kammerkonzert-4/"
-    },
-    {
       "date": "2026-12-08",
       "house": "伦敦皇家歌剧院",
       "title": "The Nutcracker",
@@ -313,12 +277,6 @@
       "house": "维也纳国家歌剧院",
       "title": "La Bohème (Giacomo Puccini)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "LA TRAVIATA (Giuseppe Verdi)",
-      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-08-1900-16158"
     },
     {
       "date": "2026-12-08",
@@ -343,6 +301,54 @@
       "house": "维也纳国家歌剧院",
       "title": "No Performance",
       "url": ""
+    },
+    {
+      "date": "2026-12-09",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-09",
+      "house": "苏黎世歌剧院",
+      "title": "open space tanz",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/"
+    },
+    {
+      "date": "2026-12-09",
+      "house": "悉尼歌剧院",
+      "title": "Handel’s Messiah",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "维也纳国家歌剧院",
+      "title": "No Performance",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "house": "维也纳国家歌剧院",
+      "title": "Konzert Opernstudio + Kyiv Operetta",
+      "url": ""
+    },
+    {
+      "date": "2026-12-10",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "巴黎歌剧院",
+      "title": "Concert-rencontre du 10 décembre — « Broadway Dream »",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-10-decembre"
     }
   ]
 }
