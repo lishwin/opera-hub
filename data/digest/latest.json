@@ -1,110 +1,86 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T11:36:45+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:18:56+00:00",
   "news": [
     {
-      "source": "Opera Today",
-      "title": "A Blistering Performance of Kaija Saariaho’s Adriana Mater from English National Opera",
-      "url": "https://operatoday.com/2026/12/a-blistering-performance-of-kaija-saariahos-adriana-mater-from-english-national-opera/",
+      "source": "Slipped Disc",
+      "title": "Two opera students are awarded $700k for alleged sex lessons",
+      "url": "https://slippedisc.com/2026/12/two-opera-students-are-awarded-700k-for-alleged-sex-lessons/?utm_source=rss&utm_medium=rss&utm_campaign=two-opera-students-are-awarded-700k-for-alleged-sex-lessons",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Parterre Box",
+      "title": "Teleport me back to Ljuba Welitsch in Salome",
+      "url": "https://pbx.fm/2d6o",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "A Putin star sneaks in to the Met",
+      "url": "https://slippedisc.com/2026/12/a-putin-star-sneaks-in-to-the-met/?utm_source=rss&utm_medium=rss&utm_campaign=a-putin-star-sneaks-in-to-the-met",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Metropolitan Opera Laffont Competition Comes to Miami",
+      "url": "https://operawire.com/metropolitan-opera-laffont-competition-comes-to-miami/",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Belfast Ensemble to Present ‘Dublin Jack’",
+      "url": "https://operawire.com/belfast-ensemble-to-present-dublin-jack/",
+      "date": "2026-12-09"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Tenor Rolando Villazón to Headline ‘Mozart Began Like This’",
+      "url": "https://operawire.com/tenor-rolando-villazon-to-headline-mozart-began-like-this/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Sydney Symphony Orchestra 2026 Review: Götterdämmerung",
+      "url": "https://operawire.com/sydney-symphony-orchestra-2026-review-gotterdammerung/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Dutch National Opera 2026-27 Review: The Flying Dutchman",
+      "url": "https://operawire.com/dutch-national-opera-2026-27-review-the-flying-dutchman/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Opernhaus Zürich 2026-27 Review: Elektra",
+      "url": "https://operawire.com/opernhaus-zurich-2026-27-review-elektra/",
+      "date": "2026-12-08"
+    },
+    {
+      "source": "OperaWire",
+      "title": "La MaMa Experimental Theatre Club to World Premiere ‘Allegra & the Cello, in Movements’",
+      "url": "https://operawire.com/la-mama-experimental-theatre-club-to-world-premiere-allegra-the-cello-in-movements/",
       "date": "2026-12-08"
     },
     {
       "source": "Parterre Box",
-      "title": "Teleport me back to Rise and Fall of the City of Mahagonny in 1995",
-      "url": "https://pbx.fm/2d6l",
+      "title": "For queen and cunty",
+      "url": "https://pbx.fm/2dkc",
       "date": "2026-12-08"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Meloni abstains as La Scala opens with Ukraine moment",
-      "url": "https://slippedisc.com/2026/12/meloni-abstains-as-la-scala-opens-with-ukraine-memorial/?utm_source=rss&utm_medium=rss&utm_campaign=meloni-abstains-as-la-scala-opens-with-ukraine-memorial",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Franco Vassallo, Kateřina Kněžíková, Jessica Pratt, Lisette Oropesa, Lawrence Brownlee & Elīna Garanča Lead Teatro Colon’s 2027 Season",
-      "url": "https://operawire.com/franco-vassallo-katerina-knezikova-jessica-pratt-lisette-oropesa-lawrence-brownlee-elina-garanca-lead-teatro-colons-2027-season/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Las Vegas Sinfonietta to Showcase ‘Holiday Classics, Night in Vienna!’",
-      "url": "https://operawire.com/las-vegas-sinfonietta-to-showcase-holiday-classics-night-in-vienna/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Best of 2026: OperaWire’s Top Ten Rising Stars 2026",
-      "url": "https://operawire.com/best-of-2026-operawires-top-ten-rising-stars-2026/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Bergen International Festival Announces 75th Anniversary Season Featuring Victoria Randem & Christina Nilsson",
-      "url": "https://operawire.com/bergen-international-festival-announces-75th-anniversary-season-featuring-victoria-randem-christina-nilsson/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "London Opera Ensemble to Premiere With ‘Rodelinda’",
-      "url": "https://operawire.com/london-opera-ensemble-to-premiere-with-rodelinda/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Royal Ballet & Opera 2026-27 Review: Un Ballo in Maschera",
-      "url": "https://operawire.com/royal-ballet-opera-2026-27-review-un-ballo-in-maschera/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Metropolitan Opera’s First-Ever ‘The Magic Flute’ HD Transmission Returns to Cinemas",
-      "url": "https://operawire.com/metropolitan-operas-first-ever-the-magic-flute-hd-transmission-returns-to-cinemas/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "OperaWire",
-      "title": "OperaWire Celebrates 10 Years on New Podcast",
-      "url": "https://operawire.com/operawire-celebrates-10-years-on-new-podcast/",
-      "date": "2026-12-08"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Boston’s Nelsons campaigners gear up for Christmas",
-      "url": "https://slippedisc.com/2026/12/boston-nelsons-capmaigners-gear-up-for-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=boston-nelsons-capmaigners-gear-up-for-christmas",
-      "date": "2026-12-07"
     }
   ],
   "schedule_updates": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+      "title": "Carmen",
+      "url": "https://www.rbo.org.uk/production/carmen-damiano-michieletto?mode=cinema"
     },
     {
-      "date": "2026-12-08",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-08/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "维也纳国家歌剧院",
-      "title": "La Bohème (Giacomo Puccini)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "苏黎世歌剧院",
-      "title": "open space stimme",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
+      "date": "2026-12-09",
+      "house": "伦敦皇家歌剧院",
+      "title": "Manon",
+      "url": "https://www.rbo.org.uk/production/manon-kenneth-macmillan"
     },
     {
       "date": "2026-12-09",
@@ -135,6 +111,24 @@
       "house": "悉尼歌剧院",
       "title": "Handel’s Messiah",
       "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "Carmen",
+      "url": "https://www.rbo.org.uk/production/carmen-damiano-michieletto?mode=cinema"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "Manon",
+      "url": "https://www.rbo.org.uk/production/manon-kenneth-macmillan"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     },
     {
       "date": "2026-12-10",
@@ -261,34 +255,16 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+      "title": "Carmen",
+      "url": "https://www.rbo.org.uk/production/carmen-damiano-michieletto?mode=cinema"
     },
     {
-      "date": "2026-12-08",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-08/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "维也纳国家歌剧院",
-      "title": "La Bohème (Giacomo Puccini)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-08/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-08",
-      "house": "苏黎世歌剧院",
-      "title": "open space stimme",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
+      "date": "2026-12-09",
+      "house": "伦敦皇家歌剧院",
+      "title": "Manon",
+      "url": "https://www.rbo.org.uk/production/manon-kenneth-macmillan"
     },
     {
       "date": "2026-12-09",
@@ -319,6 +295,24 @@
       "house": "悉尼歌剧院",
       "title": "Handel’s Messiah",
       "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "Carmen",
+      "url": "https://www.rbo.org.uk/production/carmen-damiano-michieletto?mode=cinema"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "Manon",
+      "url": "https://www.rbo.org.uk/production/manon-kenneth-macmillan"
+    },
+    {
+      "date": "2026-12-10",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     },
     {
       "date": "2026-12-10",
