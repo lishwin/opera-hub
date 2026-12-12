@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T16:01:37+00:00",
+  "updated_at": "2026-12-12T15:19:55+00:00",
   "stats": {
     "houses": 14,
-    "performances": 938,
+    "performances": 916,
     "news": 300,
     "artists": 9
   },
@@ -48,42 +48,6 @@
       "house": "维也纳国家歌剧院",
       "title": "Wolfgang Amadeus Mozart Die Zauber­flöte (Wolfgang Amadeus Mozart)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-12/"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht",
-      "url": "https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-1500-16160"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "John Neumeier DER NUSSKNACKER (John Neumeier)",
-      "url": "https://www.staatsoper.de/stuecke/der-nussknacker/2026-12-12-1930-16161"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Beyond Holy Night: Ein Weihnachtskonzert",
-      "url": "https://www.staatsoper.de/stuecke/beyond-holy-night-ein-weihnachtskonzert-2/2026-12-12-1900-16450"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht",
-      "url": "https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-2000-16162"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "苏黎世歌剧院",
-      "title": "Preview «La traviata»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/preview-la-traviata/"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
     },
     {
       "date": "2026-12-12",
@@ -144,18 +108,6 @@
       "house": "巴黎歌剧院",
       "title": "Parle-moi de Carmen, mes parents et moi",
       "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/parle-moi-de-carmen-mes-parents-et-moi"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Giuseppe Verdi LA TRAVIATA (Giuseppe Verdi)",
-      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-13-1800-16164"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Benefizgala der Rudolf Pichlmayr-Stiftung",
-      "url": "https://www.staatsoper.de/stuecke/benefizkonzert-der-rudolf-pichlmayr-stiftung/2026-12-13-1830-16839"
     },
     {
       "date": "2026-12-13",
@@ -309,12 +261,6 @@
     },
     {
       "date": "2026-12-16",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Giuseppe Verdi LA TRAVIATA (Giuseppe Verdi)",
-      "url": "https://www.staatsoper.de/stuecke/la-traviata/2026-12-16-1900-16165"
-    },
-    {
-      "date": "2026-12-16",
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
@@ -411,12 +357,6 @@
     },
     {
       "date": "2026-12-18",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "John Neumeier DER NUSSKNACKER (John Neumeier)",
-      "url": "https://www.staatsoper.de/stuecke/der-nussknacker/2026-12-18-1930-16166"
-    },
-    {
-      "date": "2026-12-18",
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
@@ -471,12 +411,6 @@
     },
     {
       "date": "2026-12-19",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Nikolai Rimski-Korsakow Die Nacht vor Weihnachten (Nikolai Rimski-Korsakow)",
-      "url": "https://www.staatsoper.de/stuecke/die-nacht-vor-weihnachten/2026-12-19-1800-16167"
-    },
-    {
-      "date": "2026-12-19",
       "house": "苏黎世歌剧院",
       "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
@@ -486,6 +420,72 @@
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "苏黎世歌剧院",
+      "title": "Cathy Marston Romeo und Julia (Cathy Marston)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "悉尼歌剧院",
+      "title": "New Currents",
+      "url": "https://www.sydneyoperahouse.com/classical-music/new-currents"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "维也纳国家歌剧院",
+      "title": "Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-20/"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "维也纳国家歌剧院",
+      "title": "Hector Berlioz La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-20/"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Mimì & Teo and… The Room of Gifts",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/concerts-for-children/mimi-teo-and-the-room-of-gifts.html"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Christmas Concert / Myung-Whun Chung",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/exceptional-concerts/concerto-di-natale-myung-whun-chung.html"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "苏黎世歌剧院",
+      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-20",
+      "house": "苏黎世歌剧院",
+      "title": "Giuseppe Verdi La traviata (Giuseppe Verdi)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
+    },
+    {
+      "date": "2026-12-21",
+      "house": "伦敦皇家歌剧院",
+      "title": "Recitals at Lunch",
+      "url": "https://www.rbo.org.uk/production/recitals-at-lunch"
+    },
+    {
+      "date": "2026-12-21",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     }
   ]
 }

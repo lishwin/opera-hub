@@ -1,20 +1,38 @@
 📰 歌剧日报 · 2026-12-12
 
 ▍今日要闻
-- Met replaces Putin star ｜ Slipped Disc  https://slippedisc.com/2026/12/met-replaces-putin-star/?utm_source=rss&utm_medium=rss&utm_campaign=met-replaces-putin-star
-- Opera Meets Film: Recalling Cinematic Legacies, Pt. 4: The Mikado ｜ OperaWire  https://operawire.com/opera-meets-film-recalling-cinematic-legacies-pt-4-the-mikado/
-- Teatro Comunale di Ferrara to Present ‘L’anno che verrà’ ｜ OperaWire  https://operawire.com/teatro-comunale-di-ferrara-to-present-lanno-che-verra/
-- There’s a Thomas Mann film on release. Now add an opera ｜ Slipped Disc  https://slippedisc.com/2026/12/blossoming-new-opera/?utm_source=rss&utm_medium=rss&utm_campaign=blossoming-new-opera
-- Toledo Opera to Present ‘Holiday Cabaret’ ｜ OperaWire  https://operawire.com/toledo-opera-to-present-holiday-cabaret/
-- Metropolitan Opera 2026-27 Review: Maria Stuarda ｜ OperaWire  https://operawire.com/metropolitan-opera-2026-27-review-maria-stuarda/
-- Sara Jakubiak to Headline Dutch National Opera’s ‘Salome’ ｜ OperaWire  https://operawire.com/sara-jakubiak-to-headline-dutch-national-operas-salome/
-- Pittsburgh Opera to Present ‘Partenope’ with Léa Nayak & Maya Davis ｜ OperaWire  https://operawire.com/pittsburgh-opera-to-present-partenope-with-lea-nayak-maya-davis/
-- Cast Change: Ewa Płonka Joins The Dallas Opera’s ‘Turandot’ ｜ OperaWire  https://operawire.com/cast-change-ewa-plonka-joins-the-dallas-operas-turandot/
-- Royal Liverpool Philharmonic Announces New Chief Conductor ｜ OperaWire  https://operawire.com/royal-liverpool-philharmonic-announces-new-chief-conductor/
-- National Opera of Ukraine Launches Fundraiser for Restoration of Theater ｜ OperaWire  https://operawire.com/national-opera-of-ukraine-launches-fundraiser-for-restoration-of-theater/
+- Opera Australia Announces Cast of ‘Aida on Sydney Harbour’ ｜ OperaWire  https://operawire.com/opera-australia-announces-cast-of-aida-on-sydney-harbour/
+- Randall Scotting Joins Quintana Artist Management Roster ｜ OperaWire  https://operawire.com/randall-scotting-joins-quintana-artist-management-roster/
+- Jenůfa at the Met ｜ Opera Today  https://operatoday.com/2026/12/jenufa-at-the-met/
+- Performing Arts Laboratory Reveals Participants for 2026-27 Opera Camp Composition, Libretto and Illustration Program ｜ OperaWire  https://operawire.com/performing-arts-laboratory-reveals-participants-for-2026-27-opera-camp-composition-libretto-and-illustration-program/
+- PostClassical Ensemble to Honor Tania León With ‘Amazing Grace’ Concert ｜ OperaWire  https://operawire.com/postclassical-ensemble-to-honor-tania-leon-with-amazing-grace-concert/
+- Hudson Hall to Present Händel’s ‘Deidamia’ ｜ OperaWire  https://operawire.com/hudson-hall-to-present-handels-deidamia/
+- Christine Goerke to Headline Princeton Symphony Orchestra Concert This January ｜ OperaWire  https://operawire.com/christine-goerke-to-headline-princeton-symphony-orchestra-concert-this-january/
+- Teatro San Carlo 2026-27 Review: Luisa Miller (Cast A) ｜ OperaWire  https://operawire.com/teatro-san-carlo-2026-27-review-luisa-miller-cast-a/
+- Exit, pursued by a bear ｜ Parterre Box  https://pbx.fm/2dl7
 
 ▍排期更新
-今日暂无排期更新
+- 2026-12-12 伦敦皇家歌剧院：Make and Believe: Crafts and Dressing up  https://www.rbo.org.uk/production/make-and-believe
+- 2026-12-12 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-12 伦敦皇家歌剧院：Tinsel and Tales: Stories around the Tree  https://www.rbo.org.uk/production/tinsel-and-tales
+- 2026-12-12 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
+- 2026-12-12 维也纳国家歌剧院：Chamber Music  https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-12-12/
+- 2026-12-12 维也纳国家歌剧院：Open Adult Ballet Class  https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-12-12/
+- 2026-12-12 维也纳国家歌剧院：Die Zauber­flöte (Wolfgang Amadeus Mozart)  https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-12/
+- 2026-12-12 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-12 苏黎世歌剧院：Das Rheingold (Richard Wagner)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
+- 2026-12-12 悉尼歌剧院：Handel’s Messiah  https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah
+- 2026-12-13 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-13 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
+- 2026-12-13 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-13/
+- 2026-12-13 维也纳国家歌剧院：La Bohème (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-13/
+- 2026-12-13 米兰斯卡拉歌剧院：Mendelssohn e Bruch | Members of the Teatro alla Scala Orchestra  https://www.teatroallascala.org/en/season/2026-2027/concerts/chamber-music-at-toscanini-boxes-foyer/mendelssohn-e-bruch-members-of-the-teatro-alla-scala-orchestra.html
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -41,11 +59,17 @@
 - 2026-12-12 维也纳国家歌剧院：Chamber Music  https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-12-12/
 - 2026-12-12 维也纳国家歌剧院：Open Adult Ballet Class  https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-12-12/
 - 2026-12-12 维也纳国家歌剧院：Die Zauber­flöte (Wolfgang Amadeus Mozart)  https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-12/
-- 2026-12-12 慕尼黑巴伐利亚国家歌剧院：Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht  https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-1500-16160
-- 2026-12-12 慕尼黑巴伐利亚国家歌剧院：DER NUSSKNACKER (John Neumeier)  https://www.staatsoper.de/stuecke/der-nussknacker/2026-12-12-1930-16161
-- 2026-12-12 慕尼黑巴伐利亚国家歌剧院：Beyond Holy Night: Ein Weihnachtskonzert  https://www.staatsoper.de/stuecke/beyond-holy-night-ein-weihnachtskonzert-2/2026-12-12-1900-16450
-- 2026-12-12 慕尼黑巴伐利亚国家歌剧院：Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht  https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-2000-16162
-- 2026-12-12 苏黎世歌剧院：Preview «La traviata»  https://www.opernhaus.ch/spielplan/kalendarium/preview-la-traviata/
-- 2026-12-12 苏黎世歌剧院：Musikgeschichten «Der Zauberschatz im Rhein»  https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/
 - 2026-12-12 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
 - 2026-12-12 苏黎世歌剧院：Das Rheingold (Richard Wagner)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
+- 2026-12-12 悉尼歌剧院：Handel’s Messiah  https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah
+- 2026-12-13 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-13 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
+- 2026-12-13 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-13/
+- 2026-12-13 维也纳国家歌剧院：La Bohème (Giacomo Puccini)  https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-13/
+- 2026-12-13 米兰斯卡拉歌剧院：Mendelssohn e Bruch | Members of the Teatro alla Scala Orchestra  https://www.teatroallascala.org/en/season/2026-2027/concerts/chamber-music-at-toscanini-boxes-foyer/mendelssohn-e-bruch-members-of-the-teatro-alla-scala-orchestra.html

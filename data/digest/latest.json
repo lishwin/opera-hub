@@ -1,75 +1,154 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-11T16:01:37+00:00",
+  "generated_at": "2026-12-12T15:19:55+00:00",
   "news": [
     {
-      "source": "Slipped Disc",
-      "title": "Met replaces Putin star",
-      "url": "https://slippedisc.com/2026/12/met-replaces-putin-star/?utm_source=rss&utm_medium=rss&utm_campaign=met-replaces-putin-star",
+      "source": "OperaWire",
+      "title": "Opera Australia Announces Cast of ‘Aida on Sydney Harbour’",
+      "url": "https://operawire.com/opera-australia-announces-cast-of-aida-on-sydney-harbour/",
+      "date": "2026-12-12"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Randall Scotting Joins Quintana Artist Management Roster",
+      "url": "https://operawire.com/randall-scotting-joins-quintana-artist-management-roster/",
+      "date": "2026-12-12"
+    },
+    {
+      "source": "Opera Today",
+      "title": "Jenůfa at the Met",
+      "url": "https://operatoday.com/2026/12/jenufa-at-the-met/",
       "date": "2026-12-11"
     },
     {
       "source": "OperaWire",
-      "title": "Opera Meets Film: Recalling Cinematic Legacies, Pt. 4: The Mikado",
-      "url": "https://operawire.com/opera-meets-film-recalling-cinematic-legacies-pt-4-the-mikado/",
+      "title": "Performing Arts Laboratory Reveals Participants for 2026-27 Opera Camp Composition, Libretto and Illustration Program",
+      "url": "https://operawire.com/performing-arts-laboratory-reveals-participants-for-2026-27-opera-camp-composition-libretto-and-illustration-program/",
       "date": "2026-12-11"
     },
     {
       "source": "OperaWire",
-      "title": "Teatro Comunale di Ferrara to Present ‘L’anno che verrà’",
-      "url": "https://operawire.com/teatro-comunale-di-ferrara-to-present-lanno-che-verra/",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "There’s a Thomas Mann film on release. Now add an opera",
-      "url": "https://slippedisc.com/2026/12/blossoming-new-opera/?utm_source=rss&utm_medium=rss&utm_campaign=blossoming-new-opera",
+      "title": "PostClassical Ensemble to Honor Tania León With ‘Amazing Grace’ Concert",
+      "url": "https://operawire.com/postclassical-ensemble-to-honor-tania-leon-with-amazing-grace-concert/",
       "date": "2026-12-11"
     },
     {
       "source": "OperaWire",
-      "title": "Toledo Opera to Present ‘Holiday Cabaret’",
-      "url": "https://operawire.com/toledo-opera-to-present-holiday-cabaret/",
+      "title": "Hudson Hall to Present Händel’s ‘Deidamia’",
+      "url": "https://operawire.com/hudson-hall-to-present-handels-deidamia/",
       "date": "2026-12-11"
     },
     {
       "source": "OperaWire",
-      "title": "Metropolitan Opera 2026-27 Review: Maria Stuarda",
-      "url": "https://operawire.com/metropolitan-opera-2026-27-review-maria-stuarda/",
+      "title": "Christine Goerke to Headline Princeton Symphony Orchestra Concert This January",
+      "url": "https://operawire.com/christine-goerke-to-headline-princeton-symphony-orchestra-concert-this-january/",
       "date": "2026-12-11"
     },
     {
       "source": "OperaWire",
-      "title": "Sara Jakubiak to Headline Dutch National Opera’s ‘Salome’",
-      "url": "https://operawire.com/sara-jakubiak-to-headline-dutch-national-operas-salome/",
+      "title": "Teatro San Carlo 2026-27 Review: Luisa Miller (Cast A)",
+      "url": "https://operawire.com/teatro-san-carlo-2026-27-review-luisa-miller-cast-a/",
       "date": "2026-12-11"
     },
     {
-      "source": "OperaWire",
-      "title": "Pittsburgh Opera to Present ‘Partenope’ with Léa Nayak & Maya Davis",
-      "url": "https://operawire.com/pittsburgh-opera-to-present-partenope-with-lea-nayak-maya-davis/",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Cast Change: Ewa Płonka Joins The Dallas Opera’s ‘Turandot’",
-      "url": "https://operawire.com/cast-change-ewa-plonka-joins-the-dallas-operas-turandot/",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Royal Liverpool Philharmonic Announces New Chief Conductor",
-      "url": "https://operawire.com/royal-liverpool-philharmonic-announces-new-chief-conductor/",
-      "date": "2026-12-11"
-    },
-    {
-      "source": "OperaWire",
-      "title": "National Opera of Ukraine Launches Fundraiser for Restoration of Theater",
-      "url": "https://operawire.com/national-opera-of-ukraine-launches-fundraiser-for-restoration-of-theater/",
+      "source": "Parterre Box",
+      "title": "Exit, pursued by a bear",
+      "url": "https://pbx.fm/2dl7",
       "date": "2026-12-11"
     }
   ],
-  "schedule_updates": [],
+  "schedule_updates": [
+    {
+      "date": "2026-12-12",
+      "house": "伦敦皇家歌剧院",
+      "title": "Make and Believe: Crafts and Dressing up",
+      "url": "https://www.rbo.org.uk/production/make-and-believe"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "伦敦皇家歌剧院",
+      "title": "Tinsel and Tales: Stories around the Tree",
+      "url": "https://www.rbo.org.uk/production/tinsel-and-tales"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "维也纳国家歌剧院",
+      "title": "Chamber Music",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-12-12/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "维也纳国家歌剧院",
+      "title": "Open Adult Ballet Class",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-12-12/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "维也纳国家歌剧院",
+      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-12/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "苏黎世歌剧院",
+      "title": "Das Rheingold (Richard Wagner)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "悉尼歌剧院",
+      "title": "Handel’s Messiah",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Magic Flute",
+      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "维也纳国家歌剧院",
+      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-13/"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "维也纳国家歌剧院",
+      "title": "La Bohème (Giacomo Puccini)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-13/"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Mendelssohn e Bruch | Members of the Teatro alla Scala Orchestra",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/chamber-music-at-toscanini-boxes-foyer/mendelssohn-e-bruch-members-of-the-teatro-alla-scala-orchestra.html"
+    }
+  ],
   "artists": [
     {
       "name": "基里尔·别特连科",
@@ -207,42 +286,6 @@
     },
     {
       "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht",
-      "url": "https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-1500-16160"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "DER NUSSKNACKER (John Neumeier)",
-      "url": "https://www.staatsoper.de/stuecke/der-nussknacker/2026-12-12-1930-16161"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Beyond Holy Night: Ein Weihnachtskonzert",
-      "url": "https://www.staatsoper.de/stuecke/beyond-holy-night-ein-weihnachtskonzert-2/2026-12-12-1900-16450"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "慕尼黑巴伐利亚国家歌剧院",
-      "title": "Weihnachten mit OperaBrass: Mit Sternenklang und Kerzenlicht",
-      "url": "https://www.staatsoper.de/stuecke/weihnachten-mit-operabrass/2026-12-12-2000-16162"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "苏黎世歌剧院",
-      "title": "Preview «La traviata»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/preview-la-traviata/"
-    },
-    {
-      "date": "2026-12-12",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
-    },
-    {
-      "date": "2026-12-12",
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
@@ -252,6 +295,42 @@
       "house": "苏黎世歌剧院",
       "title": "Das Rheingold (Richard Wagner)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
+    },
+    {
+      "date": "2026-12-12",
+      "house": "悉尼歌剧院",
+      "title": "Handel’s Messiah",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Magic Flute",
+      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "维也纳国家歌剧院",
+      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-13/"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "维也纳国家歌剧院",
+      "title": "La Bohème (Giacomo Puccini)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-13/"
+    },
+    {
+      "date": "2026-12-13",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Mendelssohn e Bruch | Members of the Teatro alla Scala Orchestra",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/chamber-music-at-toscanini-boxes-foyer/mendelssohn-e-bruch-members-of-the-teatro-alla-scala-orchestra.html"
     }
   ]
 }
