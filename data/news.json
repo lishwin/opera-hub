@@ -1,5 +1,55 @@
 [
   {
+    "id": "parterre:https://pbx.fm/2d6w",
+    "source": "parterre",
+    "source_name": "Parterre Box",
+    "title": "Teleport me back to Klaus Nomi singing Samson and Delilah",
+    "url": "https://pbx.fm/2d6w",
+    "summary": "It marked the beginning of my awareness of opera as queer culture and the fact that performances of \"classical\" repertoire could be colorful and weird.",
+    "published": "2026-12-13T11:00:46+00:00",
+    "fetched_at": "2026-12-13T14:03:44+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/toleda-opera-announces-holiday-cabaret/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Toledo Opera Announces ‘Holiday Cabaret’",
+    "url": "https://operawire.com/toleda-opera-announces-holiday-cabaret/",
+    "summary": "<p>Toledo Opera is set to showcase its &#8220;Holiday Cabaret&#8221; on Friday, Dec. 18, at 7 p.m. at the Toledo Club. The program, which will feature members of the Toledo Opera Chorus, will include arias, musical theater selections and holiday songs, with Artistic Director Kevin Bylsma serving as host. What better way to leave the hustle and bustle of holiday shopping&#160;{&#8230;}</p>\n<p>The p",
+    "published": "2026-12-13T05:00:07+00:00",
+    "fetched_at": "2026-12-13T14:03:43+00:00"
+  },
+  {
+    "id": "slippedisc:https://slippedisc.com/2026/12/leipzigs-new-chief-jumps-in-for-berlin/?utm_source=rss&utm_medium=rss&utm_campaign=leipzigs-new-chief-jumps-in-for-berlin",
+    "source": "slippedisc",
+    "source_name": "Slipped Disc",
+    "title": "Leipzig’s new chief jumps in for Berlin",
+    "url": "https://slippedisc.com/2026/12/leipzigs-new-chief-jumps-in-for-berlin/?utm_source=rss&utm_medium=rss&utm_campaign=leipzigs-new-chief-jumps-in-for-berlin",
+    "summary": "<p>Statement from Deutsche Oper Berlin: CHANGE OF CASTING...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/12/leipzigs-new-chief-jumps-in-for-berlin/\">Leipzig&#8217;s new chief jumps in for Berlin</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
+    "published": "2026-12-12T21:17:24+00:00",
+    "fetched_at": "2026-12-13T14:03:45+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/boston-symphony-orchestra-stands-by-vladislav-sulimsky-hiring/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Boston Symphony Orchestra Stands by Vladislav Sulimsky Hiring",
+    "url": "https://operawire.com/boston-symphony-orchestra-stands-by-vladislav-sulimsky-hiring/",
+    "summary": "<p>Even after Ukrainian activists threatened to protest the performances of Vladislav Sulimsky at the Boston Symphony Orchestra, the orchestra has announced that it will stand by the Belorussian baritone. In a statement obtained by the Boston Globe, the Symphony said, “Since its founding, the BSO has sought to inspire audiences and to bring people together through extraordinary music and performan",
+    "published": "2026-12-12T19:39:33+00:00",
+    "fetched_at": "2026-12-13T14:03:43+00:00"
+  },
+  {
+    "id": "slippedisc:https://slippedisc.com/2026/12/paris-opera-its-on-strike-again-tonight/?utm_source=rss&utm_medium=rss&utm_campaign=paris-opera-its-on-strike-again-tonight",
+    "source": "slippedisc",
+    "source_name": "Slipped Disc",
+    "title": "Paris Opéra is on strike again tonight",
+    "url": "https://slippedisc.com/2026/12/paris-opera-its-on-strike-again-tonight/?utm_source=rss&utm_medium=rss&utm_campaign=paris-opera-its-on-strike-again-tonight",
+    "summary": "<p>Turandot has been cancelled &#8211; for the second...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/12/paris-opera-its-on-strike-again-tonight/\">Paris Opéra is on strike again tonight</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
+    "published": "2026-12-12T18:32:48+00:00",
+    "fetched_at": "2026-12-13T14:03:45+00:00"
+  },
+  {
     "id": "operawire:https://operawire.com/opera-australia-announces-cast-of-aida-on-sydney-harbour/",
     "source": "operawire",
     "source_name": "OperaWire",
@@ -2948,55 +2998,5 @@
     "summary": "<p>The Gangneung City Symphony is to stage Wagner&#8217;s...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/second-gen-conductor-stages-first-all-korean-ring/\">Second-gen conductor stages first all-Korean Ring</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
     "published": "2026-11-17T11:03:43+00:00",
     "fetched_at": "2026-11-18T08:08:31+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2d2e",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "Khovanshchina is better in translation",
-    "url": "https://pbx.fm/2d2e",
-    "summary": "Here's a curiosity - a really sumptuous cast and a live 1973 recording from RAI of Mussorgsky's <em>Khovanshchina</em> (Shostakovich version - possibly an Italian first) sung in Italian.",
-    "published": "2026-11-17T11:00:25+00:00",
-    "fetched_at": "2026-11-18T08:08:30+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/staatsoper-unter-den-linden-2026-2027-review-la-calisto/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Staatsoper Unter den Linden 2026-2027 Review: La Calisto",
-    "url": "https://operawire.com/staatsoper-unter-den-linden-2026-2027-review-la-calisto/",
-    "summary": "<p>The Berlin Baroque Opera Festival, Barocktage, has finally returned after a two-year absence. Serving as this edition’s flagship production, the Staatsoper Unter den Linden’s “La Calisto” proved well worth the wait. This new co-production with Theater an der Wien arrives precisely 30 years after René Jacobs’ landmark 1996 production of Francesco Cavalli’s work profoundly reshaped our appreciati",
-    "published": "2026-11-17T07:45:09+00:00",
-    "fetched_at": "2026-11-17T08:44:33+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/francesco-lodola-joins-international-jury-of-musicum-laude-2026/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Francesco Lodola Joins International Jury of Musicum Laude 2026",
-    "url": "https://operawire.com/francesco-lodola-joins-international-jury-of-musicum-laude-2026/",
-    "summary": "<p>Italian artist manager and founder of Ben Artists Management, Francesco Lodola has joined the international jury of Musicum Laude joining opera house directors, casting professionals and artist managers. The Musicum Laude 2026 is an international voice competition and will take place between Dec. 19 and 21 across Vienna, Oradea and Debrecen. The jury brings together prominent figures from the E",
-    "published": "2026-11-17T07:00:59+00:00",
-    "fetched_at": "2026-11-17T08:44:33+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/opera-southwest-to-present-the-farolitos-of-christmas-2/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Opera Southwest to Present ‘The Farolitos of Christmas’",
-    "url": "https://operawire.com/opera-southwest-to-present-the-farolitos-of-christmas-2/",
-    "summary": "<p>Opera Southwest is set to present the holiday tradition, “The Farolitos of Christmas.” The opera will be staged for the second year at the National Hispanic Cultural Center. Featuring music and a libretto by Héctor Armienta, the work will be staged by Alexandra Dietrich and will capture the spirit of New Mexico in winter: flickering light, faith, and family that endures.&#160;{&#8230;}</p>\n<p>T",
-    "published": "2026-11-17T05:00:20+00:00",
-    "fetched_at": "2026-11-17T08:44:33+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/national-sawdust-to-premierer-hailey-mcavoys-wholly-unwinding/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "National Sawdust to Premierer Hailey McAvoy’s ‘Wholly Unwinding’",
-    "url": "https://operawire.com/national-sawdust-to-premierer-hailey-mcavoys-wholly-unwinding/",
-    "summary": "<p>Mezzo-soprano Hailey McAvoy’s “Wholly Unwinding” will receive its New York premiere on Nov. 17 at National Sawdust. Presented by makemake, the work was commissioned, developed, and produced by Hogfish, the Maine-based regenerative arts company, which gave it a world premiere in Portland, Maine, in July 2026. McAvoy is the composer, lyricist, creator, and performer, and “Wholly Unwinding” marks ",
-    "published": "2026-11-17T01:25:17+00:00",
-    "fetched_at": "2026-11-17T08:44:33+00:00"
   }
 ]
