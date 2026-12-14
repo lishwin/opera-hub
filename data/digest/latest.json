@@ -1,99 +1,69 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T14:07:00+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T15:26:34+00:00",
   "news": [
     {
+      "source": "Slipped Disc",
+      "title": "Mendelssohn’s 6th symphony… now you can hear what’s left",
+      "url": "https://slippedisc.com/2026/12/mendelssohns-6th-symphony-now-you-can-hear-whats-left/?utm_source=rss&utm_medium=rss&utm_campaign=mendelssohns-6th-symphony-now-you-can-hear-whats-left",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "James Conlon lands another LA job",
+      "url": "https://slippedisc.com/2026/12/james-conlon-lands-another-la-job/?utm_source=rss&utm_medium=rss&utm_campaign=james-conlon-lands-another-la-job",
+      "date": "2026-12-14"
+    },
+    {
       "source": "Parterre Box",
-      "title": "Teleport me back to Klaus Nomi singing Samson and Delilah",
-      "url": "https://pbx.fm/2d6w",
+      "title": "Teleport me back to the first performance of Monteverdi’s Arianna",
+      "url": "https://pbx.fm/2d6z",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "An adversarial new opera where the audience become lawyers",
+      "url": "https://slippedisc.com/2026/12/an-adversarial-new-opera-where-the-audience-become-lawyers/?utm_source=rss&utm_medium=rss&utm_campaign=an-adversarial-new-opera-where-the-audience-become-lawyers",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Plácido Domingo, Bruno de Sá, Corinne Winters, & Aleksandra Kurzak Star in Central Music Square’s 2027 Season",
+      "url": "https://operawire.com/placido-domingo-bruno-de-sa-corinne-winters-aleksandra-kurzak-star-in-central-music-squares-2027-season/",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Vincenzo Scalera – The Pianist Behind The Singer",
+      "url": "https://operawire.com/vincenzo-scalera-the-pianist-behind-the-singer/",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Teatro Grattacielo Unveils 30th Season",
+      "url": "https://operawire.com/teatro-grattacielo-unveils-30th-season/",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "OperaWire",
+      "title": "English National Opera & London Coliseum Announce 2027 Season Featuring Zachary James, Heidi Stober, Lauren Snouffer & Anthony Roth Costanzo",
+      "url": "https://operawire.com/english-national-opera-london-coliseum-announce-2027-season-featuring-zachary-james-heidi-stober-lauren-snouffer-anthony-roth-costanzo/",
+      "date": "2026-12-14"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Hailey Clark Leads San Diego Opera’s ‘Susannah’",
+      "url": "https://operawire.com/hailey-clark-leads-san-diego-operas-susannah/",
       "date": "2026-12-13"
     },
     {
       "source": "OperaWire",
-      "title": "Toledo Opera Announces ‘Holiday Cabaret’",
-      "url": "https://operawire.com/toleda-opera-announces-holiday-cabaret/",
+      "title": "Prismatic Arts Ensemble to Present ‘Halleloo! A Drag Messiah Sing-a-long’",
+      "url": "https://operawire.com/prismatic-arts-ensemble-to-present-halleloo-a-drag-messiah-sing-a-long/",
       "date": "2026-12-13"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Leipzig’s new chief jumps in for Berlin",
-      "url": "https://slippedisc.com/2026/12/leipzigs-new-chief-jumps-in-for-berlin/?utm_source=rss&utm_medium=rss&utm_campaign=leipzigs-new-chief-jumps-in-for-berlin",
-      "date": "2026-12-12"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Boston Symphony Orchestra Stands by Vladislav Sulimsky Hiring",
-      "url": "https://operawire.com/boston-symphony-orchestra-stands-by-vladislav-sulimsky-hiring/",
-      "date": "2026-12-12"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Paris Opéra is on strike again tonight",
-      "url": "https://slippedisc.com/2026/12/paris-opera-its-on-strike-again-tonight/?utm_source=rss&utm_medium=rss&utm_campaign=paris-opera-its-on-strike-again-tonight",
-      "date": "2026-12-12"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-13",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Magic Flute",
-      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-13/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "维也纳国家歌剧院",
-      "title": "La Bohème (Giacomo Puccini)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-13/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Mendelssohn e Bruch | Members of the Teatro alla Scala Orchestra",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/chamber-music-at-toscanini-boxes-foyer/mendelssohn-e-bruch-members-of-the-teatro-alla-scala-orchestra.html"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "苏黎世歌剧院",
-      "title": "Elektra (Richard Strauss Opernhaustag)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "悉尼歌剧院",
-      "title": "Handel’s Messiah",
-      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
-    },
     {
       "date": "2026-12-14",
       "house": "伦敦皇家歌剧院",
@@ -123,6 +93,66 @@
       "house": "米兰斯卡拉歌剧院",
       "title": "L'elisir d'amore for children",
       "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Filarmonica della Scala's concert conducted by Michele Gamba",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "巴黎歌剧院",
+      "title": "Maurice Ravel / Thomas Adès / Edward Elgar",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "苏黎世歌剧院",
+      "title": "Liederabend Bryn Terfel",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "维也纳国家歌剧院",
+      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker - UNDER30 Preview (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "Manon Lescaut (Giacomo Puccini)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "open space stimme",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
     }
   ],
   "artists": [
@@ -219,66 +249,6 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-13",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Magic Flute",
-      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-13/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "维也纳国家歌剧院",
-      "title": "La Bohème (Giacomo Puccini)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-boheme/2026-12-13/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Mendelssohn e Bruch | Members of the Teatro alla Scala Orchestra",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/chamber-music-at-toscanini-boxes-foyer/mendelssohn-e-bruch-members-of-the-teatro-alla-scala-orchestra.html"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "苏黎世歌剧院",
-      "title": "Elektra (Richard Strauss Opernhaustag)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
-    },
-    {
-      "date": "2026-12-13",
-      "house": "悉尼歌剧院",
-      "title": "Handel’s Messiah",
-      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah"
-    },
-    {
       "date": "2026-12-14",
       "house": "伦敦皇家歌剧院",
       "title": "Stay Tuned",
@@ -307,6 +277,66 @@
       "house": "米兰斯卡拉歌剧院",
       "title": "L'elisir d'amore for children",
       "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Filarmonica della Scala's concert conducted by Michele Gamba",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "巴黎歌剧院",
+      "title": "Maurice Ravel / Thomas Adès / Edward Elgar",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-14",
+      "house": "苏黎世歌剧院",
+      "title": "Liederabend Bryn Terfel",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "维也纳国家歌剧院",
+      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker - UNDER30 Preview (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "Manon Lescaut (Giacomo Puccini)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-15",
+      "house": "苏黎世歌剧院",
+      "title": "open space stimme",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
     }
   ]
 }
