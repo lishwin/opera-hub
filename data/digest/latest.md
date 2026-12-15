@@ -1,33 +1,19 @@
-📰 歌剧日报 · 2026-12-14
+📰 歌剧日报 · 2026-12-16
 
 ▍今日要闻
-- Mendelssohn’s 6th symphony… now you can hear what’s left ｜ Slipped Disc  https://slippedisc.com/2026/12/mendelssohns-6th-symphony-now-you-can-hear-whats-left/?utm_source=rss&utm_medium=rss&utm_campaign=mendelssohns-6th-symphony-now-you-can-hear-whats-left
-- James Conlon lands another LA job ｜ Slipped Disc  https://slippedisc.com/2026/12/james-conlon-lands-another-la-job/?utm_source=rss&utm_medium=rss&utm_campaign=james-conlon-lands-another-la-job
-- Teleport me back to the first performance of Monteverdi’s Arianna ｜ Parterre Box  https://pbx.fm/2d6z
-- An adversarial new opera where the audience become lawyers ｜ Slipped Disc  https://slippedisc.com/2026/12/an-adversarial-new-opera-where-the-audience-become-lawyers/?utm_source=rss&utm_medium=rss&utm_campaign=an-adversarial-new-opera-where-the-audience-become-lawyers
-- Plácido Domingo, Bruno de Sá, Corinne Winters, & Aleksandra Kurzak Star in Central Music Square’s 2027 Season ｜ OperaWire  https://operawire.com/placido-domingo-bruno-de-sa-corinne-winters-aleksandra-kurzak-star-in-central-music-squares-2027-season/
-- Vincenzo Scalera – The Pianist Behind The Singer ｜ OperaWire  https://operawire.com/vincenzo-scalera-the-pianist-behind-the-singer/
-- Teatro Grattacielo Unveils 30th Season ｜ OperaWire  https://operawire.com/teatro-grattacielo-unveils-30th-season/
-- English National Opera & London Coliseum Announce 2027 Season Featuring Zachary James, Heidi Stober, Lauren Snouffer & Anthony Roth Costanzo ｜ OperaWire  https://operawire.com/english-national-opera-london-coliseum-announce-2027-season-featuring-zachary-james-heidi-stober-lauren-snouffer-anthony-roth-costanzo/
-- Hailey Clark Leads San Diego Opera’s ‘Susannah’ ｜ OperaWire  https://operawire.com/hailey-clark-leads-san-diego-operas-susannah/
-- Prismatic Arts Ensemble to Present ‘Halleloo! A Drag Messiah Sing-a-long’ ｜ OperaWire  https://operawire.com/prismatic-arts-ensemble-to-present-halleloo-a-drag-messiah-sing-a-long/
+- Hanky panky ｜ Parterre Box  https://pbx.fm/2dkz
+- Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra ｜ Opera Today  https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/
+- Teleport me back to Barbara Hannigan in La Voix Humaine ｜ Parterre Box  https://pbx.fm/2d72
+- Cincinnati Opera & the University of Cincinnati College-Conservatory of Music to Preview ‘Fallingwater’ ｜ OperaWire  https://operawire.com/cincinnati-opera-and-the-university-of-cincinnati-college-conservatory-of-music-to-preview-fallingwater/
+- Carlotta Colombo, Lucía Caihuela, Nicolas Achten, & Carlo Vistoli Star in Innsbrucker Festwochen der Alten Musik’s 2027 Season ｜ OperaWire  https://operawire.com/carlotta-colombo-lucia-caihuela-nicolas-achten-carlo-vistoli-star-in-innsbrucker-festwochen-der-alten-musiks-2027-season/
+- Pavel Basov to Headline Mussorgsky Recitals in London ｜ OperaWire  https://operawire.com/pavel-basov-to-headline-mussorgsky-recitals-in-london/
+- Asmik Grigorian & Martin Muehle Lead Teatro La Fenice’s New Year’s Concert ｜ OperaWire  https://operawire.com/asmik-grigorian-martin-muehle-lead-teatro-la-fenices-new-years-concert/
+- VOX: American Voices Opera Lab Relaunches With Seven Partner Organizations ｜ OperaWire  https://operawire.com/vox-opera-lab-revival-guggenheim/
+- Four Young Artists to Present ‘Music Without Borders’ in London ｜ OperaWire  https://operawire.com/four-young-artists-to-present-music-without-borders-in-london/
+- Britten Pears Arts Presents 2027 Aldeburgh Festival ｜ OperaWire  https://operawire.com/britten-pears-arts-presents-2027-aldeburgh-festival/
 
 ▍排期更新
-- 2026-12-14 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
-- 2026-12-14 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-14 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-14/
-- 2026-12-14 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-14/
-- 2026-12-14 米兰斯卡拉歌剧院：L'elisir d'amore for children  https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
-- 2026-12-14 米兰斯卡拉歌剧院：Filarmonica della Scala's concert conducted by Michele Gamba  https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html
-- 2026-12-14 巴黎歌剧院：Maurice Ravel / Thomas Adès / Edward Elgar  https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412
-- 2026-12-14 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-14 苏黎世歌剧院：Liederabend Bryn Terfel  https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/
-- 2026-12-15 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
-- 2026-12-15 维也纳国家歌剧院：Die Zauber­flöte (Wolfgang Amadeus Mozart)  https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/
-- 2026-12-15 米兰斯卡拉歌剧院：The Nutcracker - UNDER30 Preview (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html
-- 2026-12-15 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-15 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
-- 2026-12-15 苏黎世歌剧院：open space stimme  https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/
+今日暂无排期更新
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -47,18 +33,18 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-14 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
-- 2026-12-14 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-14 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-14/
-- 2026-12-14 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-14/
-- 2026-12-14 米兰斯卡拉歌剧院：L'elisir d'amore for children  https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html
-- 2026-12-14 米兰斯卡拉歌剧院：Filarmonica della Scala's concert conducted by Michele Gamba  https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html
-- 2026-12-14 巴黎歌剧院：Maurice Ravel / Thomas Adès / Edward Elgar  https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412
-- 2026-12-14 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-14 苏黎世歌剧院：Liederabend Bryn Terfel  https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/
-- 2026-12-15 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
-- 2026-12-15 维也纳国家歌剧院：Die Zauber­flöte (Wolfgang Amadeus Mozart)  https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/
-- 2026-12-15 米兰斯卡拉歌剧院：The Nutcracker - UNDER30 Preview (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html
-- 2026-12-15 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-15 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
-- 2026-12-15 苏黎世歌剧院：open space stimme  https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/
+- 2026-12-16 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-16 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-16 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/
+- 2026-12-16 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
+- 2026-12-16 巴黎歌剧院：Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie  https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy
+- 2026-12-16 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-16 苏黎世歌剧院：open space tanz  https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/
+- 2026-12-16 苏黎世歌剧院：Elektra (Richard Strauss AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
+- 2026-12-17 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-17 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
+- 2026-12-17 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/
+- 2026-12-17 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-17 巴黎歌剧院：Concert-rencontre du 17 décembre  https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre
+- 2026-12-17 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-17 苏黎世歌剧院：Das Rheingold (Richard Wagner)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/

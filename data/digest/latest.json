@@ -1,160 +1,69 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T15:26:34+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T20:03:38+00:00",
   "news": [
     {
-      "source": "Slipped Disc",
-      "title": "Mendelssohn’s 6th symphony… now you can hear what’s left",
-      "url": "https://slippedisc.com/2026/12/mendelssohns-6th-symphony-now-you-can-hear-whats-left/?utm_source=rss&utm_medium=rss&utm_campaign=mendelssohns-6th-symphony-now-you-can-hear-whats-left",
-      "date": "2026-12-14"
+      "source": "Parterre Box",
+      "title": "Hanky panky",
+      "url": "https://pbx.fm/2dkz",
+      "date": "2026-12-15"
     },
     {
-      "source": "Slipped Disc",
-      "title": "James Conlon lands another LA job",
-      "url": "https://slippedisc.com/2026/12/james-conlon-lands-another-la-job/?utm_source=rss&utm_medium=rss&utm_campaign=james-conlon-lands-another-la-job",
-      "date": "2026-12-14"
+      "source": "Opera Today",
+      "title": "Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra",
+      "url": "https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/",
+      "date": "2026-12-15"
     },
     {
       "source": "Parterre Box",
-      "title": "Teleport me back to the first performance of Monteverdi’s Arianna",
-      "url": "https://pbx.fm/2d6z",
-      "date": "2026-12-14"
+      "title": "Teleport me back to Barbara Hannigan in La Voix Humaine",
+      "url": "https://pbx.fm/2d72",
+      "date": "2026-12-15"
     },
     {
-      "source": "Slipped Disc",
-      "title": "An adversarial new opera where the audience become lawyers",
-      "url": "https://slippedisc.com/2026/12/an-adversarial-new-opera-where-the-audience-become-lawyers/?utm_source=rss&utm_medium=rss&utm_campaign=an-adversarial-new-opera-where-the-audience-become-lawyers",
+      "source": "OperaWire",
+      "title": "Cincinnati Opera & the University of Cincinnati College-Conservatory of Music to Preview ‘Fallingwater’",
+      "url": "https://operawire.com/cincinnati-opera-and-the-university-of-cincinnati-college-conservatory-of-music-to-preview-fallingwater/",
+      "date": "2026-12-15"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Carlotta Colombo, Lucía Caihuela, Nicolas Achten, & Carlo Vistoli Star in Innsbrucker Festwochen der Alten Musik’s 2027 Season",
+      "url": "https://operawire.com/carlotta-colombo-lucia-caihuela-nicolas-achten-carlo-vistoli-star-in-innsbrucker-festwochen-der-alten-musiks-2027-season/",
+      "date": "2026-12-15"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Pavel Basov to Headline Mussorgsky Recitals in London",
+      "url": "https://operawire.com/pavel-basov-to-headline-mussorgsky-recitals-in-london/",
+      "date": "2026-12-15"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Asmik Grigorian & Martin Muehle Lead Teatro La Fenice’s New Year’s Concert",
+      "url": "https://operawire.com/asmik-grigorian-martin-muehle-lead-teatro-la-fenices-new-years-concert/",
+      "date": "2026-12-15"
+    },
+    {
+      "source": "OperaWire",
+      "title": "VOX: American Voices Opera Lab Relaunches With Seven Partner Organizations",
+      "url": "https://operawire.com/vox-opera-lab-revival-guggenheim/",
+      "date": "2026-12-15"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Four Young Artists to Present ‘Music Without Borders’ in London",
+      "url": "https://operawire.com/four-young-artists-to-present-music-without-borders-in-london/",
       "date": "2026-12-14"
     },
     {
       "source": "OperaWire",
-      "title": "Plácido Domingo, Bruno de Sá, Corinne Winters, & Aleksandra Kurzak Star in Central Music Square’s 2027 Season",
-      "url": "https://operawire.com/placido-domingo-bruno-de-sa-corinne-winters-aleksandra-kurzak-star-in-central-music-squares-2027-season/",
+      "title": "Britten Pears Arts Presents 2027 Aldeburgh Festival",
+      "url": "https://operawire.com/britten-pears-arts-presents-2027-aldeburgh-festival/",
       "date": "2026-12-14"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Vincenzo Scalera – The Pianist Behind The Singer",
-      "url": "https://operawire.com/vincenzo-scalera-the-pianist-behind-the-singer/",
-      "date": "2026-12-14"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Teatro Grattacielo Unveils 30th Season",
-      "url": "https://operawire.com/teatro-grattacielo-unveils-30th-season/",
-      "date": "2026-12-14"
-    },
-    {
-      "source": "OperaWire",
-      "title": "English National Opera & London Coliseum Announce 2027 Season Featuring Zachary James, Heidi Stober, Lauren Snouffer & Anthony Roth Costanzo",
-      "url": "https://operawire.com/english-national-opera-london-coliseum-announce-2027-season-featuring-zachary-james-heidi-stober-lauren-snouffer-anthony-roth-costanzo/",
-      "date": "2026-12-14"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Hailey Clark Leads San Diego Opera’s ‘Susannah’",
-      "url": "https://operawire.com/hailey-clark-leads-san-diego-operas-susannah/",
-      "date": "2026-12-13"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Prismatic Arts Ensemble to Present ‘Halleloo! A Drag Messiah Sing-a-long’",
-      "url": "https://operawire.com/prismatic-arts-ensemble-to-present-halleloo-a-drag-messiah-sing-a-long/",
-      "date": "2026-12-13"
     }
   ],
-  "schedule_updates": [
-    {
-      "date": "2026-12-14",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-14/"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-14/"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "L'elisir d'amore for children",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Filarmonica della Scala's concert conducted by Michele Gamba",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "巴黎歌剧院",
-      "title": "Maurice Ravel / Thomas Adès / Edward Elgar",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-14",
-      "house": "苏黎世歌剧院",
-      "title": "Liederabend Bryn Terfel",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "维也纳国家歌剧院",
-      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker - UNDER30 Preview (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "苏黎世歌剧院",
-      "title": "Manon Lescaut (Giacomo Puccini)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "苏黎世歌剧院",
-      "title": "open space stimme",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
-    }
-  ],
+  "schedule_updates": [],
   "artists": [
     {
       "name": "基里尔·别特连科",
@@ -249,94 +158,94 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "伦敦皇家歌剧院",
       "title": "Stay Tuned",
       "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "伦敦皇家歌剧院",
       "title": "The Nutcracker",
       "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     },
     {
-      "date": "2026-12-14",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-14/"
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "维也纳国家歌剧院",
       "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-14/"
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "米兰斯卡拉歌剧院",
-      "title": "L'elisir d'amore for children",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/great-operas-for-children/l-elisir-d-amore-for-children.html"
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
     },
     {
-      "date": "2026-12-14",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Filarmonica della Scala's concert conducted by Michele Gamba",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/charity-events/filarmonica-della-scala-s-concert-conducted-by-michele-gamba.html"
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "巴黎歌剧院",
-      "title": "Maurice Ravel / Thomas Adès / Edward Elgar",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/philharmonie-de-paris-1412"
+      "title": "Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "house": "苏黎世歌剧院",
-      "title": "Liederabend Bryn Terfel",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/liederabend-bryn-terfel-1/"
+      "title": "open space tanz",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "house": "苏黎世歌剧院",
+      "title": "Elektra (Richard Strauss AMAG Volksvorstellung)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
+    },
+    {
+      "date": "2026-12-17",
       "house": "伦敦皇家歌剧院",
-      "title": "Un ballo in maschera (A Masked Ball)",
-      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Magic Flute",
+      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
+    },
+    {
+      "date": "2026-12-17",
       "house": "维也纳国家歌剧院",
-      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-15/"
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker - UNDER30 Preview (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker-under30-preview.html"
+      "title": "The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
+      "house": "巴黎歌剧院",
+      "title": "Concert-rencontre du 17 décembre",
+      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre"
+    },
+    {
+      "date": "2026-12-17",
       "house": "苏黎世歌剧院",
       "title": "Musikalischer Adventskalender",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "house": "苏黎世歌剧院",
-      "title": "Manon Lescaut (Giacomo Puccini)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
-    },
-    {
-      "date": "2026-12-15",
-      "house": "苏黎世歌剧院",
-      "title": "open space stimme",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-stimme/"
+      "title": "Das Rheingold (Richard Wagner)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
     }
   ]
 }
