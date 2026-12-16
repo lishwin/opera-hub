@@ -1,19 +1,33 @@
 📰 歌剧日报 · 2026-12-16
 
 ▍今日要闻
-- Hanky panky ｜ Parterre Box  https://pbx.fm/2dkz
-- Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra ｜ Opera Today  https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/
-- Teleport me back to Barbara Hannigan in La Voix Humaine ｜ Parterre Box  https://pbx.fm/2d72
-- Cincinnati Opera & the University of Cincinnati College-Conservatory of Music to Preview ‘Fallingwater’ ｜ OperaWire  https://operawire.com/cincinnati-opera-and-the-university-of-cincinnati-college-conservatory-of-music-to-preview-fallingwater/
-- Carlotta Colombo, Lucía Caihuela, Nicolas Achten, & Carlo Vistoli Star in Innsbrucker Festwochen der Alten Musik’s 2027 Season ｜ OperaWire  https://operawire.com/carlotta-colombo-lucia-caihuela-nicolas-achten-carlo-vistoli-star-in-innsbrucker-festwochen-der-alten-musiks-2027-season/
-- Pavel Basov to Headline Mussorgsky Recitals in London ｜ OperaWire  https://operawire.com/pavel-basov-to-headline-mussorgsky-recitals-in-london/
-- Asmik Grigorian & Martin Muehle Lead Teatro La Fenice’s New Year’s Concert ｜ OperaWire  https://operawire.com/asmik-grigorian-martin-muehle-lead-teatro-la-fenices-new-years-concert/
-- VOX: American Voices Opera Lab Relaunches With Seven Partner Organizations ｜ OperaWire  https://operawire.com/vox-opera-lab-revival-guggenheim/
-- Four Young Artists to Present ‘Music Without Borders’ in London ｜ OperaWire  https://operawire.com/four-young-artists-to-present-music-without-borders-in-london/
-- Britten Pears Arts Presents 2027 Aldeburgh Festival ｜ OperaWire  https://operawire.com/britten-pears-arts-presents-2027-aldeburgh-festival/
+- Death of Croatia’s great opera star, 83 ｜ Slipped Disc  https://slippedisc.com/2026/12/death-of-croatias-great-opera-star-83/?utm_source=rss&utm_medium=rss&utm_campaign=death-of-croatias-great-opera-star-83
+- Mourning for an American opera creator ｜ Slipped Disc  https://slippedisc.com/2026/12/mourning-for-an-american-opera-creator/?utm_source=rss&utm_medium=rss&utm_campaign=mourning-for-an-american-opera-creator
+- Long life to early music leader ｜ Slipped Disc  https://slippedisc.com/2026/12/long-life-to-early-music-leader/?utm_source=rss&utm_medium=rss&utm_campaign=long-life-to-early-music-leader
+- Paris cancels Turandot as operagoers arrive ｜ Slipped Disc  https://slippedisc.com/2026/12/paris-cancels-turandot-as-operagoers-arrived/?utm_source=rss&utm_medium=rss&utm_campaign=paris-cancels-turandot-as-operagoers-arrived
+- Salzburg Festival Inaugurates Festival Centre on Herbert-von-Karajan-Platz ｜ OperaWire  https://operawire.com/salzburg-festival-inaugurates-festival-centre-on-herbert-von-karajan-platz/
+- Beethovenfest Bonn Launches Inaugural Beethoven Spring Festival ｜ OperaWire  https://operawire.com/beethovenfest-bonn-launches-inaugural-beethoven-spring-festival/
+- Pinchgut Opera 2026 Review: Semele ｜ OperaWire  https://operawire.com/pinchgut-opera-2026-review-semele/
+- Opéra de Paris 2026-27 Review: Turandot ｜ OperaWire  https://operawire.com/opera-de-paris-2026-27-review-turandot/
+- Opera Naples Acquires New Land for Theater & Pavarotti Museum ｜ OperaWire  https://operawire.com/opera-naples-acquires-new-land-for-theater-pavarotti-museum/
+- University of North Carolina School of the Arts ordered to Pay 700,000 to Two Graduate Victims Over Director’s Sexual Misconduct ｜ OperaWire  https://operawire.com/university-of-north-carolina-school-of-the-arts-ordered-to-pay-700000-to-two-graduate-victims-over-directors-sexual-misconduct/
 
 ▍排期更新
-今日暂无排期更新
+- 2026-12-16 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-16 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-16 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/
+- 2026-12-16 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
+- 2026-12-16 巴黎歌剧院：Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie  https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy
+- 2026-12-16 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-16 苏黎世歌剧院：open space tanz  https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/
+- 2026-12-16 苏黎世歌剧院：Elektra (Richard Strauss AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
+- 2026-12-17 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-17 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
+- 2026-12-17 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/
+- 2026-12-17 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-17 巴黎歌剧院：Concert-rencontre du 17 décembre  https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre
+- 2026-12-17 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-17 苏黎世歌剧院：Das Rheingold (Richard Wagner)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
