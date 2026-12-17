@@ -1,117 +1,69 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T12:05:11+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:52:58+00:00",
   "news": [
     {
+      "source": "OperaWire",
+      "title": "Florida Grand Opera Announces 2027 Miami International Festival of the Voice",
+      "url": "https://operawire.com/florida-grand-opera-announces-2027-miami-international-festival-of-the-voice/",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "John Holiday to Headline New Collaboration Between PENTATONE & Festival Orchestra of Lincoln Center",
+      "url": "https://operawire.com/john-holiday-to-headline-new-collaboration-between-pentatone-festival-orchestra-of-lincoln-center/",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Bach in the City to Present ‘Christmas Oratorio’",
+      "url": "https://operawire.com/bach-in-the-city-to-present-christmas-oratorio/",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Wiener Staatsoper 2026-27 Review: Ariadne auf Naxos",
+      "url": "https://operawire.com/wiener-staatsoper-2026-27-review-ariadne-auf-naxos/",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Cast Change: Marie Gautrot Joins Opéra de Monte-Carlo’s ‘La Vie parisienne’",
+      "url": "https://operawire.com/cast-change-marie-gautrot-joins-opera-de-monte-carlos-la-vie-parisienne/",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Obituary: Artistic Director Minnesota Opera Dale Johnson Dies",
+      "url": "https://operawire.com/obituary-artistic-director-minnesota-opera-dale-johnson-dies/",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "OperaWire",
+      "title": "The Atlanta Opera Announces Cast for 2029 ‘Ring Cycle’",
+      "url": "https://operawire.com/the-atlanta-opera-announces-cast-for-2029-ring-cycle/",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Denyce Graves to be Honored by Morgan State University",
+      "url": "https://operawire.com/denyce-graves-to-be-honored-by-morgan-state-university/",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Cast Change: Royal Opera House Announces Two New Queen of the Nights for ‘Die Zauberflöte’",
+      "url": "https://operawire.com/cast-change-royal-opera-house-announces-two-new-queen-of-the-nights-for-die-zauberflote/",
+      "date": "2026-12-16"
+    },
+    {
       "source": "Slipped Disc",
-      "title": "Death of Croatia’s great opera star, 83",
-      "url": "https://slippedisc.com/2026/12/death-of-croatias-great-opera-star-83/?utm_source=rss&utm_medium=rss&utm_campaign=death-of-croatias-great-opera-star-83",
+      "title": "Dunja’s last interview: What can music do? It opens the door, a crack…",
+      "url": "https://slippedisc.com/2026/12/dunjas-last-interview-what-can-music-do-it-opens-the-door-a-crack/?utm_source=rss&utm_medium=rss&utm_campaign=dunjas-last-interview-what-can-music-do-it-opens-the-door-a-crack",
       "date": "2026-12-16"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Mourning for an American opera creator",
-      "url": "https://slippedisc.com/2026/12/mourning-for-an-american-opera-creator/?utm_source=rss&utm_medium=rss&utm_campaign=mourning-for-an-american-opera-creator",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Long life to early music leader",
-      "url": "https://slippedisc.com/2026/12/long-life-to-early-music-leader/?utm_source=rss&utm_medium=rss&utm_campaign=long-life-to-early-music-leader",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Paris cancels Turandot as operagoers arrive",
-      "url": "https://slippedisc.com/2026/12/paris-cancels-turandot-as-operagoers-arrived/?utm_source=rss&utm_medium=rss&utm_campaign=paris-cancels-turandot-as-operagoers-arrived",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Salzburg Festival Inaugurates Festival Centre on Herbert-von-Karajan-Platz",
-      "url": "https://operawire.com/salzburg-festival-inaugurates-festival-centre-on-herbert-von-karajan-platz/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Beethovenfest Bonn Launches Inaugural Beethoven Spring Festival",
-      "url": "https://operawire.com/beethovenfest-bonn-launches-inaugural-beethoven-spring-festival/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Pinchgut Opera 2026 Review: Semele",
-      "url": "https://operawire.com/pinchgut-opera-2026-review-semele/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Opéra de Paris 2026-27 Review: Turandot",
-      "url": "https://operawire.com/opera-de-paris-2026-27-review-turandot/",
-      "date": "2026-12-15"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Opera Naples Acquires New Land for Theater & Pavarotti Museum",
-      "url": "https://operawire.com/opera-naples-acquires-new-land-for-theater-pavarotti-museum/",
-      "date": "2026-12-15"
-    },
-    {
-      "source": "OperaWire",
-      "title": "University of North Carolina School of the Arts ordered to Pay 700,000 to Two Graduate Victims Over Director’s Sexual Misconduct",
-      "url": "https://operawire.com/university-of-north-carolina-school-of-the-arts-ordered-to-pay-700000-to-two-graduate-victims-over-directors-sexual-misconduct/",
-      "date": "2026-12-15"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-16",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "巴黎歌剧院",
-      "title": "Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "苏黎世歌剧院",
-      "title": "open space tanz",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "苏黎世歌剧院",
-      "title": "Elektra (Richard Strauss AMAG Volksvorstellung)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
-    },
     {
       "date": "2026-12-17",
       "house": "伦敦皇家歌剧院",
@@ -153,6 +105,54 @@
       "house": "苏黎世歌剧院",
       "title": "Das Rheingold (Richard Wagner)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
+    },
+    {
+      "date": "2026-12-17",
+      "house": "悉尼歌剧院",
+      "title": "Lessons & Carols",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "维也纳国家歌剧院",
+      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-18/"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "苏黎世歌剧院",
+      "title": "Manon Lescaut (Giacomo Puccini)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
     }
   ],
   "artists": [
@@ -249,54 +249,6 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-16",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "维也纳国家歌剧院",
-      "title": "Onegin (John Cranko)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Otello (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "巴黎歌剧院",
-      "title": "Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "苏黎世歌剧院",
-      "title": "open space tanz",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/"
-    },
-    {
-      "date": "2026-12-16",
-      "house": "苏黎世歌剧院",
-      "title": "Elektra (Richard Strauss AMAG Volksvorstellung)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/"
-    },
-    {
       "date": "2026-12-17",
       "house": "伦敦皇家歌剧院",
       "title": "Stay Tuned",
@@ -337,6 +289,54 @@
       "house": "苏黎世歌剧院",
       "title": "Das Rheingold (Richard Wagner)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
+    },
+    {
+      "date": "2026-12-17",
+      "house": "悉尼歌剧院",
+      "title": "Lessons & Carols",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "伦敦皇家歌剧院",
+      "title": "Un ballo in maschera (A Masked Ball)",
+      "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "维也纳国家歌剧院",
+      "title": "Die Zauber­flöte (Wolfgang Amadeus Mozart)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-18/"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "苏黎世歌剧院",
+      "title": "Manon Lescaut (Giacomo Puccini)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
     }
   ]
 }

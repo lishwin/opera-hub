@@ -1,26 +1,18 @@
-📰 歌剧日报 · 2026-12-16
+📰 歌剧日报 · 2026-12-17
 
 ▍今日要闻
-- Death of Croatia’s great opera star, 83 ｜ Slipped Disc  https://slippedisc.com/2026/12/death-of-croatias-great-opera-star-83/?utm_source=rss&utm_medium=rss&utm_campaign=death-of-croatias-great-opera-star-83
-- Mourning for an American opera creator ｜ Slipped Disc  https://slippedisc.com/2026/12/mourning-for-an-american-opera-creator/?utm_source=rss&utm_medium=rss&utm_campaign=mourning-for-an-american-opera-creator
-- Long life to early music leader ｜ Slipped Disc  https://slippedisc.com/2026/12/long-life-to-early-music-leader/?utm_source=rss&utm_medium=rss&utm_campaign=long-life-to-early-music-leader
-- Paris cancels Turandot as operagoers arrive ｜ Slipped Disc  https://slippedisc.com/2026/12/paris-cancels-turandot-as-operagoers-arrived/?utm_source=rss&utm_medium=rss&utm_campaign=paris-cancels-turandot-as-operagoers-arrived
-- Salzburg Festival Inaugurates Festival Centre on Herbert-von-Karajan-Platz ｜ OperaWire  https://operawire.com/salzburg-festival-inaugurates-festival-centre-on-herbert-von-karajan-platz/
-- Beethovenfest Bonn Launches Inaugural Beethoven Spring Festival ｜ OperaWire  https://operawire.com/beethovenfest-bonn-launches-inaugural-beethoven-spring-festival/
-- Pinchgut Opera 2026 Review: Semele ｜ OperaWire  https://operawire.com/pinchgut-opera-2026-review-semele/
-- Opéra de Paris 2026-27 Review: Turandot ｜ OperaWire  https://operawire.com/opera-de-paris-2026-27-review-turandot/
-- Opera Naples Acquires New Land for Theater & Pavarotti Museum ｜ OperaWire  https://operawire.com/opera-naples-acquires-new-land-for-theater-pavarotti-museum/
-- University of North Carolina School of the Arts ordered to Pay 700,000 to Two Graduate Victims Over Director’s Sexual Misconduct ｜ OperaWire  https://operawire.com/university-of-north-carolina-school-of-the-arts-ordered-to-pay-700000-to-two-graduate-victims-over-directors-sexual-misconduct/
+- Florida Grand Opera Announces 2027 Miami International Festival of the Voice ｜ OperaWire  https://operawire.com/florida-grand-opera-announces-2027-miami-international-festival-of-the-voice/
+- John Holiday to Headline New Collaboration Between PENTATONE & Festival Orchestra of Lincoln Center ｜ OperaWire  https://operawire.com/john-holiday-to-headline-new-collaboration-between-pentatone-festival-orchestra-of-lincoln-center/
+- Bach in the City to Present ‘Christmas Oratorio’ ｜ OperaWire  https://operawire.com/bach-in-the-city-to-present-christmas-oratorio/
+- Wiener Staatsoper 2026-27 Review: Ariadne auf Naxos ｜ OperaWire  https://operawire.com/wiener-staatsoper-2026-27-review-ariadne-auf-naxos/
+- Cast Change: Marie Gautrot Joins Opéra de Monte-Carlo’s ‘La Vie parisienne’ ｜ OperaWire  https://operawire.com/cast-change-marie-gautrot-joins-opera-de-monte-carlos-la-vie-parisienne/
+- Obituary: Artistic Director Minnesota Opera Dale Johnson Dies ｜ OperaWire  https://operawire.com/obituary-artistic-director-minnesota-opera-dale-johnson-dies/
+- The Atlanta Opera Announces Cast for 2029 ‘Ring Cycle’ ｜ OperaWire  https://operawire.com/the-atlanta-opera-announces-cast-for-2029-ring-cycle/
+- Denyce Graves to be Honored by Morgan State University ｜ OperaWire  https://operawire.com/denyce-graves-to-be-honored-by-morgan-state-university/
+- Cast Change: Royal Opera House Announces Two New Queen of the Nights for ‘Die Zauberflöte’ ｜ OperaWire  https://operawire.com/cast-change-royal-opera-house-announces-two-new-queen-of-the-nights-for-die-zauberflote/
+- Dunja’s last interview: What can music do? It opens the door, a crack… ｜ Slipped Disc  https://slippedisc.com/2026/12/dunjas-last-interview-what-can-music-do-it-opens-the-door-a-crack/?utm_source=rss&utm_medium=rss&utm_campaign=dunjas-last-interview-what-can-music-do-it-opens-the-door-a-crack
 
 ▍排期更新
-- 2026-12-16 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
-- 2026-12-16 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-16 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/
-- 2026-12-16 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
-- 2026-12-16 巴黎歌剧院：Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie  https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy
-- 2026-12-16 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-16 苏黎世歌剧院：open space tanz  https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/
-- 2026-12-16 苏黎世歌剧院：Elektra (Richard Strauss AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
 - 2026-12-17 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
 - 2026-12-17 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
 - 2026-12-17 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/
@@ -28,6 +20,14 @@
 - 2026-12-17 巴黎歌剧院：Concert-rencontre du 17 décembre  https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre
 - 2026-12-17 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
 - 2026-12-17 苏黎世歌剧院：Das Rheingold (Richard Wagner)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
+- 2026-12-17 悉尼歌剧院：Lessons & Carols  https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols
+- 2026-12-18 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-18 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
+- 2026-12-18 维也纳国家歌剧院：Die Zauber­flöte (Wolfgang Amadeus Mozart)  https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-18/
+- 2026-12-18 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-18 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-18 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-18 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -47,14 +47,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-16 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
-- 2026-12-16 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-16 维也纳国家歌剧院：Onegin (John Cranko)  https://www.wiener-staatsoper.at/en/calendar/detail/onegin/2026-12-16/
-- 2026-12-16 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
-- 2026-12-16 巴黎歌剧院：Tout un monde lyrico-jazzy — Artistes en résidence à l’Académie  https://www.operadeparis.fr/saison-26-27/concert-et-recital/tout-un-monde-lyrico-jazzy
-- 2026-12-16 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-16 苏黎世歌剧院：open space tanz  https://www.opernhaus.ch/spielplan/kalendarium/open-space-tanz/
-- 2026-12-16 苏黎世歌剧院：Elektra (Richard Strauss AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/elektra-1/
 - 2026-12-17 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
 - 2026-12-17 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
 - 2026-12-17 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/
@@ -62,3 +54,11 @@
 - 2026-12-17 巴黎歌剧院：Concert-rencontre du 17 décembre  https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre
 - 2026-12-17 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
 - 2026-12-17 苏黎世歌剧院：Das Rheingold (Richard Wagner)  https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/
+- 2026-12-17 悉尼歌剧院：Lessons & Carols  https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols
+- 2026-12-18 伦敦皇家歌剧院：Stay Tuned  https://www.rbo.org.uk/production/stay-tuned-kammerballeten
+- 2026-12-18 伦敦皇家歌剧院：Un ballo in maschera (A Masked Ball)  https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl
+- 2026-12-18 维也纳国家歌剧院：Die Zauber­flöte (Wolfgang Amadeus Mozart)  https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete/2026-12-18/
+- 2026-12-18 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-18 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-18 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
+- 2026-12-18 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
