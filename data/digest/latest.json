@@ -1,117 +1,69 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:52:58+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:10:57+00:00",
   "news": [
     {
       "source": "OperaWire",
-      "title": "Florida Grand Opera Announces 2027 Miami International Festival of the Voice",
-      "url": "https://operawire.com/florida-grand-opera-announces-2027-miami-international-festival-of-the-voice/",
-      "date": "2026-12-17"
+      "title": "Theater Magdeburg to Present ‘The Tsar’s Bride’",
+      "url": "https://operawire.com/theater-magdeburg-to-present-the-tsars-bride/",
+      "date": "2026-12-18"
     },
     {
       "source": "OperaWire",
-      "title": "John Holiday to Headline New Collaboration Between PENTATONE & Festival Orchestra of Lincoln Center",
-      "url": "https://operawire.com/john-holiday-to-headline-new-collaboration-between-pentatone-festival-orchestra-of-lincoln-center/",
-      "date": "2026-12-17"
+      "title": "Opera Carolina & Charlotte Symphony Orchestra Strengthen Long-Standing Partnership",
+      "url": "https://operawire.com/opera-carolina-and-charlotte-symphony-orchestra-strengthen-long-standing-partnership/",
+      "date": "2026-12-18"
     },
     {
       "source": "OperaWire",
-      "title": "Bach in the City to Present ‘Christmas Oratorio’",
-      "url": "https://operawire.com/bach-in-the-city-to-present-christmas-oratorio/",
-      "date": "2026-12-17"
+      "title": "Christmas Night Opera Gala at Carnegie Hall Canceled",
+      "url": "https://operawire.com/christmas-night-opera-gala-at-carnegie-hall-canceled/",
+      "date": "2026-12-18"
     },
     {
       "source": "OperaWire",
-      "title": "Wiener Staatsoper 2026-27 Review: Ariadne auf Naxos",
-      "url": "https://operawire.com/wiener-staatsoper-2026-27-review-ariadne-auf-naxos/",
-      "date": "2026-12-17"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Cast Change: Marie Gautrot Joins Opéra de Monte-Carlo’s ‘La Vie parisienne’",
-      "url": "https://operawire.com/cast-change-marie-gautrot-joins-opera-de-monte-carlos-la-vie-parisienne/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Obituary: Artistic Director Minnesota Opera Dale Johnson Dies",
-      "url": "https://operawire.com/obituary-artistic-director-minnesota-opera-dale-johnson-dies/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "The Atlanta Opera Announces Cast for 2029 ‘Ring Cycle’",
-      "url": "https://operawire.com/the-atlanta-opera-announces-cast-for-2029-ring-cycle/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Denyce Graves to be Honored by Morgan State University",
-      "url": "https://operawire.com/denyce-graves-to-be-honored-by-morgan-state-university/",
-      "date": "2026-12-16"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Cast Change: Royal Opera House Announces Two New Queen of the Nights for ‘Die Zauberflöte’",
-      "url": "https://operawire.com/cast-change-royal-opera-house-announces-two-new-queen-of-the-nights-for-die-zauberflote/",
-      "date": "2026-12-16"
+      "title": "WATCH: Hossam Rabea Releases Short Documentary on Birgit Nilsson",
+      "url": "https://operawire.com/watch-hossam-rabea-releases-short-documentary-on-birgit-nilsson/",
+      "date": "2026-12-18"
     },
     {
       "source": "Slipped Disc",
-      "title": "Dunja’s last interview: What can music do? It opens the door, a crack…",
-      "url": "https://slippedisc.com/2026/12/dunjas-last-interview-what-can-music-do-it-opens-the-door-a-crack/?utm_source=rss&utm_medium=rss&utm_campaign=dunjas-last-interview-what-can-music-do-it-opens-the-door-a-crack",
-      "date": "2026-12-16"
+      "title": "Early death of Finland’s top journalist",
+      "url": "https://slippedisc.com/2026/12/early-death-of-finlands-top-journalist/?utm_source=rss&utm_medium=rss&utm_campaign=early-death-of-finlands-top-journalist",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "The Royal School of Church Music Announces Centenary Program",
+      "url": "https://operawire.com/the-royal-school-of-church-music-announces-centenary-program/",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Q & A: Tenor Joseph Calleja on His Journey as ‘The Maltese Tenor’",
+      "url": "https://operawire.com/q-a-tenor-joseph-calleja-on-his-journey-as-the-maltese-tenor/",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "Parterre Box",
+      "title": "A walk on the Weill side",
+      "url": "https://pbx.fm/2dp6",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "Mehta cancels Israel",
+      "url": "https://slippedisc.com/2026/12/mehta-cancels-israel/?utm_source=rss&utm_medium=rss&utm_campaign=mehta-cancels-israel",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "OperaWire",
+      "title": "MDR Radio Symphony Orchestra Names New Chief Conductor",
+      "url": "https://operawire.com/mdr-radio-symphony-orchestra-names-new-chief-conductor/",
+      "date": "2026-12-17"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-17",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Magic Flute",
-      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "巴黎歌剧院",
-      "title": "Concert-rencontre du 17 décembre",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "苏黎世歌剧院",
-      "title": "Das Rheingold (Richard Wagner)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "悉尼歌剧院",
-      "title": "Lessons & Carols",
-      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols"
-    },
     {
       "date": "2026-12-18",
       "house": "伦敦皇家歌剧院",
@@ -153,6 +105,54 @@
       "house": "苏黎世歌剧院",
       "title": "Manon Lescaut (Giacomo Puccini)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "悉尼歌剧院",
+      "title": "Lessons & Carols",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "维也纳国家歌剧院",
+      "title": "Chamber Music",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-12-19/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "维也纳国家歌剧院",
+      "title": "Open Adult Ballet Class",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-12-19/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "维也纳国家歌剧院",
+      "title": "Les Pêcheurs de perles (Georges Bizet)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-19/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "苏黎世歌剧院",
+      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
     }
   ],
   "artists": [
@@ -249,54 +249,6 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-17",
-      "house": "伦敦皇家歌剧院",
-      "title": "Stay Tuned",
-      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Magic Flute",
-      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-17/"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "巴黎歌剧院",
-      "title": "Concert-rencontre du 17 décembre",
-      "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/concert-rencontre-du-17-decembre"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "苏黎世歌剧院",
-      "title": "Das Rheingold (Richard Wagner)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/das-rheingold/"
-    },
-    {
-      "date": "2026-12-17",
-      "house": "悉尼歌剧院",
-      "title": "Lessons & Carols",
-      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols"
-    },
-    {
       "date": "2026-12-18",
       "house": "伦敦皇家歌剧院",
       "title": "Stay Tuned",
@@ -337,6 +289,54 @@
       "house": "苏黎世歌剧院",
       "title": "Manon Lescaut (Giacomo Puccini)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-18",
+      "house": "悉尼歌剧院",
+      "title": "Lessons & Carols",
+      "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "伦敦皇家歌剧院",
+      "title": "Stay Tuned",
+      "url": "https://www.rbo.org.uk/production/stay-tuned-kammerballeten"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "维也纳国家歌剧院",
+      "title": "Chamber Music",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2026-12-19/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "维也纳国家歌剧院",
+      "title": "Open Adult Ballet Class",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2026-12-19/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "维也纳国家歌剧院",
+      "title": "Les Pêcheurs de perles (Georges Bizet)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-19/"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-19",
+      "house": "苏黎世歌剧院",
+      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
     }
   ]
 }
