@@ -1,135 +1,129 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:53:33+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:24:14+00:00",
   "news": [
     {
       "source": "OperaWire",
-      "title": "Arte.TV to Broadcast ‘Aida’ with Maria José Siri & Jonas Kaufmann From the Arena di Verona",
-      "url": "https://operawire.com/arte-tv-to-broadcast-aida-with-maria-jose-siri-jonas-kaufmann-from-the-arena-di-verona/",
+      "title": "Haymarket Opera Company Announces First Look at 2027 Season",
+      "url": "https://operawire.com/haymarket-opera-company-announces-first-look-at-2027-season/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Janáček Brno Festival 2026-27 Review: Šárka",
+      "url": "https://operawire.com/janacek-brno-festival-2026-27-review-sarka/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "ROSSINI, La Cenerentola – Bruxelles",
+      "url": "https://www.forumopera.com/spectacle/rossini-la-cenerentola-bruxelles/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Opera Zuid to Present ‘Frau Luna’ with Lilian Farahani",
+      "url": "https://operawire.com/opera-zuid-to-present-frau-luna-with-lilian-farahani/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "PURCELL, Didon et Enée – Saint-Etienne",
+      "url": "https://www.forumopera.com/spectacle/purcell-didon-et-enee-saint-etienne/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Kings ReJoyce, Récital Joyce DiDonato et Kings Return – Hambourg (Elbphilharmonie)",
+      "url": "https://www.forumopera.com/spectacle/kings-rejoyce-recital-joyce-didonato-et-kings-return-hambourg-elbphilharmonie/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Printemps des Arts de Monte-Carlo, l’utopie pour le meilleur",
+      "url": "https://www.forumopera.com/breve/printemps-des-arts-de-monte-carlo-lutopie-pour-le-meilleur/",
+      "date": "2026-12-21"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Pour ses 27 ans, Forumopéra se fait une beauté",
+      "url": "https://www.forumopera.com/breve/pour-ses-27-ans-forumopera-se-fait-une-beaute/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Timothée Chalamet Addresses Controversial Opera & Ballet Comments on SNL",
+      "url": "https://operawire.com/timothee-chalamet-addresses-controversial-opera-ballet-comments-on-snl/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "A Salzbourg en 2027, Cecilia Bartoli voit la vie en rose",
+      "url": "https://www.forumopera.com/breve/a-salzbourg-en-2027-cecilia-bartoli-voit-la-vie-en-rose/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Ce dimanche, tous en Sibérie !",
+      "url": "https://www.forumopera.com/breve/ce-dimanche-tous-en-siberie/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Parterre Box",
+      "title": "Teleport me back to La Scala’s 1964 tour",
+      "url": "https://pbx.fm/2dem",
       "date": "2026-12-20"
     },
     {
       "source": "Slipped Disc",
-      "title": "In 2026 more than 50 women held posts as conductors",
-      "url": "https://slippedisc.com/2026/12/in-2026-more-than-50-women-held-posts-as-conductors/?utm_source=rss&utm_medium=rss&utm_campaign=in-2026-more-than-50-women-held-posts-as-conductors",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Tomer Zvulun Joins In Art Management for Management",
-      "url": "https://operawire.com/tomer-zvulun-joins-in-art-management-for-management/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Warsaw Philharmonic Appoints Principal Guest Conductor",
-      "url": "https://operawire.com/warsaw-philharmonic-appoints-principal-guest-conductor/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Austin Opera to Present ‘Fellow Travellers’",
-      "url": "https://operawire.com/austin-opera-to-present-fellow-travellers/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Obituary: Croatian Singer Dunja Vejzović Dies at 83",
-      "url": "https://operawire.com/obituary-croatian-singer-dunja-vejzovic-dies-at-83/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "LA Opera Adds Performance of ‘Turandot’ Due to Popular Demand",
-      "url": "https://operawire.com/la-opera-adds-performance-of-turandot-due-to-popular-demand/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Michael Fabiano & Brian Jagde Lead Metropolitan Opera’s ‘Otello’",
-      "url": "https://operawire.com/michael-fabiano-brian-jagde-lead-metropolitan-operas-otello/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Ópera de Bellas Artes Names New Executive & Artistic Director",
-      "url": "https://operawire.com/opera-de-bellas-artes-names-new-executive-artistic-director/",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Best of 2026: OperaWire’s Staff Selects Their Favorite Performances of the Year",
-      "url": "https://operawire.com/best-of-2026-operawires-staff-selects-their-favorite-performances-of-the-year/",
-      "date": "2026-12-19"
+      "title": "Italy mourns opera leader, 90",
+      "url": "https://slippedisc.com/2026/12/italy-mourns-opera-leader-90/?utm_source=rss&utm_medium=rss&utm_campaign=italy-mourns-opera-leader-90",
+      "date": "2026-12-20"
     },
     {
       "source": "Slipped Disc",
-      "title": "Paris Opéra is blacked by fourth flash strike",
-      "url": "https://slippedisc.com/2026/12/paris-opera-is-blacked-by-fourth-flash-strike/?utm_source=rss&utm_medium=rss&utm_campaign=paris-opera-is-blacked-by-fourth-flash-strike",
+      "title": "Dear Alma, I sing high. Is there a future for me in America?",
+      "url": "https://slippedisc.com/2026/12/dear-alma-i-sing-high-is-there-a-future-for-me-in-america/?utm_source=rss&utm_medium=rss&utm_campaign=dear-alma-i-sing-high-is-there-a-future-for-me-in-america",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Music of the Americas Unveil Spring 2027 Concerts",
+      "url": "https://operawire.com/music-of-the-americas-unveil-spring-2027-concerts/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "TCHAIKOVSKI, La Dame de Pique – Athènes",
+      "url": "https://www.forumopera.com/spectacle/tchaikovski-la-dame-de-pique-athenes/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "ROSSI, MARAZZOLI, MAZZOCCHI : The Three Sopranos, Earthly Delights for Angelic Voices",
+      "url": "https://www.forumopera.com/cd-dvd-livre/rossi-marazzoli-mazzocchi-the-three-sopranos-earthly-delights-for-angelic-voices/",
+      "date": "2026-12-20"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Discothèque idéale : Vivaldi – Farnace (Fasolis, Virgin Classics – 2011)",
+      "url": "https://www.forumopera.com/breve/discotheque-ideale-vivaldi-farnace-fasolis-virgin-classics-2011/",
       "date": "2026-12-19"
     },
     {
-      "source": "Slipped Disc",
-      "title": "Placido Domingo lands a job",
-      "url": "https://slippedisc.com/2026/12/placido-domingo-lands-a-job/?utm_source=rss&utm_medium=rss&utm_campaign=placido-domingo-lands-a-job",
-      "date": "2026-12-19"
+      "source": "OperaClick",
+      "title": "“SIBERIA” DI UMBERTO GIORDANO inaugura venerdì 18 dicembre la Stagione d’opera del Teatro Municipale di Piacenza — Sul podio Sesto Quatrini, regia di Roberto Catalano nel cast Caterina Meldolesi, Vincenzo Costanzo e Claudio Sgura mercoledì 16 dicembre l’anteprima per i giovani #siberia18",
+      "url": "https://www.operaclick.com/news/2026/12/16/siberia-di-umberto-giordano-inaugura-venerdi-18-dicembre-la-stagione-dopera-del-teatro-municipale-di-piacenza",
+      "date": "2026-12-16"
     },
     {
-      "source": "Slipped Disc",
-      "title": "3 weeks after premiere, opera’s composer dies at 52",
-      "url": "https://slippedisc.com/2026/12/3-weeks-after-opera-premiere-composer-dies-at-52/?utm_source=rss&utm_medium=rss&utm_campaign=3-weeks-after-opera-premiere-composer-dies-at-52",
-      "date": "2026-12-19"
-    },
-    {
-      "source": "Parterre Box",
-      "title": "Teleport me back to Ariodante in 1987",
-      "url": "https://pbx.fm/2dej",
-      "date": "2026-12-19"
+      "source": "OperaClick",
+      "title": "Lucca - Auditorium \"Boccherini — L'altro volto di Puccini — Un raro percorso pianistico con Simone Soldati",
+      "url": "https://www.operaclick.com/news/2026/12/13/laltro-volto-di-puccini",
+      "date": "2026-12-13"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-20",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Mimì & Teo and… The Room of Gifts",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/concerts-for-children/mimi-teo-and-the-room-of-gifts.html"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Christmas Concert / Myung-Whun Chung",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/exceptional-concerts/concerto-di-natale-myung-whun-chung.html"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "La traviata (Giuseppe Verdi)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
-    },
     {
       "date": "2026-12-21",
       "house": "伦敦皇家歌剧院",
@@ -177,6 +171,48 @@
       "house": "维也纳国家歌剧院",
       "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "维也纳国家歌剧院",
+      "title": "Les Pêcheurs de perles (Georges Bizet)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "苏黎世歌剧院",
+      "title": "Manon Lescaut (Giacomo Puccini Opernhaustag)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "维也纳国家歌剧院",
+      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "维也纳国家歌剧院",
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
     }
   ],
   "artists": [
@@ -233,12 +269,6 @@
       "category": "歌唱家",
       "mentions": [
         {
-          "type": "新闻",
-          "title": "Arte.TV to Broadcast ‘Aida’ with Maria José Siri & Jonas Kaufmann From the Arena di Verona",
-          "url": "https://operawire.com/arte-tv-to-broadcast-aida-with-maria-jose-siri-jonas-kaufmann-from-the-arena-di-verona/",
-          "date": "2026-12-20T03:04:41+00:00"
-        },
-        {
           "type": "演出",
           "title": "Recital Jonas Kaufmann",
           "url": "https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-01-26/",
@@ -278,48 +308,6 @@
     }
   ],
   "upcoming_7": [
-    {
-      "date": "2026-12-20",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Mimì & Teo and… The Room of Gifts",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/concerts-for-children/mimi-teo-and-the-room-of-gifts.html"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Christmas Concert / Myung-Whun Chung",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/exceptional-concerts/concerto-di-natale-myung-whun-chung.html"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "La traviata (Giuseppe Verdi)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
-    },
     {
       "date": "2026-12-21",
       "house": "伦敦皇家歌剧院",
@@ -367,6 +355,48 @@
       "house": "维也纳国家歌剧院",
       "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "维也纳国家歌剧院",
+      "title": "Les Pêcheurs de perles (Georges Bizet)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-22",
+      "house": "苏黎世歌剧院",
+      "title": "Manon Lescaut (Giacomo Puccini Opernhaustag)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "维也纳国家歌剧院",
+      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "维也纳国家歌剧院",
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
     }
   ]
 }

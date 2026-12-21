@@ -1,54 +1,12 @@
 {
-  "updated_at": "2026-12-20T05:53:33+00:00",
+  "updated_at": "2026-12-21T06:24:14+00:00",
   "stats": {
     "houses": 14,
-    "performances": 868,
+    "performances": 870,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-20",
-      "house": "维也纳国家歌剧院",
-      "title": "Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "维也纳国家歌剧院",
-      "title": "Hector Berlioz La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-20/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Mimì & Teo and… The Room of Gifts",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/great-performances-for-children-and-family/concerts-for-children/mimi-teo-and-the-room-of-gifts.html"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Christmas Concert / Myung-Whun Chung",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/exceptional-concerts/concerto-di-natale-myung-whun-chung.html"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Musikgeschichten «Der Zauberschatz im Rhein»",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikgeschichten-der-zauberschatz-im-rhein/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-20",
-      "house": "苏黎世歌剧院",
-      "title": "Giuseppe Verdi La traviata (Giuseppe Verdi)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
-    },
     {
       "date": "2026-12-21",
       "house": "伦敦皇家歌剧院",
@@ -486,6 +444,48 @@
       "house": "伦敦皇家歌剧院",
       "title": "The Nutcracker",
       "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2027-01-07",
+      "house": "维也纳国家歌剧院",
+      "title": "Jules Massenet Werther (Jules Massenet)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-07/"
+    },
+    {
+      "date": "2027-01-07",
+      "house": "巴黎歌剧院",
+      "title": "XXL — Compagnie Chaabane",
+      "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/xxl"
+    },
+    {
+      "date": "2027-01-07",
+      "house": "苏黎世歌剧院",
+      "title": "Alice im Wunderland",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/"
+    },
+    {
+      "date": "2027-01-07",
+      "house": "苏黎世歌剧院",
+      "title": "Die lustige Witwe",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/"
+    },
+    {
+      "date": "2027-01-08",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Magic Flute",
+      "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
+    },
+    {
+      "date": "2027-01-08",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2027-01-08",
+      "house": "维也纳国家歌剧院",
+      "title": "Bedřich Smetana The Bartered Bride (Bedřich Smetana)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-08/"
     }
   ]
 }
