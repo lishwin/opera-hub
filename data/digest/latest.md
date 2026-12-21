@@ -1,26 +1,7 @@
 📰 歌剧日报 · 2026-12-21
 
 ▍今日要闻
-- Haymarket Opera Company Announces First Look at 2027 Season ｜ OperaWire  https://operawire.com/haymarket-opera-company-announces-first-look-at-2027-season/
-- Janáček Brno Festival 2026-27 Review: Šárka ｜ OperaWire  https://operawire.com/janacek-brno-festival-2026-27-review-sarka/
-- ROSSINI, La Cenerentola – Bruxelles ｜ Forum Opéra  https://www.forumopera.com/spectacle/rossini-la-cenerentola-bruxelles/
-- Opera Zuid to Present ‘Frau Luna’ with Lilian Farahani ｜ OperaWire  https://operawire.com/opera-zuid-to-present-frau-luna-with-lilian-farahani/
-- PURCELL, Didon et Enée – Saint-Etienne ｜ Forum Opéra  https://www.forumopera.com/spectacle/purcell-didon-et-enee-saint-etienne/
-- Kings ReJoyce, Récital Joyce DiDonato et Kings Return – Hambourg (Elbphilharmonie) ｜ Forum Opéra  https://www.forumopera.com/spectacle/kings-rejoyce-recital-joyce-didonato-et-kings-return-hambourg-elbphilharmonie/
-- Printemps des Arts de Monte-Carlo, l’utopie pour le meilleur ｜ Forum Opéra  https://www.forumopera.com/breve/printemps-des-arts-de-monte-carlo-lutopie-pour-le-meilleur/
-- Pour ses 27 ans, Forumopéra se fait une beauté ｜ Forum Opéra  https://www.forumopera.com/breve/pour-ses-27-ans-forumopera-se-fait-une-beaute/
-- Timothée Chalamet Addresses Controversial Opera & Ballet Comments on SNL ｜ OperaWire  https://operawire.com/timothee-chalamet-addresses-controversial-opera-ballet-comments-on-snl/
-- A Salzbourg en 2027, Cecilia Bartoli voit la vie en rose ｜ Forum Opéra  https://www.forumopera.com/breve/a-salzbourg-en-2027-cecilia-bartoli-voit-la-vie-en-rose/
-- Ce dimanche, tous en Sibérie ! ｜ Forum Opéra  https://www.forumopera.com/breve/ce-dimanche-tous-en-siberie/
-- Teleport me back to La Scala’s 1964 tour ｜ Parterre Box  https://pbx.fm/2dem
-- Italy mourns opera leader, 90 ｜ Slipped Disc  https://slippedisc.com/2026/12/italy-mourns-opera-leader-90/?utm_source=rss&utm_medium=rss&utm_campaign=italy-mourns-opera-leader-90
-- Dear Alma, I sing high. Is there a future for me in America? ｜ Slipped Disc  https://slippedisc.com/2026/12/dear-alma-i-sing-high-is-there-a-future-for-me-in-america/?utm_source=rss&utm_medium=rss&utm_campaign=dear-alma-i-sing-high-is-there-a-future-for-me-in-america
-- Music of the Americas Unveil Spring 2027 Concerts ｜ OperaWire  https://operawire.com/music-of-the-americas-unveil-spring-2027-concerts/
-- TCHAIKOVSKI, La Dame de Pique – Athènes ｜ Forum Opéra  https://www.forumopera.com/spectacle/tchaikovski-la-dame-de-pique-athenes/
-- ROSSI, MARAZZOLI, MAZZOCCHI : The Three Sopranos, Earthly Delights for Angelic Voices ｜ Forum Opéra  https://www.forumopera.com/cd-dvd-livre/rossi-marazzoli-mazzocchi-the-three-sopranos-earthly-delights-for-angelic-voices/
-- Discothèque idéale : Vivaldi – Farnace (Fasolis, Virgin Classics – 2011) ｜ Forum Opéra  https://www.forumopera.com/breve/discotheque-ideale-vivaldi-farnace-fasolis-virgin-classics-2011/
-- “SIBERIA” DI UMBERTO GIORDANO inaugura venerdì 18 dicembre la Stagione d’opera del Teatro Municipale di Piacenza — Sul podio Sesto Quatrini, regia di Roberto Catalano nel cast Caterina Meldolesi, Vincenzo Costanzo e Claudio Sgura mercoledì 16 dicembre l’anteprima per i giovani #siberia18 ｜ OperaClick  https://www.operaclick.com/news/2026/12/16/siberia-di-umberto-giordano-inaugura-venerdi-18-dicembre-la-stagione-dopera-del-teatro-municipale-di-piacenza
-- Lucca - Auditorium "Boccherini — L'altro volto di Puccini — Un raro percorso pianistico con Simone Soldati ｜ OperaClick  https://www.operaclick.com/news/2026/12/13/laltro-volto-di-puccini
+今日暂无新报道
 
 ▍排期更新
 - 2026-12-21 伦敦皇家歌剧院：Recitals at Lunch  https://www.rbo.org.uk/production/recitals-at-lunch
