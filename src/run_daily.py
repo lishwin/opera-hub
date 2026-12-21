@@ -38,7 +38,10 @@ def main() -> int:
     fetched = rss_news.fetch_all(news_cfg)
     kept = [item for item in fetched if item["url"] not in seen]
     seen.update(item["url"] for item in kept)
-    new_items = rss_news.filter_by_keywords(kept, news_cfg.get("filter_keywords", []))
+    skip_sources = {
+        s["id"] for s in news_cfg.get("sources", []) if s.get("filter") is False and s.get("id")
+    }
+    new_items = rss_news.filter_by_keywords(kept, news_cfg.get("filter_keywords", []), skip_sources=skip_sources)
     news_json = store.load_json(config.DATA_DIR / "news.json", [])
     existing_urls = {n["url"] for n in news_json}
     for item in new_items:

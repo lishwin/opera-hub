@@ -51,8 +51,9 @@ python src/run_daily.py --no-notify
 
 ### 新闻（已内置，可继续加）
 
-已启用并通过测试的源：OperaWire、Parterre Box、Opera Today、Slipped Disc。
+已启用的源：OperaWire、Parterre Box、Opera Today、Slipped Disc，以及欧洲五国歌剧媒体：Opera (with Opera News)（英国）、Opernwelt（德国）、Forum Opéra（法国）、OperaClick（意大利）、Ópera Actual（西班牙）。
 在 `config/news.json` 的 `sources` 里加 `{"id": "...", "name": "...", "url": "订阅地址", "enabled": true}` 即可。
+支持 `rss`（默认）、`html_opernwelt`、`html_operaclick` 三种采集类型；专用歌剧媒体可设 `"filter": false` 跳过关键词过滤，避免漏掉多语种或不含 "opera" 字样的乐评。
 `filter_keywords` 是新闻过滤关键词，只保留相关的报道，可按需增删。
 
 ### 歌剧院排期
