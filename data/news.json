@@ -1,5 +1,545 @@
 [
   {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/editorial-ow-127/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Editorial OW 1/27",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/editorial-ow-127/",
+    "summary": "",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/liaisons-dangereuses/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Liaisons dangereuses",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/liaisons-dangereuses/",
+    "summary": "Wie erzählt man Phantastik heute? Annäherungen an Offenbachs Oper «Les Contes d’Hoffmann» in Münster, Wiesbaden und Köln",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-rausch-des-deja-vu/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Im Rausch des Déjà-vu",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-rausch-des-deja-vu/",
+    "summary": "Die Nähe zu Wagner ist unüberhörbar: Ernest Chaussons «Le Roi Arthus» in Frankfurt",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frauen-vor-blutlandschaft/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Frauen vor Blutlandschaft",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frauen-vor-blutlandschaft/",
+    "summary": "Das Staatstheater Nürnberg bringt Anno Schreiers neue Oper «Cosa Nostra» heraus",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-unmoeglichkeitder-liebe/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Die Unmöglichkeit der Liebe",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-unmoeglichkeitder-liebe/",
+    "summary": "Victoria Stevens wirft in ihrer radikalen Inszenierung von Verdis «La traviata» am Theater Freiburg einen Blick in die Abgründe einer übersexualisierten (Männer-)Welt",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/messies-im-horrorhaus/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Messies im Horrorhaus",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/messies-im-horrorhaus/",
+    "summary": "Lydia Steier inszeniert in Zürich Strauss’ «Elektra» recht drastisch als Studie über Verlorenheit, Lorenzo Viotti dirigiert eine verschlankte Version",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/eine-frage-der-ehre-2/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Eine Frage der Ehre",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/eine-frage-der-ehre-2/",
+    "summary": "Gil Mehmert verknüpft in Dortmund Mascagnis «Cavalleria rusticana« gekonnt mit Puccinis «Gianni Schicchi»",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/tutto-nel-mondo-e-burla/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Tutto nel mondo è burla",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/tutto-nel-mondo-e-burla/",
+    "summary": "Donizetti geht immer: Impressionen vom Festival in Bergamo und aus Cottbus",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/du-weisst-doch-meine-prophezeiung/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Du weißt doch, meine Prophezeiung!",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/du-weisst-doch-meine-prophezeiung/",
+    "summary": "Das Festival «Opera and Animation» der Hamburgischen Staatsoper wandelt auf dem schmalen Grat zwischen Kitsch, Nostalgie und Zeitkritik",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ekstase-der-schmerzen/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Ekstase der Schmerzen",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ekstase-der-schmerzen/",
+    "summary": "Camille Delaforge zeigt ein barockes Triptychon extremer Gefühle",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/hemmungsloser-royalismus/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Hemmungsloser Royalismus",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/hemmungsloser-royalismus/",
+    "summary": "Aus dem musikalischen Setzkasten: Michele Carafas «Masaniello»",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/caro-bella/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "«Caro!» – «Bella!»",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/caro-bella/",
+    "summary": "CD des Monats: Jakub Józef Orliński und Sabine Devieilhe bilden in der Neuaufnahme von Händels «Giulio Cesare» ein Traumpaar. Aber nicht das einzige ...",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/sinn-und-sinnlichkeit-3/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Sinn und Sinnlichkeit",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/sinn-und-sinnlichkeit-3/",
+    "summary": "Eine vorzügliche Neuaufnahme von Scarlattis Oratorium «Il trionfo della grazia»",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frisch-drahtig-griffig/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Frisch, drahtig, griffig",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frisch-drahtig-griffig/",
+    "summary": "Barockes mit Guy Cutting, Alvar Tiisler und dem «Ensemble Floridante» aus Tallinn",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/schuhe-aus-zement/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Schuhe aus Zement",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/schuhe-aus-zement/",
+    "summary": "Andrè Schuen und Daniel Heide wagen sich an Mahler-Lieder",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-schoenheit-des-ewigen/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Die Schönheit des Ewigen",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-schoenheit-des-ewigen/",
+    "summary": "Der Bariton Rafael Fingerlos mit einem sehr persönlichen Album",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zum-sterben-schoen-1/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Zum Sterben schön",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zum-sterben-schoen-1/",
+    "summary": "Jeanine De Bique und Terry Wey singen sich in die Herzen der Hörer",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/alter-wein-in-neuen-schlaeuchen/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Alter Wein in neuen Schläuchen",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/alter-wein-in-neuen-schlaeuchen/",
+    "summary": "Clemens Kühn und Manuel Gervink untersuchen die «Kunst des Hörens»",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zwischen-adel-und-buergertum/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Zwischen Adel und Bürgertum",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zwischen-adel-und-buergertum/",
+    "summary": "Buch des Monats: Viel mehr als nur ein Titel. Viviane Nora Brodmann zeigt die Komplexität der Institution «Hofkapellmeister» im frühen 19. Jahrhundert",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-anfang-ist-das-wort/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Im Anfang ist das Wort",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-anfang-ist-das-wort/",
+    "summary": "Die Opernbühne ist nicht sein genuines Spielfeld, auch wenn er dort nicht zuletzt mit Händel-Partien glänzte. Florian Boesch zählt zu den großen Liedsängern und gibt sein Wissen als Professor an der Wiener Universität für Musik und Darstellende Kunst weiter. Ein Gespräch über Dialekte, den Vorteil staatlicher Subventionen, das Genie Wilhelm Müllers sowie den Unterschied zwischen Schubert und Schum",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/untote-weihnachten/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Untote Weihnachten",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/untote-weihnachten/",
+    "summary": "Battistoni: Zombie Opera an der Oper Lüttich",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-irrgarten-der-klaenge/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Im Irrgarten der Klänge",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-irrgarten-der-klaenge/",
+    "summary": "Lim: Tree of Codes am Reaktor Wien",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/heiterer-diskurs/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Heiterer Diskurs",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/heiterer-diskurs/",
+    "summary": "Dove: In 80 Tagen um die Welt an der Deutschen Oper Berlin",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/brillante-vorhoelle/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Brillante Vorhölle",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/brillante-vorhoelle/",
+    "summary": "Mazzoli: Lincoln in the Bardo an der Metropolitan Opera New York",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/klimakrise-ohne-rechthaberei/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Klimakrise ohne Rechthaberei",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/klimakrise-ohne-rechthaberei/",
+    "summary": "Dove: Uprising am Parktheater Eindhoven",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/schlager-parade/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Schlager-Parade",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/schlager-parade/",
+    "summary": "Ziehrer: Die Landstreicher am Gärtnerplatztheater München",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/sublimierte-realitaet/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Sublimierte Realität",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/sublimierte-realitaet/",
+    "summary": "Schostakowitsch: Lady Macbeth von Mzensk an der Staatsoper Stuttgart",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-kriegsmuseum/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Im Kriegsmuseum",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-kriegsmuseum/",
+    "summary": "Berg: Wozzeck am Theatre la Monnaie Brüssel",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-holde-kunst/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Die holde Kunst",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-holde-kunst/",
+    "summary": "Puccini: La Bohème am Staatstheater Wiesbaden",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/winzig-aber-echt/",
+    "source": "opernwelt",
+    "source_name": "Opernwelt",
+    "title": "Winzig, aber echt",
+    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/winzig-aber-echt/",
+    "summary": "Offenbach: Die Insel Tulipatan am Stadttheater Gießen",
+    "published": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/janacek-brno-festival-2026-27-review-oh-humanity-here-lies-the-island/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Janáček Brno Festival 2026-27 Review: Oh Humanity! / Here Lies The Island",
+    "url": "https://operawire.com/janacek-brno-festival-2026-27-review-oh-humanity-here-lies-the-island/",
+    "summary": "<p>(Photo: Marek Olbrzymek) One of the pleasing things about the Janáček Brno Festival is the inclusion of operas by young contemporary composers in the early stages of their career. For this, the festival&#8217;s 10th edition, they included a double bill by two female composers: The first, by Eunika Pechánková to a libretto by Bára Viceniková, was called &#8220;Oh Humaity!&#8221; and&#160;{&#8230",
+    "published": "2026-12-22T07:00:02+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/jerome-boutillier-je-veux-pouvoir-sortir-dune-production-en-ayant-appris-des-choses-sinon-ca-ne-sert-a-rien/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "Jérôme Boutillier : « Je veux pouvoir sortir d’une production en ayant appris des choses. Sinon ça ne sert à rien. »",
+    "url": "https://www.forumopera.com/jerome-boutillier-je-veux-pouvoir-sortir-dune-production-en-ayant-appris-des-choses-sinon-ca-ne-sert-a-rien/",
+    "summary": "<p>Le baryton français Jérôme Boutillier a le vent en poupe. Après une année 2026 déjà riche (Manon Lescaut à Lyon, Salome à Toulouse entre autres), 2027 s’annonce forte également puisqu’on le verra se produire deux fois à l’ONP, dans une création mondiale (Miroir de nos peines) de Hèctor Parra puis dans Roméo et Juliette à &#8230;</p> <p class=\"read-more\"> <a class=\"\" href=\"https://www.forumopera",
+    "published": "2026-12-22T05:28:31+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/new-england-conservatory-announces-2027-winter-spring-season/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "New England Conservatory Announces 2027 Winter-Spring Season",
+    "url": "https://operawire.com/new-england-conservatory-announces-2027-winter-spring-season/",
+    "summary": "<p>New England Conservatory has unveiled its Winter-Spring 2027 season. Here are the vocal performances on offer. NEC Opera will present Giacomo Puccini&#8217;s &#8220;La Rondine,&#8221; with Steven Goldstein directing and Robert Tweten conducting the NEC Philharmonia. Performance Dates: Feb. 1 &#38; 3, 2027 Paul Jang will headlined an Artist Diploma voice recital. Performance Date: April 13, 2027",
+    "published": "2026-12-22T05:17:14+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "slippedisc:https://slippedisc.com/2026/12/early-music-tenor-dies-at-86/?utm_source=rss&utm_medium=rss&utm_campaign=early-music-tenor-dies-at-86",
+    "source": "slippedisc",
+    "source_name": "Slipped Disc",
+    "title": "Early-music tenor dies at 86",
+    "url": "https://slippedisc.com/2026/12/early-music-tenor-dies-at-86/?utm_source=rss&utm_medium=rss&utm_campaign=early-music-tenor-dies-at-86",
+    "summary": "<p>The Flemish tenor Zeger Vandersteene, much in demand...</p> <p>The post <a href=\"https://slippedisc.com/2026/12/early-music-tenor-dies-at-86/\">Early-music tenor dies at 86</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
+    "published": "2026-12-22T05:08:14+00:00",
+    "fetched_at": "2026-12-22T07:14:54+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/spectacle/lehar-giuditta-lausanne/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "LEHAR, Giuditta – Lausanne",
+    "url": "https://www.forumopera.com/spectacle/lehar-giuditta-lausanne/",
+    "summary": "<p>C’est la dernière opérette de Lehár, créée en 1934 quelque trente ans après la Veuve joyeuse. Avec sa fin désenchantée, elle prend l’allure de l’adieu à un genre, et à une époque. Un légionnaire s’éprend d’une femme mariée, qui étouffe dans la cage dorée de son mariage. Tous deux s’enfuient vers les colonies. Tandis que &#8230;</p> <p class=\"read-more\"> <a class=\"\" href=\"https://www.forumopera.",
+    "published": "2026-12-22T05:01:15+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/mary-beth-nelson-zaros-to-headline-89-reade-recital/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Mary Beth Nelson Zaros to Headline 89 Reade Recital",
+    "url": "https://operawire.com/mary-beth-nelson-zaros-to-headline-89-reade-recital/",
+    "summary": "<p>Mezzo-soprano Mary Beth Nelson Zaros is set to perform a recital at 89 Reade on Wednesday, Jan. 13. She will be joined by with pianist Lachlan Glen, who is also the Artistic Director for the series. The evening, which runs from 6:30 to 9:30 p.m. local time, will feature music by Bach, Brahms and Korngold, among others. In addition to&#160;{&#8230;}</p> <p>The post <a href=\"https://operawire.com",
+    "published": "2026-12-22T05:00:38+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/janacek-brno-festival-2026-review-the-makropulos-case/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Janáček Brno Festival 2026 Review: The Makropulos Case",
+    "url": "https://operawire.com/janacek-brno-festival-2026-review-the-makropulos-case/",
+    "summary": "<p>(Photo: Marek Olbrzymek) There are many operas in which almost the entire plot revolves around a single character. &#8220;Madama Butterfly,&#8221; for example, immediately springs to mind. Such is their significance that any weakness in the singer&#8217;s performance will be quickly exposed and the production will likely sink alongside the singer&#8217;s reputation in that role. A number of Jan",
+    "published": "2026-12-22T05:00:08+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/best-of-2026-operawires-top-10-performers-of-2026/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Best of 2026: OperaWire’s Top 10 Performers of 2026",
+    "url": "https://operawire.com/best-of-2026-operawires-top-10-performers-of-2026/",
+    "summary": "<p>It is time to wrap up the year! So that means OperaWire will continue its annual tradition of naming our top singers of the year, honoring the opera stars who in our opinion had major, and in some cases career-defining, years. So, without further ado, here are our standouts of 2026, in alphabetical order. Xabier Anduaga The Spanish tenor has&#160;{&#8230;}</p> <p>The post <a href=\"https://opera",
+    "published": "2026-12-22T05:00:02+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/cd-dvd-livre/histoires-queer-de-la-musique-jeremy-michot-jason-julliot/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "Histoires queer de la musique (Jérémy Michot & Jason Julliot)",
+    "url": "https://www.forumopera.com/cd-dvd-livre/histoires-queer-de-la-musique-jeremy-michot-jason-julliot/",
+    "summary": "<p>La musique a-t-elle une orientation sexuelle ? Posée ainsi, la question paraît incongrue. Un accord parfait est-il hétérosexuel, une septième diminuée homosexuelle ? Ce n’est évidemment pas en ces termes que les Histoires queer de la musique, publiées aux éditions Symétrie sous la direction scientifique de Jérémy Michot et Jason Julliot, entendent interroger les rapports &#8230;</p> <p class=\"r",
+    "published": "2026-12-22T04:45:00+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/cast-change-aleksandra-kurzak-to-make-role-debut-as-halka-at-central-music-square/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Cast Change: Aleksandra Kurzak to Make Role Debut as ‘Halka’ at Central Music Square",
+    "url": "https://operawire.com/cast-change-aleksandra-kurzak-to-make-role-debut-as-halka-at-central-music-square/",
+    "summary": "<p>Poland&#8217;s Central Music Square has announced a cast change for its production of &#8220;Halka&#8221; on July 3, 2027. The company said that Aleksandra Kurzak will perform the title role in place of the originally announced Corinne Winters, who withdrew from the project for personal reasons. Kurzak will perform the title role of Stanisław Moniuszko&#8217;s opera for the first time. The&#160",
+    "published": "2026-12-22T01:20:09+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "slippedisc:https://slippedisc.com/2026/12/belgian-conductor-97/?utm_source=rss&utm_medium=rss&utm_campaign=belgian-conductor-97",
+    "source": "slippedisc",
+    "source_name": "Slipped Disc",
+    "title": "Belgian conductor, 97",
+    "url": "https://slippedisc.com/2026/12/belgian-conductor-97/?utm_source=rss&utm_medium=rss&utm_campaign=belgian-conductor-97",
+    "summary": "<p>The Flemish composer and conductor Frits Celis died...</p> <p>The post <a href=\"https://slippedisc.com/2026/12/belgian-conductor-97/\">Belgian conductor, 97</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
+    "published": "2026-12-21T23:03:32+00:00",
+    "fetched_at": "2026-12-22T07:14:54+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/breve/marina-rebeka-reine-de-munich/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "Marina Rebeka, reine de Munich",
+    "url": "https://www.forumopera.com/breve/marina-rebeka-reine-de-munich/",
+    "summary": "<p>À trois jours du quatre-vingtième anniversaire de la naissance d&#8217;Edita Gruberová, le fantôme de la grande cantatrice semblait hanter le Nationaltheater de Munich, où elle s&#8217;était produite plus de trois cents fois. Dimanche 20 décembre, la Bayerische Staatsoper mettait pour la première fois en scène Maria Stuarda de Gaetano Donizetti. La ville avait découvert l&#8217;ouvrage &#8230;<",
+    "published": "2026-12-21T23:03:32+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/breve/greve-a-lopera-de-paris-turandot-en-concert-pulsations-sans-lumieres/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "Grève à l’Opéra de Paris : Turandot en concert, Pulsations sans lumières",
+    "url": "https://www.forumopera.com/breve/greve-a-lopera-de-paris-turandot-en-concert-pulsations-sans-lumieres/",
+    "summary": "<p>Après les annulations en cascade de ces derniers jours, l’Opéra national de Paris a opté pour une solution intermédiaire ce lundi 21 décembre. La représentation de Turandot à Bastille sera donnée en version de concert, avec les chanteurs en costume. Anna Pirozzi et Gabriella Reyes devraient donc enfin pouvoir incarner Turandot et Liù sous la &#8230;</p> <p class=\"read-more\"> <a class=\"\" href=\"h",
+    "published": "2026-12-21T17:59:18+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/62nd-international-voci-verdiane-competition-schedule-announced/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "62nd International Voci Verdiane Competition Schedule Announced",
+    "url": "https://operawire.com/62nd-international-voci-verdiane-competition-schedule-announced/",
+    "summary": "<p>The Municipality of Busseto has announced the 62nd International Voci Verdiane Competition. The competition, which is held in honor and memory of tenor Carlo Bergonzi, is open to singers between the ages of 18 and 35 and will be organized by the Teatro Regio di Parma. The preliminary and final rounds will take place in Busseto from May 5-8, 2027.&#160;{&#8230;}</p> <p>The post <a href=\"https://",
+    "published": "2026-12-21T17:33:36+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/wiener-staatsoper-2026-2027-review-luisa-miller/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "Wiener Staatsoper 2026-2027 Review: Luisa Miller",
+    "url": "https://operawire.com/wiener-staatsoper-2026-2027-review-luisa-miller/",
+    "summary": "<p>(Credit: Stephan Brückler) All the right ingredients were there. It should have been something wonderous. Verdi and Schiller shared a love of Shakespeare, as well as ideals of brotherhood that transcended social class. Given how closely their worlds aligned psychologically, politically, and narratively, the adaptation of the German playwright’s dramas into the Italian composer’s operas should h",
+    "published": "2026-12-21T17:03:07+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/breve/a-monte-carlo-marie-gautrot-devient-la-tante-de-bobinet/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "À Monte-Carlo, Marie Gautrot devient la tante de Bobinet !",
+    "url": "https://www.forumopera.com/breve/a-monte-carlo-marie-gautrot-devient-la-tante-de-bobinet/",
+    "summary": "<p>On ne choisit pas sa famille. Encore que… À quelques jours de la première de La Vie parisienne à l&#8217;Opéra de Monte-Carlo, Bobinet vient de changer de tante. Pour des raisons de santé, Maryse Castets doit renoncer au rôle de Mme de Quimper-Karadec, dont Marie Gautrot hérite pour les cinq représentations programmées du 23 au &#8230;</p> <p class=\"read-more\"> <a class=\"\" href=\"https://www.for",
+    "published": "2026-12-21T16:59:04+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/breve/a-bientot-86-ans-placido-domingo-reprend-les-commandes-dun-opera/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "À bientôt 86 ans, Plácido Domingo reprend les commandes d’un opéra",
+    "url": "https://www.forumopera.com/breve/a-bientot-86-ans-placido-domingo-reprend-les-commandes-dun-opera/",
+    "summary": "<p>La retraite n&#8217;est décidément pas à l&#8217;ordre du jour pour Plácido Domingo. Au lendemain de son retour au Teatro di San Carlo de Naples, cinquante-cinq ans après ses débuts sur cette scène, le chanteur espagnol se voit confier une nouvelle responsabilité. Le 18 décembre, le maire de Salerne, Vincenzo De Luca, a annoncé sa nomination &#8230;</p> <p class=\"read-more\"> <a class=\"\" href=\"h",
+    "published": "2026-12-21T16:30:26+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "operawire:https://operawire.com/a-christmas-dream-heads-to-carnegie-hall/",
+    "source": "operawire",
+    "source_name": "OperaWire",
+    "title": "‘A Christmas Dream’ Heads to Carnegie Hall",
+    "url": "https://operawire.com/a-christmas-dream-heads-to-carnegie-hall/",
+    "summary": "<p>&#8220;A Christmas Dream&#8221; is set to take the stage at Carnegie Hall&#8217;s Weill Recital Hall on Dec. 27, 2026. Presented by Christmas Dream International Artists as part of the &#8220;Concert of the Future&#8221; series, the program will be performed at 2 p.m. and 7 p.m., with the evening show held by candlelight. Baritone Nikolai (Mikalai) Znaharchuk, mezzo-soprano Oksana Volkova, pian",
+    "published": "2026-12-21T16:18:49+00:00",
+    "fetched_at": "2026-12-22T07:14:52+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/breve/timothee-chalamet-lopera-lui-colle-a-la-peau/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "Timothée Chalamet : l’opéra lui colle à la peau !",
+    "url": "https://www.forumopera.com/breve/timothee-chalamet-lopera-lui-colle-a-la-peau/",
+    "summary": "<p>Il voulait enterrer l&#8217;opéra, et voilà que l&#8217;opéra revient le hanter. Invité pour la quatrième fois à présenter le Saturday Night Live, samedi 19 décembre, Timothée Chalamet a évoqué avec une certaine autodérision son faux pas le plus remarqué de l&#8217;année. On se souvient qu&#8217;en février dernier, lors d&#8217;une rencontre publique organisée par CNN et &#8230;</p> <p class=\"r",
+    "published": "2026-12-21T15:34:15+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "parterre:https://pbx.fm/2dqi",
+    "source": "parterre",
+    "source_name": "Parterre Box",
+    "title": "Touch grass",
+    "url": "https://pbx.fm/2dqi",
+    "summary": "Sarah Kirkland Snider's <em>Urge</em>, a nature-themed work for baritone and orchestra, premieres with the <strong>National Symphony Orchestra</strong>",
+    "published": "2026-12-21T14:00:43+00:00",
+    "fetched_at": "2026-12-22T07:14:53+00:00"
+  },
+  {
+    "id": "forumopera:https://www.forumopera.com/breve/innsbruck-2027-carlo-vistoli-roi-darmenie/",
+    "source": "forumopera",
+    "source_name": "Forum Opéra",
+    "title": "Innsbruck 2027 : Carlo Vistoli, roi d’Arménie",
+    "url": "https://www.forumopera.com/breve/innsbruck-2027-carlo-vistoli-roi-darmenie/",
+    "summary": "<p>« L&#8217;opéra, ça coûte de l&#8217;argent. » C&#8217;est avec une franchise désarmante qu&#8217;Eva-Maria Sens, directrice des Innsbrucker Festwochen der Alten Musik, a justifié le 30 novembre, lors de la présentation de la 51ᵉ édition du festival, sa décision de réduire la voilure lyrique l&#8217;été prochain, rapporte l&#8217;ORF. Après les fastes du cinquantenaire, célébré notamment avec &",
+    "published": "2026-12-21T13:06:53+00:00",
+    "fetched_at": "2026-12-22T07:14:58+00:00"
+  },
+  {
+    "id": "parterre:https://pbx.fm/2des",
+    "source": "parterre",
+    "source_name": "Parterre Box",
+    "title": "Teleport me back to 15 November 1918",
+    "url": "https://pbx.fm/2des",
+    "summary": "<strong>Rosa Ponselle</strong>'s debut in <em>La forza del destino</em>. Doesn't get more legendary than that.",
+    "published": "2026-12-21T11:00:39+00:00",
+    "fetched_at": "2026-12-22T07:14:53+00:00"
+  },
+  {
+    "id": "slippedisc:https://slippedisc.com/2026/12/just-in-manchester-maestro-quits-hp/?utm_source=rss&utm_medium=rss&utm_campaign=just-in-manchester-maestro-quits-hp",
+    "source": "slippedisc",
+    "source_name": "Slipped Disc",
+    "title": "Just in: Manchester maestro quits HP",
+    "url": "https://slippedisc.com/2026/12/just-in-manchester-maestro-quits-hp/?utm_source=rss&utm_medium=rss&utm_campaign=just-in-manchester-maestro-quits-hp",
+    "summary": "<p>The highly-rated conductor of Manchester&#8217;s Halle Orchestra Kahchun...</p> <p>The post <a href=\"https://slippedisc.com/2026/12/just-in-manchester-maestro-quits-hp/\">Just in: Manchester maestro quits HP</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
+    "published": "2026-12-21T10:57:11+00:00",
+    "fetched_at": "2026-12-22T07:14:54+00:00"
+  },
+  {
+    "id": "slippedisc:https://slippedisc.com/2026/12/timothee-chalamet-faces-front-row-of-opera-singers/?utm_source=rss&utm_medium=rss&utm_campaign=timothee-chalamet-faces-front-row-of-opera-singers",
+    "source": "slippedisc",
+    "source_name": "Slipped Disc",
+    "title": "Timothée Chalamet faces hostile row of opera singers",
+    "url": "https://slippedisc.com/2026/12/timothee-chalamet-faces-front-row-of-opera-singers/?utm_source=rss&utm_medium=rss&utm_campaign=timothee-chalamet-faces-front-row-of-opera-singers",
+    "summary": "<p>The producers of Saturday Night Live thoughtfully stacked...</p> <p>The post <a href=\"https://slippedisc.com/2026/12/timothee-chalamet-faces-front-row-of-opera-singers/\">Timothée Chalamet faces hostile row of opera singers</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
+    "published": "2026-12-21T10:48:44+00:00",
+    "fetched_at": "2026-12-22T07:14:54+00:00"
+  },
+  {
     "id": "operawire:https://operawire.com/haymarket-opera-company-announces-first-look-at-2027-season/",
     "source": "operawire",
     "source_name": "OperaWire",
@@ -2458,545 +2998,5 @@
     "summary": "Calixto Bieito findet auch in der «Götterdämmerung» kein Rezept für Wagners «Ring», Pablo Heras-Casado dagegen punktet mit verfeinertem Klangsinn",
     "published": "2026-12-01T00:00:00+00:00",
     "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/von-deutscher-identitaet/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Von deutscher Identität",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/von-deutscher-identitaet/",
-    "summary": "Daniel Kramer inszeniert Wagners «Meistersinger» in Düsseldorf mit nicht nur augenzwinkerndem Blick auf die Geschichte, Christoph Gedschold sorgt für eine musikalische Sternstunde",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/mein-lieber-bruder/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Mein lieber Bruder!",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/mein-lieber-bruder/",
-    "summary": "Wagners «Lohengrin» zeigt in Mainz eine im Glauben und in verkommenen Ritualen erstarrte Gesellschaft",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-welt-ist-aus-den-fugen/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Die Welt ist aus den Fugen",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-welt-ist-aus-den-fugen/",
-    "summary": "Das Wexford Festival feiert sein 75-jähriges Jubiläum mit der «Iris» von Mascagni, Prokofjews «Spieler», einer Rossini-Rarität sowie zwei Uraufführungen",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ein-wahrhaft-koeniglicher-held/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Ein wahrhaft königlicher Held",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ein-wahrhaft-koeniglicher-held/",
-    "summary": "Charismatisch: Händels «Giulio Cesare» mit Christophe Dumaux und Louise Alder",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ueberwaeltigend-1/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Überwältigend",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ueberwaeltigend-1/",
-    "summary": "Agostino Steffanis «Orlando generoso» in einem Mitschnitt von den Musikfestspielen Potsdam",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/liebestraeume-in-moll/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Liebesträume in Moll",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/liebestraeume-in-moll/",
-    "summary": "CD des Monats: Sophie Rennert und Joseph Middleton glänzen mit ihrem Schubert-Album «Irrlichter»",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zaertliche-melancholie/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Zärtliche Melancholie",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zaertliche-melancholie/",
-    "summary": "Mozarts «Don Giovanni» aus Vicenza",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/nachrichten-aus-einem-repressiven-staat/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Nachrichten aus einem repressiven Staat",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/nachrichten-aus-einem-repressiven-staat/",
-    "summary": "Starke Dokumente: Aufzeichnung und Radioberichte zur Wiedereröffnung der Semperoper 1985",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/moege-es-zu-herzen-gehen/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Möge es zu Herzen gehen",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/moege-es-zu-herzen-gehen/",
-    "summary": "In seinem Element: Jordi Savall mit einer anrührenden Einspielung von Schumanns «Das Paradies und die Peri»",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/raffinierte-eleganz/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Raffinierte Eleganz",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/raffinierte-eleganz/",
-    "summary": "Der Palazzetto Bru Zane entdeckt Léo Delibes’ «Jean de Nivelle» neu",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/weltkulturerbe/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Weltkulturerbe",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/weltkulturerbe/",
-    "summary": "Karajans «Rosenkavalier» von 1956 bleibt erhältlich",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/eine-primadonna-macht-noch-keine-schwalbe/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Eine Primadonna macht noch keine «Schwalbe»",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/eine-primadonna-macht-noch-keine-schwalbe/",
-    "summary": "Letzte Fassung? Eine Neuaufnahme von Puccinis «La rondine»",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/nieder-mit-dem-patriarchat/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Nieder mit dem Patriarchat",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/nieder-mit-dem-patriarchat/",
-    "summary": "Hans Thomallas «Dark Fall» aus Mannheim",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/abenteuer-wildnis/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Abenteuer Wildnis",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/abenteuer-wildnis/",
-    "summary": "«Opera where it doesn’t exist»: Ein Aufsatzband über die Merkwürdigkeiten des Musiktheaters",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/kunst-macht-geschaeft/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Kunst, Macht, Geschäft",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/kunst-macht-geschaeft/",
-    "summary": "Buch des Monats: Mit seiner Biographie versucht Wolfgang Rathert das «Wunder» Karajan zu entzaubern",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/man-findet-immer-seine-nische/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "«Man findet immer seine Nische»",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/man-findet-immer-seine-nische/",
-    "summary": "Wagner oder Strauss mit einem Schwert, das passt nicht zu ihm. Martin Gantner bevorzugt den vokalen Degen, zuweilen auch das Florett. Aus dem lyrischen Fach hat sich der einstige Papageno und Almaviva ganz natürlich zum Sachs entwickelt. Geblieben ist seine formidable Textbehandlung. Ein Gespräch über Verantwortung, Rollen-Stunts, unfreiwillige Komik und die fatale Gagen-Entwicklung",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/nur-die-stimme-gibt-hoffnung/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Nur die Stimme gibt Hoffnung",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/nur-die-stimme-gibt-hoffnung/",
-    "summary": "Wagner: Parsifal am Royal Opera House London",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/mitreissend/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Mitreißend",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/mitreissend/",
-    "summary": "Verdi: Macbeth an der Met New York",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "opernwelt:https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/wo-ist-das-wahre-begehren/",
-    "source": "opernwelt",
-    "source_name": "Opernwelt",
-    "title": "Wo ist das wahre Begehren?",
-    "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/wo-ist-das-wahre-begehren/",
-    "summary": "Verdi: Un ballo in maschera an der Semperoper Dresden",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:43+00:00"
-  },
-  {
-    "id": "operaclick:https://www.operaclick.com/news/2026/12/01/montecatini-terme-citta-della-musica-2026",
-    "source": "operaclick",
-    "source_name": "OperaClick",
-    "title": "MONTECATINI TERME CITTÀ DELLA MUSICA 2026 — Nel segno di Giuseppe Verdi, una nuova produzione di Aida e un omaggio alle opere della maturità",
-    "url": "https://www.operaclick.com/news/2026/12/01/montecatini-terme-citta-della-musica-2026",
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:44+00:00"
-  },
-  {
-    "id": "operaclick:https://www.operaclick.com/news/2026/12/01/myung-whun-chung-riporta-al-7-dicembre-otello-di-verdi-con-la-regia-di-damiano-michieletto",
-    "source": "operaclick",
-    "source_name": "OperaClick",
-    "title": "Myung-Whun Chung riporta al 7 dicembre Otello di Verdi con la regia di Damiano Michieletto",
-    "url": "https://www.operaclick.com/news/2026/12/01/myung-whun-chung-riporta-al-7-dicembre-otello-di-verdi-con-la-regia-di-damiano-michieletto",
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-21T06:20:44+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/the-female-sibelius-gets-her-opera-staged-at-last/?utm_source=rss&utm_medium=rss&utm_campaign=the-female-sibelius-gets-her-opera-staged-at-last",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "‘The female Sibelius’ gets her opera staged at last",
-    "url": "https://slippedisc.com/2026/11/the-female-sibelius-gets-her-opera-staged-at-last/?utm_source=rss&utm_medium=rss&utm_campaign=the-female-sibelius-gets-her-opera-staged-at-last",
-    "summary": "<p>Ida Moberg was the foremost woman composer in...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/the-female-sibelius-gets-her-opera-staged-at-last/\">&#8216;The female Sibelius&#8217; gets her opera staged at last</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-30T23:16:10+00:00",
-    "fetched_at": "2026-12-01T16:58:48+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/donizetti-opera-festival-2026-review-lesule-di-roma/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Donizetti Opera Festival 2026 Review: L’esule di Roma",
-    "url": "https://operawire.com/donizetti-opera-festival-2026-review-lesule-di-roma/",
-    "summary": "<p>(Credits: © Photo Studio U.V. Fondazione Teatro Donizetti) This performance of the 2026 Donizetti Opera Festival was a special occasion: not only was it the festival’s final performance, but it also coincided with the 229th anniversary of Donizetti’s birth. The composer was born and died in the very city that hosts this festival every year. There was another reason that&#160;{&#8230;}</p>\n<p>Th",
-    "published": "2026-11-30T14:27:17+00:00",
-    "fetched_at": "2026-12-01T16:58:46+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2dgu",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "Wagner act",
-    "url": "https://pbx.fm/2dgu",
-    "summary": "Nearly derailed by a stagehands' strike, a strong cast nonetheless brings <strong>Calixto Bieito</strong>’s <em>Ring </em>to a rousing close in Paris.",
-    "published": "2026-11-30T14:00:28+00:00",
-    "fetched_at": "2026-12-01T16:58:47+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2dff",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "Pompadour and circumstances",
-    "url": "https://pbx.fm/2dff",
-    "summary": "Ben Bernard tells the amazing story of the Marquise de Pompadour at the root of Rameau's <em>Les surprises de l’amour</em>, recently performed by Opera Lafayette.",
-    "published": "2026-11-30T14:00:06+00:00",
-    "fetched_at": "2026-12-01T16:58:47+00:00"
-  },
-  {
-    "id": "operatoday:https://operatoday.com/2026/11/george-benjamin-lessons-in-love-and-violence/",
-    "source": "operatoday",
-    "source_name": "Opera Today",
-    "title": "George Benjamin, Lessons in Love and Violence",
-    "url": "https://operatoday.com/2026/11/george-benjamin-lessons-in-love-and-violence/",
-    "summary": "George Benjamin and Martin Crimp’s third opera, Lessons in Love and Violence, premiered in London in 2018. I unhesitatingly thought it a masterpiece then, my admiration reinforced and, if anything, extended&#8230;",
-    "published": "2026-11-30T13:57:26+00:00",
-    "fetched_at": "2026-12-01T16:58:47+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/canadian-actors-equity-association-to-file-grievance-against-calgary-opera-after-firing-gabriel-sanchez-ortega/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Canadian Actors’ Equity Association to File Grievance Against Calgary Opera After Firing Gabriel Sanchez-Ortega",
-    "url": "https://operawire.com/canadian-actors-equity-association-to-file-grievance-against-calgary-opera-after-firing-gabriel-sanchez-ortega/",
-    "summary": "<p>(Photo by Bret Teskey) The Canadian Actors&#8217; Equity Association is filing a grievance against the Calgary Opera after firing Gabriel Sanchez-Ortega.  The bass announced the news via social media in a video in which he spoke publicly for the time regarding his firing. He said that he was carefully optimistic about the union fighting for him and that he was&#160;{&#8230;}</p>\n<p>The post <a ",
-    "published": "2026-11-30T08:11:53+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/q-a-eleonora-buratto-on-the-teatro-alla-scalas-opening-night-singing-desdemona-in-verdis-otello/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Q & A: Eleonora Buratto on the Teatro alla Scala’s Opening Night & Singing Desdemona in Verdi’s ‘Otello’",
-    "url": "https://operawire.com/q-a-eleonora-buratto-on-the-teatro-alla-scalas-opening-night-singing-desdemona-in-verdis-otello/",
-    "summary": "<p>(Credit: GFontana) The Teatro alla Scala&#8217;s opening night is considered one of the most important nights in opera around the world. The performance is shown in movie theaters and streamed online, and it is attended by government officials and celebrities, creating a challenging but glamorous evening This year the opening will be headlined by Italian soprano Eleonora Buratto, considered one",
-    "published": "2026-11-30T07:03:01+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/janacek-brno-festival-2026-review-katya-kabanova/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Janáček Brno Festival 2026 Review: Katya Kabanova",
-    "url": "https://operawire.com/janacek-brno-festival-2026-review-katya-kabanova/",
-    "summary": "<p>(Photo: Marek Olbrzymek) The dramatic climax of Janáček&#8217;s opera, &#8220;Katya Kabanova,&#8221; plays out in Act three, when a heavy storm blows in, bringing chaotic scenes to the small Russian town of Kalinov. The residents, in a state of panic, seek shelter, and some of whom believe it is a sign of God&#8217;s anger. It all proves too much for Katya,&#160;{&#8230;}</p>\n<p>The post <a hre",
-    "published": "2026-11-30T05:00:55+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/glenn-gould-foundation-cbc-partner-to-broadcast-elton-john-the-glenn-gould-prize/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Glenn Gould Foundation & CBC Partner to Broadcast ‘Elton John: The Glenn Gould Prize’",
-    "url": "https://operawire.com/glenn-gould-foundation-cbc-partner-to-broadcast-elton-john-the-glenn-gould-prize/",
-    "summary": "<p>The Glenn Gould Foundation and CBC announced a partnership that will bring &#8220;Elton John: The Glenn Gould Prize&#8221; to audiences across Canada. On Dec. 9, the one-hour special premieres at 7 pm (7:30 pm NT) on CBC and CBC Gem. The broadcast captures the evening&#8217;s events which featured some of Canada&#8217;s most celebrated artists paying tribute to John, the 15th&#160;{&#8230;}</p>",
-    "published": "2026-11-30T05:00:29+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/michael-spyres-jake-arditti-anna-prohaska-keymon-winkfield-murrah-jeanine-de-bique-samuel-mataele-lead-2027-bayreuth-baroque-opera-festival/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Michael Spyres, Jake Arditti, Anna Prohaska, Key’mon Winkfield Murrah, Jeanine De Bique & Samuel Mataele Lead 2027 Bayreuth Baroque Opera Festival",
-    "url": "https://operawire.com/michael-spyres-jake-arditti-anna-prohaska-keymon-winkfield-murrah-jeanine-de-bique-samuel-mataele-lead-2027-bayreuth-baroque-opera-festival/",
-    "summary": "<p>The Bayreuth Baroque Opera Festival has announced its 2027 season. Stefan Plewniak conducts the Orchestre de l’Opéra Royal de Versailles in Justin Way&#8217;s new version of Nicola Antonio Porpora’s &#8220;Semiramide riconosciuta.&#8221; Karima El Demerdasch, Franco Fagioli, Katrina Paula Felsberga, Bruno de Sá, Juan Sancho, and Remy Brès-Feuillet make up the cast. Antoine Fontaine is the set d",
-    "published": "2026-11-30T05:00:18+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/san-francisco-opera-guild-presents-a-new-holiday-opera-family-celebration/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "San Francisco Opera Guild Presents a New Holiday Opera & Family Celebration",
-    "url": "https://operawire.com/san-francisco-opera-guild-presents-a-new-holiday-opera-family-celebration/",
-    "summary": "<p>(Photo credit: San Francisco Opera Guild) The San Francisco Opera Guild is set to present a new holiday opera by Caroline Altman, along with a festive family celebration. On Dec. 13, families will enter the magical world of &#8220;The Velveteen Rabbit.&#8221; In this new family opera, San Francisco Opera Guild Director of Education Caroline Altman adapts Margery Williams’ beloved story&#160;{&#",
-    "published": "2026-11-30T05:00:05+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/sean-panikkar-to-perform-in-metropolitan-operas-das-rheingold-satyagraha/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Sean Panikkar to Perform in Metropolitan Opera’s ‘Das Rheingold’ & ‘Satyagraha’",
-    "url": "https://operawire.com/sean-panikkar-to-perform-in-metropolitan-operas-das-rheingold-satyagraha/",
-    "summary": "<p>Following his acclaimed performances in &#8220;Jenůfa&#8221; at the Metropolitan Opera, Sean Panikkar has revealed he will return in the 2027-28 season with two roles. During an interview with the New York Times, the tenor said, he is playing Loge in “Das Rheingold,” in the Met’s new Ring Cycle, beginning in the spring of 2028. He will also be performing the&#160;{&#8230;}</p>\n<p>The post <a hr",
-    "published": "2026-11-29T20:26:10+00:00",
-    "fetched_at": "2026-11-30T09:21:36+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2dg1",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "Eugene Onegin at the Komische Oper",
-    "url": "https://pbx.fm/2dg1",
-    "summary": "<strong>Barrie Kosky</strong>'s <em>Eugene Onegin</em> at the Komische Oper Berlin still devastates a decade on.",
-    "published": "2026-11-29T14:00:52+00:00",
-    "fetched_at": "2026-11-30T09:21:38+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2dg2",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "Unmoored",
-    "url": "https://pbx.fm/2dg2",
-    "summary": "<strong>Little Opera Theater of New York</strong> attempts to breath life into <em>Wuthering Heights</em> but ultimately loses the fight to Carlisle Floyd's uninspiring libretto and score.",
-    "published": "2026-11-29T14:00:28+00:00",
-    "fetched_at": "2026-11-30T09:21:38+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/hamburg-atones-with-soprano-seven-months-pregnant/?utm_source=rss&utm_medium=rss&utm_campaign=hamburg-atones-with-soprano-seven-months-pregnant",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "Hamburg makes amends with soprano, seven months pregnant",
-    "url": "https://slippedisc.com/2026/11/hamburg-atones-with-soprano-seven-months-pregnant/?utm_source=rss&utm_medium=rss&utm_campaign=hamburg-atones-with-soprano-seven-months-pregnant",
-    "summary": "<p>As a followup to its 2018 discrimination against...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/hamburg-atones-with-soprano-seven-months-pregnant/\">Hamburg makes amends with soprano, seven months pregnant</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-29T09:42:02+00:00",
-    "fetched_at": "2026-11-30T09:21:39+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/how-to-watch-teatro-alla-scalas-opening-night-otello-starring-brian-jagde/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "How to Watch Teatro alla Scala’s Opening Night ‘Otello’ Starring Brian Jagde",
-    "url": "https://operawire.com/how-to-watch-teatro-alla-scalas-opening-night-otello-starring-brian-jagde/",
-    "summary": "<p>The Teatro alla Scala is set to broadcast Verdi’s &#8220;Otello” on Dec. 7, 2024, continuing its tradition of showcasing opening night on Rai1 and Radio3. The opera will the be available on demand on RaiPlay for up to 15 days after the television broadcast and later be broadcast on Rai 5, on Dec. 31 at 9:20 p.m. Medici TV will&#160;{&#8230;}</p>\n<p>The post <a href=\"https://operawire.com/how-to",
-    "published": "2026-11-29T08:00:39+00:00",
-    "fetched_at": "2026-11-29T08:14:11+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/polish-national-opera-2026-27-review-salome/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Polish National Opera 2026-27 Review: Salome",
-    "url": "https://operawire.com/polish-national-opera-2026-27-review-salome/",
-    "summary": "<p>There is something particularly unsettling about evil when it is impeccably dressed. In Claus Guth’s production of Richard Strauss’s “Salome,” which premiered at the Polish National Opera in Warsaw on November 22, 2026, the moral depravity of Herod’s court is concealed beneath the veneer of late 19th-century bourgeois respectability. One is reminded of the films of Claude Chabrol, in which&#160",
-    "published": "2026-11-29T07:30:13+00:00",
-    "fetched_at": "2026-11-29T08:14:11+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/staatsoper-unter-den-linden-berlin-2026-2027-review-lincoronazione-di-poppea/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Staatsoper Unter den Linden Berlin 2026-2027 Review: L’incoronazione di Poppea",
-    "url": "https://operawire.com/staatsoper-unter-den-linden-berlin-2026-2027-review-lincoronazione-di-poppea/",
-    "summary": "<p>(Credit: Bernd Uhlig) Monteverdi’s “L’incoronazione di Poppea” is a challenging piece to stage. Even musicologists admit we are not sure how much of the score Monteverdi actually wrote. Most of the opera consists of continuous recitative. What’s more, the final duet is so intoxicating that every staging becomes an act of resistance. It must fight against the audience’s near-inevitable countdown",
-    "published": "2026-11-29T05:04:20+00:00",
-    "fetched_at": "2026-11-29T08:14:11+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/royal-northern-college-of-music-awards-fellowships-memberships-honorary-doctorate/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Royal Northern College of Music Awards Fellowships, Memberships, & Honorary Doctorate",
-    "url": "https://operawire.com/royal-northern-college-of-music-awards-fellowships-memberships-honorary-doctorate/",
-    "summary": "<p>The Royal Northern College of Music (RNCM) has named its 2026 honorees. On Dec. 10, at the RNCM Congregation for the Conferment of Awards, mezzo-soprano Christine Rice, composer Sally Beamish, and Musical Director of The Bach Choir David Hill MBE will be awarded a fellowship. Hazel Province, the Chair of OperaUpClose will receive an Honorary Membership, and composer John Adams&#160;{&#8230;}</p",
-    "published": "2026-11-29T05:00:02+00:00",
-    "fetched_at": "2026-11-29T08:14:11+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/strike-called-by-trade-union-for-opening-night-of-teatro-alla-scala/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Strike Called by Trade Union for Opening Night of Teatro alla Scala",
-    "url": "https://operawire.com/strike-called-by-trade-union-for-opening-night-of-teatro-alla-scala/",
-    "summary": "<p>(Credit: Brescia e Amisano) The CUB (Confederazione Unitaria di Base), one of Italy&#8217;s labor unions, has called a 24-hour strike over the renewal of the contract at the Teatro alla Scala on Dec. 4 and 7. The strike dates coincide with the Under 30 preview performance and the opening night of &#8220;Otello.&#8221; In a statement the union said, “We want&#160;{&#8230;}</p>\n<p>The post <a hre",
-    "published": "2026-11-29T00:33:51+00:00",
-    "fetched_at": "2026-11-29T08:14:11+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/petrenko-treats-israel-to-3-major-premieres/?utm_source=rss&utm_medium=rss&utm_campaign=petrenko-treats-israel-to-3-major-premieres",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "Petrenko treats Israel to 3 major premieres",
-    "url": "https://slippedisc.com/2026/11/petrenko-treats-israel-to-3-major-premieres/?utm_source=rss&utm_medium=rss&utm_campaign=petrenko-treats-israel-to-3-major-premieres",
-    "summary": "<p>Vasily Petrenko has just broken ice with the...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/petrenko-treats-israel-to-3-major-premieres/\">Petrenko treats Israel to 3 major premieres</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-28T18:22:27+00:00",
-    "fetched_at": "2026-11-29T08:14:13+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/dear-alma-my-conducor-b-f-is-cheating-on-me/?utm_source=rss&utm_medium=rss&utm_campaign=dear-alma-my-conducor-b-f-is-cheating-on-me",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "Dear Alma, My conductor b-f is cheating on me",
-    "url": "https://slippedisc.com/2026/11/dear-alma-my-conducor-b-f-is-cheating-on-me/?utm_source=rss&utm_medium=rss&utm_campaign=dear-alma-my-conducor-b-f-is-cheating-on-me",
-    "summary": "<p>From our agony aunt&#8217;s mailbag: Dear Alma, I...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/dear-alma-my-conducor-b-f-is-cheating-on-me/\">Dear Alma, My conductor b-f is cheating on me</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-28T18:03:03+00:00",
-    "fetched_at": "2026-11-29T08:14:13+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/artist-of-the-week-andre-heller-lopes-2/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Artist of the Week: André Heller-Lopes",
-    "url": "https://operawire.com/artist-of-the-week-andre-heller-lopes-2/",
-    "summary": "<p>This week, Oper Köln will premiere a new production of Offenbach&#8217;s &#8220;Les Contes d&#8217;Hoffmann.&#8221; The new production will be directed by André Heller-Lopes, one of the most active stage directors for opera in Latin America. Trained at the San Francisco Merola Opera Program (2001) and at Covent Garden’s Young Artist Programme (2003-2005), Heller-Lopes has directed at the Wrocla",
-    "published": "2026-11-28T07:30:26+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/olga-pudova-kathryn-lewek-rolando-villazon-morris-robinson-david-portillo-lead-metropolitan-operas-holiday-season-the-magic-flute/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Olga Pudova, Kathryn Lewek, Rolando Villazón, Morris Robinson, David Portillo Lead Metropolitan Opera’s Holiday Season ‘The Magic Flute’",
-    "url": "https://operawire.com/olga-pudova-kathryn-lewek-rolando-villazon-morris-robinson-david-portillo-lead-metropolitan-operas-holiday-season-the-magic-flute/",
-    "summary": "<p>The Metropolitan Opera is set to celebrate the holiday season with its annual holiday presentation of the English-language adaptation of Mozart’s &#8220;The Magic Flute.&#8221; The production returns on Dec. 11 in Julie Taymor&#8217;s production. The 90-minute, intermission-free production runs for 12 performances through Jan. 2 and will star soprano Olga Pudova, Jeni Houser, and Kathryn Lewek ",
-    "published": "2026-11-28T05:00:27+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/anna-netrebko-to-star-in-hungarian-state-operas-verdi-gala/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Anna Netrebko to Star in Hungarian State Opera’s Verdi Gala",
-    "url": "https://operawire.com/anna-netrebko-to-star-in-hungarian-state-operas-verdi-gala/",
-    "summary": "<p>Anna Netrebko is set to perform a gala at the Hungarian State Opera on Jan. 15, 2027. The gala will feature four Verdi heroines, including the the third act of &#8220;Rigoletto,&#8221;  excerpts from &#8220;Nabucco,&#8221; excerpts from &#8220;Don Carlo,&#8221; and finale of the second act of &#8220;Aida.&#8221; Netrebko has performed all four roles to great acclaim. She sang the role of&#160;{",
-    "published": "2026-11-27T22:19:55+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/cast-change-luciano-ganci-replaces-arsen-soghomonyan-in-verdis-otello-at-teatro-alla-scala/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Cast Change: Luciano Ganci Replaces Arsen Soghomonyan in Verdi’s ‘Otello’ at Teatro alla Scala",
-    "url": "https://operawire.com/cast-change-luciano-ganci-replaces-arsen-soghomonyan-in-verdis-otello-at-teatro-alla-scala/",
-    "summary": "<p>The Teatro alla Scala has announced a cast change for its production of &#8220;Otello.&#8221; The company said that Luciano Ganci will replace Arsen Soghomonyan in the role of Otello on Dec. 29 and Jan. 2, 2027, while Brian Jagde will sing the Jan. 5, 2027 performance. Ganci made his role debut as Otello in June 2-026 at the Opéra Royal&#160;{&#8230;}</p>\n<p>The post <a href=\"https://operawire.",
-    "published": "2026-11-27T22:19:31+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/french-conductor-quits-german-orchestra/?utm_source=rss&utm_medium=rss&utm_campaign=french-conductor-quits-german-orchestra",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "French conductor quits German orchestra",
-    "url": "https://slippedisc.com/2026/11/french-conductor-quits-german-orchestra/?utm_source=rss&utm_medium=rss&utm_campaign=french-conductor-quits-german-orchestra",
-    "summary": "<p>The Württembergische Philharmonie Reutlingen has failed to persuade...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/french-conductor-quits-german-orchestra/\">French conductor quits German orchestra</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-27T18:59:42+00:00",
-    "fetched_at": "2026-11-28T08:38:28+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/anita-rachvelishvilis-lawsuit-against-metropolitan-opera-amicably-resolved/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Anita Rachvelishvili’s Lawsuit Against Metropolitan Opera ‘Amicably Resolved’",
-    "url": "https://operawire.com/anita-rachvelishvilis-lawsuit-against-metropolitan-opera-amicably-resolved/",
-    "summary": "<p>Anita Rachvelishvili&#8217;s lawsuit against the Metropolitan Opera seems to have ended. In a recent interview with the Times of London, the mezzo-soprano said that while she couldn&#8217;t speak about the details, &#8220;it was a good end.&#8221; The Times reiterated that the matter was &#8220;amicably resolved.” The news comes after Rachvelishvili sued the Metropolitan Opera and AGMA in 2025 ",
-    "published": "2026-11-27T18:24:15+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2ddo",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "A Blitch in the system",
-    "url": "https://pbx.fm/2ddo",
-    "summary": "Despite its country setting, <strong>Carlisle Floyd’s</strong> <em>Susannah </em>is anything but simple—but a young cast at the <strong>Curtis Institute of Music</strong> proves up to the task.",
-    "published": "2026-11-27T14:00:25+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "parterre:https://pbx.fm/2ddp",
-    "source": "parterre",
-    "source_name": "Parterre Box",
-    "title": "Candide yams",
-    "url": "https://pbx.fm/2ddp",
-    "summary": "<strong>Los Angeles Opera</strong> mounts a delectable revival of <em>Candide</em>, anchored by stars <strong>Patti LuPone </strong>and <strong>Scott Bakula</strong>.",
-    "published": "2026-11-27T14:00:07+00:00",
-    "fetched_at": "2026-11-28T08:38:27+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/just-in-chief-conductor-walks-out-on-danes/?utm_source=rss&utm_medium=rss&utm_campaign=just-in-chief-conductor-walks-out-on-danes",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "Just in: Chief conductor walks out on Danes",
-    "url": "https://slippedisc.com/2026/11/just-in-chief-conductor-walks-out-on-danes/?utm_source=rss&utm_medium=rss&utm_campaign=just-in-chief-conductor-walks-out-on-danes",
-    "summary": "<p>The first orchestra in the alphabetic global directory...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/just-in-chief-conductor-walks-out-on-danes/\">Just in: Chief conductor walks out on Danes</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-27T12:51:32+00:00",
-    "fetched_at": "2026-11-28T08:38:28+00:00"
-  },
-  {
-    "id": "slippedisc:https://slippedisc.com/2026/11/soprano-sacked-when-pregnant-makes-muted-debut/?utm_source=rss&utm_medium=rss&utm_campaign=soprano-sacked-when-pregnant-makes-muted-debut",
-    "source": "slippedisc",
-    "source_name": "Slipped Disc",
-    "title": "Soprano sacked when pregnant makes a muted return",
-    "url": "https://slippedisc.com/2026/11/soprano-sacked-when-pregnant-makes-muted-debut/?utm_source=rss&utm_medium=rss&utm_campaign=soprano-sacked-when-pregnant-makes-muted-debut",
-    "summary": "<p>The French soprano Julie Fuchs missed her intended...</p>\n<p>The post <a href=\"https://slippedisc.com/2026/11/soprano-sacked-when-pregnant-makes-muted-debut/\">Soprano sacked when pregnant makes a muted return</a> appeared first on <a href=\"https://slippedisc.com\">Slippedisc</a>.</p>",
-    "published": "2026-11-27T11:01:19+00:00",
-    "fetched_at": "2026-11-28T08:38:28+00:00"
-  },
-  {
-    "id": "operawire:https://operawire.com/wexford-festival-opera-2026-review-much-ado-about-nothing/",
-    "source": "operawire",
-    "source_name": "OperaWire",
-    "title": "Wexford Festival Opera 2026 Review: Much Ado About Nothing",
-    "url": "https://operawire.com/wexford-festival-opera-2026-review-much-ado-about-nothing/",
-    "summary": "<p>(Photo: Padraig Grant) As part of its annual program, the Wexford Festival Opera includes two productions of &#8220;Pocket Operas,&#8221; small-scale works performed in the smaller Jerome Hynes Theater during the afternoons. They tend to be abridged versions of lesser-known works or new pieces commissioned by the festival with a piano accompaniment, and performed by singers in the earlier stage",
-    "published": "2026-11-27T07:00:47+00:00",
-    "fetched_at": "2026-11-27T09:21:47+00:00"
   }
 ]

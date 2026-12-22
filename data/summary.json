@@ -1,48 +1,12 @@
 {
-  "updated_at": "2026-12-21T06:48:32+00:00",
+  "updated_at": "2026-12-22T07:18:22+00:00",
   "stats": {
     "houses": 14,
-    "performances": 870,
+    "performances": 867,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "Recitals at Lunch",
-      "url": "https://www.rbo.org.uk/production/recitals-at-lunch"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "Tea Dance",
-      "url": "https://www.rbo.org.uk/tickets-and-events/tea-dance-dates"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "维也纳国家歌剧院",
-      "title": "Rudolf Nurejew Swan Lake (Rudolf Nurejew)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-21/"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "苏黎世歌剧院",
-      "title": "2. La Scintilla Konzert",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/scintilla-konzert-2/"
-    },
     {
       "date": "2026-12-22",
       "house": "伦敦皇家歌剧院",
@@ -486,6 +450,42 @@
       "house": "维也纳国家歌剧院",
       "title": "Bedřich Smetana The Bartered Bride (Bedřich Smetana)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-08/"
+    },
+    {
+      "date": "2027-01-08",
+      "house": "苏黎世歌剧院",
+      "title": "Pierangelo Valtinoni Alice im Wunderland (Pierangelo Valtinoni)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "维也纳国家歌剧院",
+      "title": "Open Adult Ballet Class",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-01-09/"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "维也纳国家歌剧院",
+      "title": "Ludwig van Beethoven Fidelio (Ludwig van Beethoven)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-09/"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Rudolf Nureyev The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "巴黎歌剧院",
+      "title": "Éclats de danse — Junior Ballet",
+      "url": "https://www.operadeparis.fr/saison-26-27/ballet/eclats-de-danse"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "巴黎歌剧院",
+      "title": "XXL, mes parents et moi",
+      "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/xxl-mes-parents-et-moi"
     }
   ]
 }

@@ -1,44 +1,129 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T06:48:32+00:00",
-  "news": [],
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:18:22+00:00",
+  "news": [
+    {
+      "source": "Opernwelt",
+      "title": "Editorial OW 1/27",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/editorial-ow-127/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Liaisons dangereuses",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/liaisons-dangereuses/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Im Rausch des Déjà-vu",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-rausch-des-deja-vu/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Frauen vor Blutlandschaft",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frauen-vor-blutlandschaft/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Die Unmöglichkeit der Liebe",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-unmoeglichkeitder-liebe/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Messies im Horrorhaus",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/messies-im-horrorhaus/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Eine Frage der Ehre",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/eine-frage-der-ehre-2/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Tutto nel mondo è burla",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/tutto-nel-mondo-e-burla/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Du weißt doch, meine Prophezeiung!",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/du-weisst-doch-meine-prophezeiung/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Ekstase der Schmerzen",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ekstase-der-schmerzen/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Hemmungsloser Royalismus",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/hemmungsloser-royalismus/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "«Caro!» – «Bella!»",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/caro-bella/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Sinn und Sinnlichkeit",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/sinn-und-sinnlichkeit-3/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Frisch, drahtig, griffig",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frisch-drahtig-griffig/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Schuhe aus Zement",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/schuhe-aus-zement/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Die Schönheit des Ewigen",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-schoenheit-des-ewigen/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Zum Sterben schön",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zum-sterben-schoen-1/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Alter Wein in neuen Schläuchen",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/alter-wein-in-neuen-schlaeuchen/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Zwischen Adel und Bürgertum",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zwischen-adel-und-buergertum/",
+      "date": "2027-01-01"
+    },
+    {
+      "source": "Opernwelt",
+      "title": "Im Anfang ist das Wort",
+      "url": "https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-anfang-ist-das-wort/",
+      "date": "2027-01-01"
+    }
+  ],
   "schedule_updates": [
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "Recitals at Lunch",
-      "url": "https://www.rbo.org.uk/production/recitals-at-lunch"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "Tea Dance",
-      "url": "https://www.rbo.org.uk/tickets-and-events/tea-dance-dates"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "维也纳国家歌剧院",
-      "title": "Swan Lake (Rudolf Nurejew)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-21/"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "苏黎世歌剧院",
-      "title": "2. La Scintilla Konzert",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/scintilla-konzert-2/"
-    },
     {
       "date": "2026-12-22",
       "house": "伦敦皇家歌剧院",
@@ -92,6 +177,42 @@
       "house": "维也纳国家歌剧院",
       "title": "La Damnation de Faust (Hector Berlioz)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "巴黎歌剧院",
+      "title": "Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille",
+      "url": "https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "苏黎世歌剧院",
+      "title": "La traviata (Giuseppe Verdi)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
+    },
+    {
+      "date": "2026-12-24",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     }
   ],
   "artists": [
@@ -188,42 +309,6 @@
   ],
   "upcoming_7": [
     {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "Recitals at Lunch",
-      "url": "https://www.rbo.org.uk/production/recitals-at-lunch"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "伦敦皇家歌剧院",
-      "title": "Tea Dance",
-      "url": "https://www.rbo.org.uk/tickets-and-events/tea-dance-dates"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "维也纳国家歌剧院",
-      "title": "Swan Lake (Rudolf Nurejew)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-21/"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-21",
-      "house": "苏黎世歌剧院",
-      "title": "2. La Scintilla Konzert",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/scintilla-konzert-2/"
-    },
-    {
       "date": "2026-12-22",
       "house": "伦敦皇家歌剧院",
       "title": "The Nutcracker",
@@ -276,6 +361,42 @@
       "house": "维也纳国家歌剧院",
       "title": "La Damnation de Faust (Hector Berlioz)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "巴黎歌剧院",
+      "title": "Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille",
+      "url": "https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "苏黎世歌剧院",
+      "title": "Musikalischer Adventskalender",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
+    },
+    {
+      "date": "2026-12-23",
+      "house": "苏黎世歌剧院",
+      "title": "La traviata (Giuseppe Verdi)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
+    },
+    {
+      "date": "2026-12-24",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     }
   ]
 }
