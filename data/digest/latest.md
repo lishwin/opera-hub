@@ -1,40 +1,28 @@
-📰 歌剧日报 · 2026-12-22
+📰 歌剧日报 · 2026-12-23
 
 ▍今日要闻
-- Editorial OW 1/27 ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/editorial-ow-127/
-- Liaisons dangereuses ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/liaisons-dangereuses/
-- Im Rausch des Déjà-vu ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-rausch-des-deja-vu/
-- Frauen vor Blutlandschaft ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frauen-vor-blutlandschaft/
-- Die Unmöglichkeit der Liebe ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-unmoeglichkeitder-liebe/
-- Messies im Horrorhaus ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/messies-im-horrorhaus/
-- Eine Frage der Ehre ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/eine-frage-der-ehre-2/
-- Tutto nel mondo è burla ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/tutto-nel-mondo-e-burla/
-- Du weißt doch, meine Prophezeiung! ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/du-weisst-doch-meine-prophezeiung/
-- Ekstase der Schmerzen ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/ekstase-der-schmerzen/
-- Hemmungsloser Royalismus ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/hemmungsloser-royalismus/
-- «Caro!» – «Bella!» ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/caro-bella/
-- Sinn und Sinnlichkeit ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/sinn-und-sinnlichkeit-3/
-- Frisch, drahtig, griffig ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/frisch-drahtig-griffig/
-- Schuhe aus Zement ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/schuhe-aus-zement/
-- Die Schönheit des Ewigen ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/die-schoenheit-des-ewigen/
-- Zum Sterben schön ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zum-sterben-schoen-1/
-- Alter Wein in neuen Schläuchen ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/alter-wein-in-neuen-schlaeuchen/
-- Zwischen Adel und Bürgertum ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/zwischen-adel-und-buergertum/
-- Im Anfang ist das Wort ｜ Opernwelt  https://www.der-theaterverlag.de/opernwelt/aktuelles-heft/artikel/im-anfang-ist-das-wort/
+- Miriana Colagiovanni Wins Top Prize at First-Ever Remigio Paone International Opera Singing Competition ｜ OperaWire  https://operawire.com/miriana-colagiovanni-wins-top-prize-at-first-ever-remigio-paone-international-opera-singing-competition/
+- Opera for Peace to Host International Academy in Cape Town ｜ OperaWire  https://operawire.com/opera-for-peace-to-host-international-academy-in-cape-town/
+- Lee Hye-jeong, Park So-young, Takahashi Jun, & Kondo Kei Perform in Korea National Opera’s 2027 New Year’s Concert ｜ OperaWire  https://operawire.com/lee-hye-jeong-park-so-young-takahashi-jun-kondo-kei-perform-in-korea-national-operas-2027-new-years-concert/
+- Festival della Valle d’Itria Announces 2027 Highlights ｜ OperaWire  https://operawire.com/festival-della-valle-ditria-announces-2027-highlights/
+- Salzburg Whitsun Festival Announces 2027 Season Featuring Cecilia Bartoli, Ildebrando D’Arcangelo, Anett Fritsch & Mélissa Petit ｜ OperaWire  https://operawire.com/salzburg-whitsun-festival-announces-2027-season-featuring-cecilia-bartoli-ildebrando-darcangelo-anett-fritsch-melissa-petit/
+- Q & A: Soprano Kateryna Kasper on Her Collaboration With René Jacobs ｜ OperaWire  https://operawire.com/q-a-soprano-kateryna-kasper-on-her-collaboration-with-rene-jacobs/
+- Misteria Paschalia Festival Unveils 2027 Season ｜ OperaWire  https://operawire.com/misteria-paschalia-festival-unveils-2027-season/
+- ROSSINI, Cenerentola (Distribution A) – Bruxelles, La Monnaie ｜ Forum Opéra  https://www.forumopera.com/spectacle/rossini-cenerentola-distribution-a-bruxelles-la-monnaie/
+- Edita Gruberova, 80 ans ｜ Forum Opéra  https://www.forumopera.com/breve/edita-gruberova-80-ans/
+- Obituary: Elena Langer Passes Away at 52 ｜ OperaWire  https://operawire.com/obituary-elena-langer-passes-away-at-52/
+- Is this the longer serving conductor? ｜ Slipped Disc  https://slippedisc.com/2026/12/is-this-the-longer-serving-conductor/?utm_source=rss&utm_medium=rss&utm_campaign=is-this-the-longer-serving-conductor
+- Grève à l’Opéra de Paris : Mozart sans décors et 3,6 millions d’euros de pertes ｜ Forum Opéra  https://www.forumopera.com/breve/greve-a-lopera-de-paris-mozart-sans-decors/
+- À Valence, Klaus Florian Vogt vole au secours du cygne ｜ Forum Opéra  https://www.forumopera.com/breve/a-valence-klaus-florian-vogt-vole-au-secours-du-cygne/
+- Gran Teatre del Liceu & Port of Barcelona Announce Winning Bid for Licue Mar ｜ OperaWire  https://operawire.com/gran-teatre-del-liceu-port-of-barcelona-announce-winning-bid-for-licue-mar/
+- Alondra de la Parra: I support the women who accuse my father ｜ Slipped Disc  https://slippedisc.com/2026/12/alondra-de-la-parra-i-support-the-women-who-accuse-my-father/?utm_source=rss&utm_medium=rss&utm_campaign=alondra-de-la-parra-i-support-the-women-who-accuse-my-father
+- Did this man just save the Met? ｜ Slipped Disc  https://slippedisc.com/2026/12/did-this-man-just-save-the-met/?utm_source=rss&utm_medium=rss&utm_campaign=did-this-man-just-save-the-met
+- Andrea Bocelli’s North American Winter Tour 2026 Review: Romanza’s 30th Anniversary ｜ OperaWire  https://operawire.com/andrea-bocellis-north-american-winter-tour-2026-review-romanzas-30th-anniversary/
+- Elīna Garanča : « Un jour, on se dit qu’on en a assez » ｜ Forum Opéra  https://www.forumopera.com/breve/elina-garanca-un-jour-on-se-dit-quon-en-a-assez/
+- Anarchy at the Opéra de Paris ｜ Slipped Disc  https://slippedisc.com/2026/12/anarchy-at-the-opera-de-paris/?utm_source=rss&utm_medium=rss&utm_campaign=anarchy-at-the-opera-de-paris
+- Brit baton quits ｜ Slipped Disc  https://slippedisc.com/2026/12/brit-baton-quits/?utm_source=rss&utm_medium=rss&utm_campaign=brit-baton-quits
 
 ▍排期更新
-- 2026-12-22 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-22 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-22/
-- 2026-12-22 维也纳国家歌剧院：Les Pêcheurs de perles (Georges Bizet)  https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/
-- 2026-12-22 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
-- 2026-12-22 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-22 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini Opernhaustag)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
 - 2026-12-23 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2026-12-23 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
         
@@ -50,6 +38,18 @@
 - 2026-12-23 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
 - 2026-12-23 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
 - 2026-12-24 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-24 维也纳国家歌剧院：geschlossen  
+- 2026-12-25 维也纳国家歌剧院：Les Pêcheurs de perles (Georges Bizet)  https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/
+- 2026-12-26 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-26/
+- 2026-12-26 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/
+- 2026-12-26 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
+- 2026-12-26 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -69,18 +69,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-22 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-22 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-22/
-- 2026-12-22 维也纳国家歌剧院：Les Pêcheurs de perles (Georges Bizet)  https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/
-- 2026-12-22 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
-- 2026-12-22 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-22 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini Opernhaustag)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
 - 2026-12-23 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2026-12-23 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
         
@@ -96,3 +84,15 @@
 - 2026-12-23 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
 - 2026-12-23 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
 - 2026-12-24 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-24 维也纳国家歌剧院：geschlossen  
+- 2026-12-25 维也纳国家歌剧院：Les Pêcheurs de perles (Georges Bizet)  https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/
+- 2026-12-26 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-26/
+- 2026-12-26 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/
+- 2026-12-26 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
+- 2026-12-26 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/

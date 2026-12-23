@@ -1,48 +1,12 @@
 {
-  "updated_at": "2026-12-22T07:18:22+00:00",
+  "updated_at": "2026-12-23T06:53:16+00:00",
   "stats": {
     "houses": 14,
-    "performances": 867,
+    "performances": 863,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-22",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-22",
-      "house": "维也纳国家歌剧院",
-      "title": "Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-22/"
-    },
-    {
-      "date": "2026-12-22",
-      "house": "维也纳国家歌剧院",
-      "title": "Georges Bizet Les Pêcheurs de perles (Georges Bizet)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/"
-    },
-    {
-      "date": "2026-12-22",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Giuseppe Verdi Otello (Giuseppe Verdi)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
-    },
-    {
-      "date": "2026-12-22",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-22",
-      "house": "苏黎世歌剧院",
-      "title": "Giacomo Puccini Opernhaustag Manon Lescaut (Giacomo Puccini Opernhaustag)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/"
-    },
     {
       "date": "2026-12-23",
       "house": "伦敦皇家歌剧院",
@@ -486,6 +450,42 @@
       "house": "巴黎歌剧院",
       "title": "XXL, mes parents et moi",
       "url": "https://www.operadeparis.fr/saison-26-27/jeune-public/xxl-mes-parents-et-moi"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "苏黎世歌剧院",
+      "title": "Giuseppe Verdi La traviata (Giuseppe Verdi)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
+    },
+    {
+      "date": "2027-01-09",
+      "house": "芝加哥抒情歌剧院",
+      "title": "Rising Stars in Concert 2027",
+      "url": "https://www.lyricopera.org/shows/upcoming/2026-27/rising-stars-in-concert-27/"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "维也纳国家歌剧院",
+      "title": "JUBILÄUMS­KONZERT",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/jubilaeumskonzert/2027-01-10/"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "维也纳国家歌剧院",
+      "title": "Workout in der Oper",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/workout-in-der-oper/2027-01-10/"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "维也纳国家歌剧院",
+      "title": "Jules Massenet Werther (Jules Massenet)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-10/"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
     }
   ]
 }
