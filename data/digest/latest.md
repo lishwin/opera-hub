@@ -1,42 +1,27 @@
-📰 歌剧日报 · 2026-12-23
+📰 歌剧日报 · 2026-12-24
 
 ▍今日要闻
-- Miriana Colagiovanni Wins Top Prize at First-Ever Remigio Paone International Opera Singing Competition ｜ OperaWire  https://operawire.com/miriana-colagiovanni-wins-top-prize-at-first-ever-remigio-paone-international-opera-singing-competition/
-- Opera for Peace to Host International Academy in Cape Town ｜ OperaWire  https://operawire.com/opera-for-peace-to-host-international-academy-in-cape-town/
-- Lee Hye-jeong, Park So-young, Takahashi Jun, & Kondo Kei Perform in Korea National Opera’s 2027 New Year’s Concert ｜ OperaWire  https://operawire.com/lee-hye-jeong-park-so-young-takahashi-jun-kondo-kei-perform-in-korea-national-operas-2027-new-years-concert/
-- Festival della Valle d’Itria Announces 2027 Highlights ｜ OperaWire  https://operawire.com/festival-della-valle-ditria-announces-2027-highlights/
-- Salzburg Whitsun Festival Announces 2027 Season Featuring Cecilia Bartoli, Ildebrando D’Arcangelo, Anett Fritsch & Mélissa Petit ｜ OperaWire  https://operawire.com/salzburg-whitsun-festival-announces-2027-season-featuring-cecilia-bartoli-ildebrando-darcangelo-anett-fritsch-melissa-petit/
-- Q & A: Soprano Kateryna Kasper on Her Collaboration With René Jacobs ｜ OperaWire  https://operawire.com/q-a-soprano-kateryna-kasper-on-her-collaboration-with-rene-jacobs/
-- Misteria Paschalia Festival Unveils 2027 Season ｜ OperaWire  https://operawire.com/misteria-paschalia-festival-unveils-2027-season/
-- ROSSINI, Cenerentola (Distribution A) – Bruxelles, La Monnaie ｜ Forum Opéra  https://www.forumopera.com/spectacle/rossini-cenerentola-distribution-a-bruxelles-la-monnaie/
-- Edita Gruberova, 80 ans ｜ Forum Opéra  https://www.forumopera.com/breve/edita-gruberova-80-ans/
-- Obituary: Elena Langer Passes Away at 52 ｜ OperaWire  https://operawire.com/obituary-elena-langer-passes-away-at-52/
-- Is this the longer serving conductor? ｜ Slipped Disc  https://slippedisc.com/2026/12/is-this-the-longer-serving-conductor/?utm_source=rss&utm_medium=rss&utm_campaign=is-this-the-longer-serving-conductor
-- Grève à l’Opéra de Paris : Mozart sans décors et 3,6 millions d’euros de pertes ｜ Forum Opéra  https://www.forumopera.com/breve/greve-a-lopera-de-paris-mozart-sans-decors/
-- À Valence, Klaus Florian Vogt vole au secours du cygne ｜ Forum Opéra  https://www.forumopera.com/breve/a-valence-klaus-florian-vogt-vole-au-secours-du-cygne/
-- Gran Teatre del Liceu & Port of Barcelona Announce Winning Bid for Licue Mar ｜ OperaWire  https://operawire.com/gran-teatre-del-liceu-port-of-barcelona-announce-winning-bid-for-licue-mar/
-- Alondra de la Parra: I support the women who accuse my father ｜ Slipped Disc  https://slippedisc.com/2026/12/alondra-de-la-parra-i-support-the-women-who-accuse-my-father/?utm_source=rss&utm_medium=rss&utm_campaign=alondra-de-la-parra-i-support-the-women-who-accuse-my-father
-- Did this man just save the Met? ｜ Slipped Disc  https://slippedisc.com/2026/12/did-this-man-just-save-the-met/?utm_source=rss&utm_medium=rss&utm_campaign=did-this-man-just-save-the-met
-- Andrea Bocelli’s North American Winter Tour 2026 Review: Romanza’s 30th Anniversary ｜ OperaWire  https://operawire.com/andrea-bocellis-north-american-winter-tour-2026-review-romanzas-30th-anniversary/
-- Elīna Garanča : « Un jour, on se dit qu’on en a assez » ｜ Forum Opéra  https://www.forumopera.com/breve/elina-garanca-un-jour-on-se-dit-quon-en-a-assez/
-- Anarchy at the Opéra de Paris ｜ Slipped Disc  https://slippedisc.com/2026/12/anarchy-at-the-opera-de-paris/?utm_source=rss&utm_medium=rss&utm_campaign=anarchy-at-the-opera-de-paris
-- Brit baton quits ｜ Slipped Disc  https://slippedisc.com/2026/12/brit-baton-quits/?utm_source=rss&utm_medium=rss&utm_campaign=brit-baton-quits
+- À Kyiv, l’hirondelle de Noël se pose à l’Opéra ｜ Forum Opéra  https://www.forumopera.com/breve/a-kyiv-lhirondelle-de-noel-se-pose-a-lopera/
+- AKIMENKO, Le Baiser de la fée – Montpellier ｜ Forum Opéra  https://www.forumopera.com/spectacle/akimenko-le-baiser-de-la-fee-montpellier/
+- Komitas, l’Orphée arménien (Sevag Tachdjian) ｜ Forum Opéra  https://www.forumopera.com/cd-dvd-livre/komitas-lorphee-armenien-sevag-tachdjian/
+- Opéra de Paris : un Noël sans lever de rideau ｜ Forum Opéra  https://www.forumopera.com/breve/opera-de-paris-un-noel-sans-lever-de-rideau/
+- Teatro Municipale di Piacenza 2026-27 Review: Siberia ｜ OperaWire  https://operawire.com/teatro-municipale-di-piacenza-2026-27-review-siberia/
+- Paata Burchuladze : un député belge appelle son pays à agir ｜ Forum Opéra  https://www.forumopera.com/breve/paata-burchuladze-un-depute-belge-appelle-son-pays-a-agir/
+- Jader Bignamini Named Music Director of Orquesta Filarmónica de Gran Canaria ｜ OperaWire  https://operawire.com/jader-bignamini-named-music-director-of-orquesta-filarmonica-de-gran-canaria/
+- Ópera de Oviedo Announces Titles for 2027-28 Season ｜ OperaWire  https://operawire.com/opera-de-oviedo-announces-titles-for-2027-28-season/
+- A Little Opera Reappraisal, Pt. 4: Mykola Lysenko’s ‘Taras Bulba’ ｜ OperaWire  https://operawire.com/a-little-opera-reappraisal-pt-4-mykola-lysenkos-taras-bulba/
+- Swiss madam ｜ Parterre Box  https://pbx.fm/2djh
+- Wildcat strikes cost Paris Opéra $4 million ｜ Slipped Disc  https://slippedisc.com/2026/12/wildcat-strikes-cost-paris-opera-4-million/?utm_source=rss&utm_medium=rss&utm_campaign=wildcat-strikes-cost-paris-opera-4-million
+- Elena Langer, le rire jusqu’au bout ｜ Forum Opéra  https://www.forumopera.com/breve/elena-langer-le-rire-jusquau-bout/
+- Damn that Faust. He’s live tonight on slippedisc ｜ Slipped Disc  https://slippedisc.com/2026/12/operavision-71/?utm_source=rss&utm_medium=rss&utm_campaign=operavision-71
+- Mort de Cesare Mazzonis, artisan des grandes heures de la Scala et du Maggio ｜ Forum Opéra  https://www.forumopera.com/breve/mort-de-cesare-mazzonis-artisan-des-grandes-heures-de-la-scala-et-du-maggio/
+- Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra ｜ Opera Today  https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/
+- Jenůfa at the Met ｜ Opera Today  https://operatoday.com/2026/12/jenufa-at-the-met/
+- A Blistering Performance of Kaija Saariaho’s Adriana Mater from English National Opera ｜ Opera Today  https://operatoday.com/2026/12/a-blistering-performance-of-kaija-saariahos-adriana-mater-from-english-national-opera/
+- A New Production of Un ballo in maschera for The Royal Opera House is Farcical in More Ways Than One ｜ Opera Today  https://operatoday.com/2026/12/a-new-production-of-un-ballo-in-maschera-for-the-royal-opera-house-is-farcical-in-more-ways-than-one/
+- Renunciation and Renewal in Chausson’s Le roi Arthus at Frankfurt ｜ Opera Today  https://operatoday.com/2026/12/renunciation-and-renewal-in-chaussons-le-roi-arthus-at-frankfurt/
 
 ▍排期更新
-- 2026-12-23 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-23 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/
-- 2026-12-23 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/
-- 2026-12-23 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
-- 2026-12-23 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
-- 2026-12-23 巴黎歌剧院：Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille  https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris
-- 2026-12-23 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-23 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
 - 2026-12-24 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2026-12-24 维也纳国家歌剧院：geschlossen  
 - 2026-12-25 维也纳国家歌剧院：Les Pêcheurs de perles (Georges Bizet)  https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/
@@ -50,6 +35,14 @@
 - 2026-12-26 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/
 - 2026-12-26 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
 - 2026-12-26 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-12-27 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/
+- 2026-12-27 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
+- 2026-12-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-12-28 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-28/
+- 2026-12-29 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-29 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/
+- 2026-12-29 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
+- 2026-12-29 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -63,26 +56,13 @@
 - 乔纳斯·考夫曼（歌唱家）
   · Recital Jonas Kaufmann  https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-01-26/
 - 迪安娜·达姆娆（歌唱家）
+  · Swiss madam  https://pbx.fm/2djh
   · Diana Damrau  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-diana-damrau
   · Diana Damrau (Recital subscription)  https://www.teatroallascala.org/en/season/2026-2027/concerts/voice-recital/diana-damrau.html
 - 彼得·贝恰拉（歌唱家）
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-23 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-23 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/
-- 2026-12-23 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/
-- 2026-12-23 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
-- 2026-12-23 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
-- 2026-12-23 巴黎歌剧院：Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille  https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris
-- 2026-12-23 苏黎世歌剧院：Musikalischer Adventskalender  https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/
-- 2026-12-23 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
 - 2026-12-24 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2026-12-24 维也纳国家歌剧院：geschlossen  
 - 2026-12-25 维也纳国家歌剧院：Les Pêcheurs de perles (Georges Bizet)  https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/
@@ -96,3 +76,11 @@
 - 2026-12-26 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/
 - 2026-12-26 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
 - 2026-12-26 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-12-27 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/
+- 2026-12-27 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
+- 2026-12-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
+- 2026-12-28 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-28/
+- 2026-12-29 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-29 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/
+- 2026-12-29 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
+- 2026-12-29 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/

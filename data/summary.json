@@ -1,60 +1,12 @@
 {
-  "updated_at": "2026-12-23T06:53:16+00:00",
+  "updated_at": "2026-12-24T07:01:44+00:00",
   "stats": {
     "houses": 14,
-    "performances": 863,
+    "performances": 811,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-23",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "维也纳国家歌剧院",
-      "title": "Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "维也纳国家歌剧院",
-      "title": "Hector Berlioz La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "Rudolf Nureyev The Nutcracker (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "巴黎歌剧院",
-      "title": "Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille",
-      "url": "https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "苏黎世歌剧院",
-      "title": "Giuseppe Verdi La traviata (Giuseppe Verdi)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
-    },
     {
       "date": "2026-12-24",
       "house": "伦敦皇家歌剧院",
@@ -458,12 +410,6 @@
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
     },
     {
-      "date": "2027-01-09",
-      "house": "芝加哥抒情歌剧院",
-      "title": "Rising Stars in Concert 2027",
-      "url": "https://www.lyricopera.org/shows/upcoming/2026-27/rising-stars-in-concert-27/"
-    },
-    {
       "date": "2027-01-10",
       "house": "维也纳国家歌剧院",
       "title": "JUBILÄUMS­KONZERT",
@@ -486,6 +432,60 @@
       "house": "米兰斯卡拉歌剧院",
       "title": "The Nutcracker",
       "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Rudolf Nureyev The Nutcracker (Rudolf Nureyev)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "苏黎世歌剧院",
+      "title": "Matinee «Slow Rush»",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/matinee-slow-rush/"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "苏黎世歌剧院",
+      "title": "Pierangelo Valtinoni Alice im Wunderland (Pierangelo Valtinoni)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/"
+    },
+    {
+      "date": "2027-01-10",
+      "house": "苏黎世歌剧院",
+      "title": "Die lustige Witwe",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/"
+    },
+    {
+      "date": "2027-01-11",
+      "house": "维也纳国家歌剧院",
+      "title": "Bedřich Smetana The Bartered Bride (Bedřich Smetana)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-11/"
+    },
+    {
+      "date": "2027-01-11",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Symphony Concerts A Alexander Soddy / Leonidas Kavakos (Symphony Concerts A)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/alexander-soddy-beethoven-shostakovich.html"
+    },
+    {
+      "date": "2027-01-11",
+      "house": "苏黎世歌剧院",
+      "title": "Workshop-Reihe «Slow-Rush»",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/workshop-reihe-slow-rush/"
+    },
+    {
+      "date": "2027-01-12",
+      "house": "伦敦皇家歌剧院",
+      "title": "Insights: Götterdämmerung",
+      "url": "https://www.rbo.org.uk/production/insights-gotterdammerung"
+    },
+    {
+      "date": "2027-01-12",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
     }
   ]
 }

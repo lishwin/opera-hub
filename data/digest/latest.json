@@ -1,177 +1,123 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T06:53:16+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:01:44+00:00",
   "news": [
     {
-      "source": "OperaWire",
-      "title": "Miriana Colagiovanni Wins Top Prize at First-Ever Remigio Paone International Opera Singing Competition",
-      "url": "https://operawire.com/miriana-colagiovanni-wins-top-prize-at-first-ever-remigio-paone-international-opera-singing-competition/",
+      "source": "Forum Opéra",
+      "title": "À Kyiv, l’hirondelle de Noël se pose à l’Opéra",
+      "url": "https://www.forumopera.com/breve/a-kyiv-lhirondelle-de-noel-se-pose-a-lopera/",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "AKIMENKO, Le Baiser de la fée – Montpellier",
+      "url": "https://www.forumopera.com/spectacle/akimenko-le-baiser-de-la-fee-montpellier/",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Komitas, l’Orphée arménien (Sevag Tachdjian)",
+      "url": "https://www.forumopera.com/cd-dvd-livre/komitas-lorphee-armenien-sevag-tachdjian/",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "Forum Opéra",
+      "title": "Opéra de Paris : un Noël sans lever de rideau",
+      "url": "https://www.forumopera.com/breve/opera-de-paris-un-noel-sans-lever-de-rideau/",
       "date": "2026-12-23"
     },
     {
       "source": "OperaWire",
-      "title": "Opera for Peace to Host International Academy in Cape Town",
-      "url": "https://operawire.com/opera-for-peace-to-host-international-academy-in-cape-town/",
-      "date": "2026-12-23"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Lee Hye-jeong, Park So-young, Takahashi Jun, & Kondo Kei Perform in Korea National Opera’s 2027 New Year’s Concert",
-      "url": "https://operawire.com/lee-hye-jeong-park-so-young-takahashi-jun-kondo-kei-perform-in-korea-national-operas-2027-new-years-concert/",
-      "date": "2026-12-23"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Festival della Valle d’Itria Announces 2027 Highlights",
-      "url": "https://operawire.com/festival-della-valle-ditria-announces-2027-highlights/",
-      "date": "2026-12-23"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Salzburg Whitsun Festival Announces 2027 Season Featuring Cecilia Bartoli, Ildebrando D’Arcangelo, Anett Fritsch & Mélissa Petit",
-      "url": "https://operawire.com/salzburg-whitsun-festival-announces-2027-season-featuring-cecilia-bartoli-ildebrando-darcangelo-anett-fritsch-melissa-petit/",
-      "date": "2026-12-23"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Q & A: Soprano Kateryna Kasper on Her Collaboration With René Jacobs",
-      "url": "https://operawire.com/q-a-soprano-kateryna-kasper-on-her-collaboration-with-rene-jacobs/",
-      "date": "2026-12-23"
-    },
-    {
-      "source": "OperaWire",
-      "title": "Misteria Paschalia Festival Unveils 2027 Season",
-      "url": "https://operawire.com/misteria-paschalia-festival-unveils-2027-season/",
+      "title": "Teatro Municipale di Piacenza 2026-27 Review: Siberia",
+      "url": "https://operawire.com/teatro-municipale-di-piacenza-2026-27-review-siberia/",
       "date": "2026-12-23"
     },
     {
       "source": "Forum Opéra",
-      "title": "ROSSINI, Cenerentola (Distribution A) – Bruxelles, La Monnaie",
-      "url": "https://www.forumopera.com/spectacle/rossini-cenerentola-distribution-a-bruxelles-la-monnaie/",
-      "date": "2026-12-23"
-    },
-    {
-      "source": "Forum Opéra",
-      "title": "Edita Gruberova, 80 ans",
-      "url": "https://www.forumopera.com/breve/edita-gruberova-80-ans/",
+      "title": "Paata Burchuladze : un député belge appelle son pays à agir",
+      "url": "https://www.forumopera.com/breve/paata-burchuladze-un-depute-belge-appelle-son-pays-a-agir/",
       "date": "2026-12-23"
     },
     {
       "source": "OperaWire",
-      "title": "Obituary: Elena Langer Passes Away at 52",
-      "url": "https://operawire.com/obituary-elena-langer-passes-away-at-52/",
+      "title": "Jader Bignamini Named Music Director of Orquesta Filarmónica de Gran Canaria",
+      "url": "https://operawire.com/jader-bignamini-named-music-director-of-orquesta-filarmonica-de-gran-canaria/",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "OperaWire",
+      "title": "Ópera de Oviedo Announces Titles for 2027-28 Season",
+      "url": "https://operawire.com/opera-de-oviedo-announces-titles-for-2027-28-season/",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "OperaWire",
+      "title": "A Little Opera Reappraisal, Pt. 4: Mykola Lysenko’s ‘Taras Bulba’",
+      "url": "https://operawire.com/a-little-opera-reappraisal-pt-4-mykola-lysenkos-taras-bulba/",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Parterre Box",
+      "title": "Swiss madam",
+      "url": "https://pbx.fm/2djh",
       "date": "2026-12-23"
     },
     {
       "source": "Slipped Disc",
-      "title": "Is this the longer serving conductor?",
-      "url": "https://slippedisc.com/2026/12/is-this-the-longer-serving-conductor/?utm_source=rss&utm_medium=rss&utm_campaign=is-this-the-longer-serving-conductor",
-      "date": "2026-12-22"
+      "title": "Wildcat strikes cost Paris Opéra $4 million",
+      "url": "https://slippedisc.com/2026/12/wildcat-strikes-cost-paris-opera-4-million/?utm_source=rss&utm_medium=rss&utm_campaign=wildcat-strikes-cost-paris-opera-4-million",
+      "date": "2026-12-23"
     },
     {
       "source": "Forum Opéra",
-      "title": "Grève à l’Opéra de Paris : Mozart sans décors et 3,6 millions d’euros de pertes",
-      "url": "https://www.forumopera.com/breve/greve-a-lopera-de-paris-mozart-sans-decors/",
-      "date": "2026-12-22"
+      "title": "Elena Langer, le rire jusqu’au bout",
+      "url": "https://www.forumopera.com/breve/elena-langer-le-rire-jusquau-bout/",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "Slipped Disc",
+      "title": "Damn that Faust. He’s live tonight on slippedisc",
+      "url": "https://slippedisc.com/2026/12/operavision-71/?utm_source=rss&utm_medium=rss&utm_campaign=operavision-71",
+      "date": "2026-12-23"
     },
     {
       "source": "Forum Opéra",
-      "title": "À Valence, Klaus Florian Vogt vole au secours du cygne",
-      "url": "https://www.forumopera.com/breve/a-valence-klaus-florian-vogt-vole-au-secours-du-cygne/",
-      "date": "2026-12-22"
+      "title": "Mort de Cesare Mazzonis, artisan des grandes heures de la Scala et du Maggio",
+      "url": "https://www.forumopera.com/breve/mort-de-cesare-mazzonis-artisan-des-grandes-heures-de-la-scala-et-du-maggio/",
+      "date": "2026-12-23"
     },
     {
-      "source": "OperaWire",
-      "title": "Gran Teatre del Liceu & Port of Barcelona Announce Winning Bid for Licue Mar",
-      "url": "https://operawire.com/gran-teatre-del-liceu-port-of-barcelona-announce-winning-bid-for-licue-mar/",
-      "date": "2026-12-22"
+      "source": "Opera Today",
+      "title": "Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra",
+      "url": "https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/",
+      "date": "2026-12-15"
     },
     {
-      "source": "Slipped Disc",
-      "title": "Alondra de la Parra: I support the women who accuse my father",
-      "url": "https://slippedisc.com/2026/12/alondra-de-la-parra-i-support-the-women-who-accuse-my-father/?utm_source=rss&utm_medium=rss&utm_campaign=alondra-de-la-parra-i-support-the-women-who-accuse-my-father",
-      "date": "2026-12-22"
+      "source": "Opera Today",
+      "title": "Jenůfa at the Met",
+      "url": "https://operatoday.com/2026/12/jenufa-at-the-met/",
+      "date": "2026-12-11"
     },
     {
-      "source": "Slipped Disc",
-      "title": "Did this man just save the Met?",
-      "url": "https://slippedisc.com/2026/12/did-this-man-just-save-the-met/?utm_source=rss&utm_medium=rss&utm_campaign=did-this-man-just-save-the-met",
-      "date": "2026-12-22"
+      "source": "Opera Today",
+      "title": "A Blistering Performance of Kaija Saariaho’s Adriana Mater from English National Opera",
+      "url": "https://operatoday.com/2026/12/a-blistering-performance-of-kaija-saariahos-adriana-mater-from-english-national-opera/",
+      "date": "2026-12-08"
     },
     {
-      "source": "OperaWire",
-      "title": "Andrea Bocelli’s North American Winter Tour 2026 Review: Romanza’s 30th Anniversary",
-      "url": "https://operawire.com/andrea-bocellis-north-american-winter-tour-2026-review-romanzas-30th-anniversary/",
-      "date": "2026-12-22"
+      "source": "Opera Today",
+      "title": "A New Production of Un ballo in maschera for The Royal Opera House is Farcical in More Ways Than One",
+      "url": "https://operatoday.com/2026/12/a-new-production-of-un-ballo-in-maschera-for-the-royal-opera-house-is-farcical-in-more-ways-than-one/",
+      "date": "2026-12-02"
     },
     {
-      "source": "Forum Opéra",
-      "title": "Elīna Garanča : « Un jour, on se dit qu’on en a assez »",
-      "url": "https://www.forumopera.com/breve/elina-garanca-un-jour-on-se-dit-quon-en-a-assez/",
-      "date": "2026-12-22"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Anarchy at the Opéra de Paris",
-      "url": "https://slippedisc.com/2026/12/anarchy-at-the-opera-de-paris/?utm_source=rss&utm_medium=rss&utm_campaign=anarchy-at-the-opera-de-paris",
-      "date": "2026-12-22"
-    },
-    {
-      "source": "Slipped Disc",
-      "title": "Brit baton quits",
-      "url": "https://slippedisc.com/2026/12/brit-baton-quits/?utm_source=rss&utm_medium=rss&utm_campaign=brit-baton-quits",
-      "date": "2026-12-22"
+      "source": "Opera Today",
+      "title": "Renunciation and Renewal in Chausson’s Le roi Arthus at Frankfurt",
+      "url": "https://operatoday.com/2026/12/renunciation-and-renewal-in-chaussons-le-roi-arthus-at-frankfurt/",
+      "date": "2026-12-02"
     }
   ],
   "schedule_updates": [
-    {
-      "date": "2026-12-23",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "巴黎歌剧院",
-      "title": "Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille",
-      "url": "https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "苏黎世歌剧院",
-      "title": "La traviata (Giuseppe Verdi)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
-    },
     {
       "date": "2026-12-24",
       "house": "伦敦皇家歌剧院",
@@ -213,6 +159,54 @@
       "house": "苏黎世歌剧院",
       "title": "Romeo und Julia (Cathy Marston)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/"
+    },
+    {
+      "date": "2026-12-27",
+      "house": "维也纳国家歌剧院",
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/"
+    },
+    {
+      "date": "2026-12-27",
+      "house": "苏黎世歌剧院",
+      "title": "Die lustige Witwe",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/"
+    },
+    {
+      "date": "2026-12-27",
+      "house": "苏黎世歌剧院",
+      "title": "Romeo und Julia (Cathy Marston)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/"
+    },
+    {
+      "date": "2026-12-28",
+      "house": "维也纳国家歌剧院",
+      "title": "Swan Lake (Rudolf Nurejew)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-28/"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "维也纳国家歌剧院",
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "苏黎世歌剧院",
+      "title": "La traviata (Giuseppe Verdi)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
     }
   ],
   "artists": [
@@ -281,6 +275,12 @@
       "category": "歌唱家",
       "mentions": [
         {
+          "type": "新闻",
+          "title": "Swiss madam",
+          "url": "https://pbx.fm/2djh",
+          "date": "2026-12-23T14:00:10+00:00"
+        },
+        {
           "type": "演出",
           "title": "Diana Damrau",
           "url": "https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-diana-damrau",
@@ -308,54 +308,6 @@
     }
   ],
   "upcoming_7": [
-    {
-      "date": "2026-12-23",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "维也纳国家歌剧院",
-      "title": "Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,\n        \n    \n\n    \n        \n            Gerald  Resch)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "维也纳国家歌剧院",
-      "title": "La Damnation de Faust (Hector Berlioz)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "米兰斯卡拉歌剧院",
-      "title": "The Nutcracker (Rudolf Nureyev)",
-      "url": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "巴黎歌剧院",
-      "title": "Cours public du Ballet de l’Opéra de Paris — sur la scène de l'Opéra Bastille",
-      "url": "https://www.operadeparis.fr/saison-26-27/ballet/cours-public-du-ballet-de-lopera-de-paris"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "苏黎世歌剧院",
-      "title": "Musikalischer Adventskalender",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/musikalischer_adventskalender/"
-    },
-    {
-      "date": "2026-12-23",
-      "house": "苏黎世歌剧院",
-      "title": "La traviata (Giuseppe Verdi)",
-      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
-    },
     {
       "date": "2026-12-24",
       "house": "伦敦皇家歌剧院",
@@ -397,6 +349,54 @@
       "house": "苏黎世歌剧院",
       "title": "Romeo und Julia (Cathy Marston)",
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/"
+    },
+    {
+      "date": "2026-12-27",
+      "house": "维也纳国家歌剧院",
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/"
+    },
+    {
+      "date": "2026-12-27",
+      "house": "苏黎世歌剧院",
+      "title": "Die lustige Witwe",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/"
+    },
+    {
+      "date": "2026-12-27",
+      "house": "苏黎世歌剧院",
+      "title": "Romeo und Julia (Cathy Marston)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/"
+    },
+    {
+      "date": "2026-12-28",
+      "house": "维也纳国家歌剧院",
+      "title": "Swan Lake (Rudolf Nurejew)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-28/"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "伦敦皇家歌剧院",
+      "title": "The Nutcracker",
+      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "维也纳国家歌剧院",
+      "title": "La Damnation de Faust (Hector Berlioz)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Otello (Giuseppe Verdi)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+    },
+    {
+      "date": "2026-12-29",
+      "house": "苏黎世歌剧院",
+      "title": "La traviata (Giuseppe Verdi)",
+      "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
     }
   ]
 }
