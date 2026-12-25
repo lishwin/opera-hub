@@ -1,24 +1,12 @@
 {
-  "updated_at": "2026-12-24T07:01:44+00:00",
+  "updated_at": "2026-12-25T07:22:20+00:00",
   "stats": {
     "houses": 14,
-    "performances": 811,
+    "performances": 857,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-24",
-      "house": "伦敦皇家歌剧院",
-      "title": "The Nutcracker",
-      "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
-    },
-    {
-      "date": "2026-12-24",
-      "house": "维也纳国家歌剧院",
-      "title": "geschlossen",
-      "url": ""
-    },
     {
       "date": "2026-12-25",
       "house": "维也纳国家歌剧院",
@@ -410,6 +398,12 @@
       "url": "https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/"
     },
     {
+      "date": "2027-01-09",
+      "house": "芝加哥抒情歌剧院",
+      "title": "Rising Stars in Concert 2027",
+      "url": "https://www.lyricopera.org/shows/upcoming/2026-27/rising-stars-in-concert-27/"
+    },
+    {
       "date": "2027-01-10",
       "house": "维也纳国家歌剧院",
       "title": "JUBILÄUMS­KONZERT",
@@ -486,6 +480,12 @@
       "house": "伦敦皇家歌剧院",
       "title": "The Nutcracker",
       "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright"
+    },
+    {
+      "date": "2027-01-12",
+      "house": "维也纳国家歌剧院",
+      "title": "Ludwig van Beethoven Fidelio (Ludwig van Beethoven)",
+      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-12/"
     }
   ]
 }
