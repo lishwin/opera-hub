@@ -1,18 +1,12 @@
 {
-  "updated_at": "2026-12-25T07:22:20+00:00",
+  "updated_at": "2026-12-26T06:59:09+00:00",
   "stats": {
     "houses": 14,
-    "performances": 857,
+    "performances": 856,
     "news": 300,
     "artists": 9
   },
   "upcoming_30": [
-    {
-      "date": "2026-12-25",
-      "house": "维也纳国家歌剧院",
-      "title": "Georges Bizet Les Pêcheurs de perles (Georges Bizet)",
-      "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/"
-    },
     {
       "date": "2026-12-26",
       "house": "维也纳国家歌剧院",
@@ -486,6 +480,12 @@
       "house": "维也纳国家歌剧院",
       "title": "Ludwig van Beethoven Fidelio (Ludwig van Beethoven)",
       "url": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-12/"
+    },
+    {
+      "date": "2027-01-12",
+      "house": "米兰斯卡拉歌剧院",
+      "title": "Symphony Concerts B Alexander Soddy / Leonidas Kavakos (Symphony Concerts B)",
+      "url": "https://www.teatroallascala.org/en/season/2026-2027/concerts/symphony-concerts/alexander-soddy-beethoven-shostakovich.html"
     }
   ]
 }
