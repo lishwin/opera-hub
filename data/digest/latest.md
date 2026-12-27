@@ -1,30 +1,28 @@
-📰 歌剧日报 · 2026-12-26
+📰 歌剧日报 · 2026-12-27
 
 ▍今日要闻
-- MOZART, Die Zauberflöte – Baden-Baden ｜ Forum Opéra  https://www.forumopera.com/spectacle/mozart-die-zauberflote-baden-baden/
-- Discothèque idéale : Mozart – Lucio Silla (Harnoncourt, Teldec – 1990) ｜ Forum Opéra  https://www.forumopera.com/breve/discotheque-ideale-mozart-lucio-silla-harnoncourt-teldec-1990/
-- The girls are fighting… again ｜ Parterre Box  https://pbx.fm/2dsw
-- Teatro alla Scala 2026-27 Review: Otello ｜ OperaWire  https://operawire.com/teatro-alla-scala-2026-27-review-otello/
-- Eyra Norman, Reine d’un soir… et des suivants ｜ Forum Opéra  https://www.forumopera.com/breve/eyra-norman-reine-dun-soir-devenue-reine-de-la-nuit/
-- Sonya Yoncheva on Diversifying Her Career & Picking Her Roles ｜ OperaWire  https://operawire.com/sonya-yoncheva-on-diversifying-her-career-picking-her-roles/
-- Nicola Benois : une dernière Tosca pour Callas ｜ Forum Opéra  https://www.forumopera.com/breve/la-tosca-que-callas-ne-chanta-pas/
+- Aryeh Nussbaum Cohen & Chelsea Zurflüh Lead Dutch National Opera’s ‘Orfeo ed Euridice’ ｜ OperaWire  https://operawire.com/aryeh-nussbaum-cohen-chelsea-zurfluh-lead-dutch-national-operas-orfeo-ed-euridice/
+- Heartbeat Opera to Present New Adaptation of ‘Rusalka’ ｜ OperaWire  https://operawire.com/heartbeat-opera-to-present-new-adaptation-of-rusalka/
+- International Conductors Guild’s 2027 Conference to Take Place in Stuttgart ｜ OperaWire  https://operawire.com/international-conductors-guilds-2027-conference-to-take-place-in-stuttgart/
+- STRADELLA, San Giovanni Battista ｜ Forum Opéra  https://www.forumopera.com/cd-dvd-livre/san-giovanni-battista-dalessandro-stradella/
+- Discothèque idéale : Cavalli – La Calisto (Jacobs, Harmonia Mundi – 1995) ｜ Forum Opéra  https://www.forumopera.com/breve/discotheque-ideale-cavalli-la-calisto-jacobs-harmonia-mundi-1995/
+- San Diego Opera Announces Finalists for Forbes Prize ｜ OperaWire  https://operawire.com/san-diego-opera-announces-finalists-for-forbes-prize/
+- Aušrinė Stundytė Leads Polish National Opera’s ‘Káťa Kabanova’ ｜ OperaWire  https://operawire.com/ausrine-stundyte-leads-polish-national-operas-kata-kabanova/
+- Obituary: President of the Festival Perelada Isabel Suqué Dies at 68 ｜ OperaWire  https://operawire.com/obituary-president-of-the-festival-perelada-isabel-suque-dies-at-68/
+- Obituary: Belgian Tenor Zeger Vandersteene Dies at 86 ｜ OperaWire  https://operawire.com/obituary-belgian-tenor-zeger-vandersteene-dies-at-86/
+- Best of 2026: Most Read Articles on OperaWire This Year ｜ OperaWire  https://operawire.com/best-of-2026-most-read-articles-on-operawire-this-year/
+- Obituary: Houston Grand Opera Board Member Margaret Alkek Williams Dies at 91 ｜ OperaWire  https://operawire.com/obituary-houston-grand-opera-board-member-margaret-alkek-williams-dies-at-91/
+- Karine Deshayes Joins TACT Artists Management ｜ OperaWire  https://operawire.com/karine-deshayes-joins-tact-artists-management/
+- Don Pasquale at Lyric Opera of Chicago ｜ Opera Today  https://operatoday.com/2026/12/don-pasquale-at-lyric-opera-of-chicago/
+- À Florence, Jessica Pratt a des ailes ｜ Forum Opéra  https://www.forumopera.com/breve/a-florence-jessica-pratt-a-des-ailes/
+- Peralada perd sa présidente, Isabel Suqué Mateu ｜ Forum Opéra  https://www.forumopera.com/breve/peralada-perd-sa-presidente-isabel-suque-mateu/
+- Teleport me back to Maria Caniglia in La fanciulla del West ｜ Parterre Box  https://pbx.fm/2dey
+- Barcelone : le Liceu prend le large ｜ Forum Opéra  https://www.forumopera.com/breve/barcelone-le-liceu-prend-le-large/
 - Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra ｜ Opera Today  https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/
 - Jenůfa at the Met ｜ Opera Today  https://operatoday.com/2026/12/jenufa-at-the-met/
 - A Blistering Performance of Kaija Saariaho’s Adriana Mater from English National Opera ｜ Opera Today  https://operatoday.com/2026/12/a-blistering-performance-of-kaija-saariahos-adriana-mater-from-english-national-opera/
-- A New Production of Un ballo in maschera for The Royal Opera House is Farcical in More Ways Than One ｜ Opera Today  https://operatoday.com/2026/12/a-new-production-of-un-ballo-in-maschera-for-the-royal-opera-house-is-farcical-in-more-ways-than-one/
-- Renunciation and Renewal in Chausson’s Le roi Arthus at Frankfurt ｜ Opera Today  https://operatoday.com/2026/12/renunciation-and-renewal-in-chaussons-le-roi-arthus-at-frankfurt/
 
 ▍排期更新
-- 2026-12-26 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-26/
-- 2026-12-26 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/
-- 2026-12-26 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
-- 2026-12-26 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
 - 2026-12-27 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/
 - 2026-12-27 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
 - 2026-12-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
@@ -36,6 +34,10 @@
 - 2026-12-30 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
 - 2026-12-30 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2026-12-30 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-30/
+- 2026-12-30 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-31 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-31 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/
+- 2026-12-31 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -55,16 +57,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-26 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
-        
-    
-
-    
-        
-            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-26/
-- 2026-12-26 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/
-- 2026-12-26 苏黎世歌剧院：Manon Lescaut (Giacomo Puccini AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/manon-lescaut/
-- 2026-12-26 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
 - 2026-12-27 维也纳国家歌剧院：La Damnation de Faust (Hector Berlioz)  https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/
 - 2026-12-27 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
 - 2026-12-27 苏黎世歌剧院：Romeo und Julia (Cathy Marston)  https://www.opernhaus.ch/spielplan/kalendarium/romeo-und-julia-1/
@@ -76,3 +68,7 @@
 - 2026-12-30 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
 - 2026-12-30 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2026-12-30 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-30/
+- 2026-12-30 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2026-12-31 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2026-12-31 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/
+- 2026-12-31 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
