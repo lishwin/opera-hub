@@ -129,7 +129,7 @@
         "date": "2026-12-20T03:04:41+00:00"
       }
     ],
-    "last_updated": "2026-12-28T07:43:38+00:00"
+    "last_updated": "2026-12-29T07:55:18+00:00"
   },
   {
     "id": "riccardo-muti",
@@ -225,7 +225,7 @@
         "date": "2026-12-11T01:56:10+00:00"
       }
     ],
-    "last_updated": "2026-12-28T07:43:38+00:00"
+    "last_updated": "2026-12-29T07:55:18+00:00"
   },
   {
     "id": "diana-damrau",
@@ -259,9 +259,15 @@
         "title": "Swiss madam",
         "url": "https://pbx.fm/2djh",
         "date": "2026-12-23T14:00:10+00:00"
+      },
+      {
+        "type": "新闻",
+        "title": "Diana Damrau, enfin Veuve joyeuse !",
+        "url": "https://www.forumopera.com/breve/diana-damrau-enfin-veuve-joyeuse/",
+        "date": "2026-12-28T15:20:30+00:00"
       }
     ],
-    "last_updated": "2026-12-28T07:43:38+00:00"
+    "last_updated": "2026-12-29T07:55:18+00:00"
   },
   {
     "id": "piotr-beczala",
@@ -297,7 +303,7 @@
         "date": "2026-12-25T04:51:16+00:00"
       }
     ],
-    "last_updated": "2026-12-28T07:43:38+00:00"
+    "last_updated": "2026-12-29T07:55:18+00:00"
   },
   {
     "id": "antonio-pappano",
@@ -423,7 +429,7 @@
         "date": "2023-06-13T10:06:30+00:00"
       }
     ],
-    "last_updated": "2026-12-28T07:43:38+00:00"
+    "last_updated": "2026-12-29T07:55:18+00:00"
   },
   {
     "id": "dmitri-tcherniakov",
