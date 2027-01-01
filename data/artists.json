@@ -129,7 +129,7 @@
         "date": "2026-12-20T03:04:41+00:00"
       }
     ],
-    "last_updated": "2026-12-31T07:41:31+00:00"
+    "last_updated": "2027-01-01T07:53:26+00:00"
   },
   {
     "id": "riccardo-muti",
@@ -225,7 +225,7 @@
         "date": "2026-12-11T01:56:10+00:00"
       }
     ],
-    "last_updated": "2026-12-31T07:41:31+00:00"
+    "last_updated": "2027-01-01T07:53:26+00:00"
   },
   {
     "id": "diana-damrau",
@@ -267,7 +267,7 @@
         "date": "2026-12-28T15:20:30+00:00"
       }
     ],
-    "last_updated": "2026-12-31T07:41:31+00:00"
+    "last_updated": "2027-01-01T07:53:26+00:00"
   },
   {
     "id": "piotr-beczala",
@@ -301,9 +301,15 @@
         "title": "Aleksandra Kurzak : « Varsovie vous aime ! »",
         "url": "https://www.forumopera.com/breve/aleksandra-kurzak-enfin-halka/",
         "date": "2026-12-25T04:51:16+00:00"
+      },
+      {
+        "type": "演出",
+        "title": "Solokonzert Piotr Beczała & Luca Salsi",
+        "url": "https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-03-02/",
+        "date": "2027-03-02"
       }
     ],
-    "last_updated": "2026-12-31T07:41:31+00:00"
+    "last_updated": "2027-01-01T07:53:26+00:00"
   },
   {
     "id": "antonio-pappano",
@@ -429,7 +435,7 @@
         "date": "2023-06-13T10:06:30+00:00"
       }
     ],
-    "last_updated": "2026-12-31T07:41:31+00:00"
+    "last_updated": "2027-01-01T07:53:26+00:00"
   },
   {
     "id": "dmitri-tcherniakov",

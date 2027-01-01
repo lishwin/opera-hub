@@ -1,34 +1,28 @@
-📰 歌剧日报 · 2026-12-31
+📰 歌剧日报 · 2027-01-01
 
 ▍今日要闻
-- Capodanno à la Fenice : de luxueux débuts pour la nouvelle année ｜ Forum Opéra  https://www.forumopera.com/breve/capodanno-a-la-fenice-de-luxueux-debuts-pour-la-nouvelle-annee/
-- Wiener Staatsoper to Broadcast ‘Die Fledermaus’ with Julia Kleiter & Patricia Nolz ｜ OperaWire  https://operawire.com/wiener-staatsoper-to-broadcast-die-fledermaus-with-julia-kleiter-patricia-nolz/
-- Pene Pati et Amina Edris en récital – Gstaad ｜ Forum Opéra  https://www.forumopera.com/spectacle/pene-pati-et-amina-edris-en-recital-gstaad/
-- OFFENBACH, La Périchole – Marseille ｜ Forum Opéra  https://www.forumopera.com/spectacle/offenbach-la-perichole-marseille/
-- Unusual suspects par Alexandre Baldo ｜ Forum Opéra  https://www.forumopera.com/cd-dvd-livre/unusual-suspects-par-alexandre-baldo/
-- Obituary: Tenor Harry Theyard Dies at 74 ｜ OperaWire  https://operawire.com/obituary-tenor-harry-theyard-dies-at-74/
-- Obituary: Former Vienna Boys Choir Artistic Director Peter Marschik Dies at 68 ｜ OperaWire  https://operawire.com/obituary-former-vienna-boys-choir-artistic-director-peter-marschik-dies-at-68/
-- Obituary: Baritone Andrew Schroeder Dies at 59 ｜ OperaWire  https://operawire.com/obituary-baritone-andrew-schroeder-dies-at-59/
-- Obituary: Soprano Natacha Finette-Constantin Dies at 46 ｜ OperaWire  https://operawire.com/obituary-soprano-natacha-finette-constantin-dies-at-46/
-- Cast Change: Nicholas Brownlee Joins Tiroler Festspiele’s ‘Anna Bolena’ ｜ OperaWire  https://operawire.com/cast-change-nicholas-brownlee-joins-tiroler-festpieles-anna-bolena/
-- Obituary: Australian Tenor Gregory Dempsey Dies at 95 ｜ OperaWire  https://operawire.com/obituary-australian-tenor-gregory-dempsey-dies-at-95/
-- Obituary: Russian Bass Alexander Anisimov Dies at 67 ｜ OperaWire  https://operawire.com/obituary-russian-bass-alexander-anisimov-dies-at-67/
-- Putin Supporter Hibla Gerzmava Goes Viral for Holding Vladimir Putin During Award Ceremony ｜ OperaWire  https://operawire.com/putin-supporter-hibla-gerzmava-goes-viral-for-holding-vladimir-putin-during-award-ceremony/
-- Teatro Real de Madrid 2026-27 Review: Simon Boccanegra (Cast A) ｜ OperaWire  https://operawire.com/teatro-real-de-madrid-2026-27-review-simon-boccanegra-cast-a/
-- Il fait toujours aussi froid : Klaus Nomi, chanteur du troisième type ｜ Forum Opéra  https://www.forumopera.com/breve/il-fait-toujours-aussi-froid-klaus-nomi-chanteur-du-troisieme-type/
-- Pour le réveillon, Peter Gelb sort une Minnie de sa manche ｜ Forum Opéra  https://www.forumopera.com/breve/pour-le-reveillon-peter-gelb-sort-une-minnie-de-sa-manche/
-- Sad death of French-based soprano, 45 ｜ Slipped Disc  https://slippedisc.com/2026/12/sudden-death-of-french-based-soprano-45/?utm_source=rss&utm_medium=rss&utm_campaign=sudden-death-of-french-based-soprano-45
-- An American baritone dies at 59 ｜ Slipped Disc  https://slippedisc.com/2026/12/an-american-baritone-dies-at-59/?utm_source=rss&utm_medium=rss&utm_campaign=an-american-baritone-dies-at-59
-- Concert du Nouvel An : à Vienne, le silence se demande de vive voix ｜ Forum Opéra  https://www.forumopera.com/breve/concert-du-nouvel-an-a-vienne-le-silence-se-demande-de-vive-voix/
+- Kathleen Battle, une voix pour le Nouvel An ｜ Forum Opéra  https://www.forumopera.com/breve/kathleen-battle-un-printemps-qui-dure-depuis-quarante-ans/
+- Greek Composer-Librettist Panagiotis Karousos Publishes ‘The Dawn of Civilization’ Librettos & Scores ｜ OperaWire  https://operawire.com/greek-composer-librettist-panagiotis-karousos-publishes-the-dawn-of-civilization-librettos-scores/
+- Paris Opera Academy to Present ‘Un Air d’Italie’ ｜ OperaWire  https://operawire.com/paris-opera-academy-to-present-un-air-ditalie/
+- ‘The 3 Bitcoin Opera’ Creator’ Claudix Vanesix Announces Gallery Residency at Artivistas in Paris ｜ OperaWire  https://operawire.com/the-3-bitcoin-opera-creator-claudix-vanesix-announces-gallery-residency-at-artivistas-in-paris/
+- Pene Pati Receives Major Award in New Zealand ｜ OperaWire  https://operawire.com/pene-pati-receives-major-award-in-new-zealand/
+- Montclaire State Cali Opera & University Symphony Orchestra to Present ‘Falstaff’ ｜ OperaWire  https://operawire.com/montclaire-state-cali-opera-university-symphony-orchestra-to-present-falstaff/
+- Martinville to Release ‘Ay! Rachel’ Opera-Film ｜ OperaWire  https://operawire.com/martinville-to-release-ay-rachel-opera-film/
+- Korean National Opera & National Library of Korea Announce Partnership ｜ OperaWire  https://operawire.com/korean-national-opera-national-library-of-korea-announce-partnership/
+- Attic Opera to Open 2027 With ‘Fandangos (And French Soaps)’ ｜ OperaWire  https://operawire.com/attic-opera-to-open-2027-with-fandangos-and-french-soaps/
+- Estonia, Latvia & Lithuania to Boycott Vienna Philharmonic’s New Year’s Concert ｜ OperaWire  https://operawire.com/estonia-latvia-lithuania-to-boycott-vienna-philharmonics-new-years-concert/
+- Forum Opéra : la rétrospective 2026 ｜ Forum Opéra  https://www.forumopera.com/breve/__trashed-7/
+- In Munich a conductor falls ill, a pianist steps up ｜ Slipped Disc  https://slippedisc.com/2026/12/in-munich-a-conductor-falls-ill-a-pianist-steps-up/?utm_source=rss&utm_medium=rss&utm_campaign=in-munich-a-conductor-falls-ill-a-pianist-steps-up
+- À Vienne, on réveillonne toujours chez le prince Orlofsky ｜ Forum Opéra  https://www.forumopera.com/breve/a-vienne-on-reveillonne-toujours-chez-le-prince-orlofsky/
+- The US government chemist who became a Wagnerian heldentenor ｜ Slipped Disc  https://slippedisc.com/2026/12/the-us-government-chemist-who-became-a-wagnerian-heldentenor/?utm_source=rss&utm_medium=rss&utm_campaign=the-us-government-chemist-who-became-a-wagnerian-heldentenor
+- The Met’s new Minnie is no mouse ｜ Slipped Disc  https://slippedisc.com/2026/12/the-mets-new-minnie-is-no-mouse/?utm_source=rss&utm_medium=rss&utm_campaign=the-mets-new-minnie-is-no-mouse
+- Baritone becomes Sir Rod ｜ Slipped Disc  https://slippedisc.com/2026/12/baritone-becomes-sir-rod/?utm_source=rss&utm_medium=rss&utm_campaign=baritone-becomes-sir-rod
+- In Berlin, Christian Thielemann rewrites an epic film score ｜ Slipped Disc  https://slippedisc.com/2026/12/in-berlin-christian-thielemann-rewrites-an-epic-film-score/?utm_source=rss&utm_medium=rss&utm_campaign=in-berlin-christian-thielemann-rewrites-an-epic-film-score
 - Don Pasquale at Lyric Opera of Chicago ｜ Opera Today  https://operatoday.com/2026/12/don-pasquale-at-lyric-opera-of-chicago/
+- Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra ｜ Opera Today  https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/
+- Jenůfa at the Met ｜ Opera Today  https://operatoday.com/2026/12/jenufa-at-the-met/
 
 ▍排期更新
-- 2026-12-31 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-31 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/
-- 2026-12-31 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
-- 2026-12-31 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
-- 2026-12-31 悉尼歌剧院：New Year’s Eve Opera Gala 2026  https://www.sydneyoperahouse.com/opera/new-years-eve-opera-gala-2026
-- 2026-12-31 悉尼歌剧院：La Bohème on New Year’s Eve  https://www.sydneyoperahouse.com/opera-australia/2027-season/boheme-nye
 - 2027-01-01 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
 - 2027-01-01 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-01/
 - 2027-01-01 苏黎世歌剧院：Fuchs & Jordan  https://www.opernhaus.ch/spielplan/kalendarium/neujahrskonzert-1/
@@ -38,6 +32,18 @@
 - 2027-01-02 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-02/
 - 2027-01-02 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
 - 2027-01-02 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
+- 2027-01-02 苏黎世歌剧院：Fuchs & Jordan  https://www.opernhaus.ch/spielplan/kalendarium/neujahrskonzert-1/
+- 2027-01-02 悉尼歌剧院：La Bohème  https://www.sydneyoperahouse.com/opera-australia/2027-season/la-boheme
+- 2027-01-03 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2027-01-03/
+- 2027-01-03 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-03/
+- 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -54,15 +60,10 @@
   · Diana Damrau  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-diana-damrau
   · Diana Damrau (Recital subscription)  https://www.teatroallascala.org/en/season/2026-2027/concerts/voice-recital/diana-damrau.html
 - 彼得·贝恰拉（歌唱家）
+  · Solokonzert Piotr Beczała & Luca Salsi  https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-03-02/
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2026-12-31 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
-- 2026-12-31 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/
-- 2026-12-31 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
-- 2026-12-31 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
-- 2026-12-31 悉尼歌剧院：New Year’s Eve Opera Gala 2026  https://www.sydneyoperahouse.com/opera/new-years-eve-opera-gala-2026
-- 2026-12-31 悉尼歌剧院：La Bohème on New Year’s Eve  https://www.sydneyoperahouse.com/opera-australia/2027-season/boheme-nye
 - 2027-01-01 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
 - 2027-01-01 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-01/
 - 2027-01-01 苏黎世歌剧院：Fuchs & Jordan  https://www.opernhaus.ch/spielplan/kalendarium/neujahrskonzert-1/
@@ -72,3 +73,15 @@
 - 2027-01-02 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-02/
 - 2027-01-02 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
 - 2027-01-02 苏黎世歌剧院：Alice im Wunderland (Pierangelo Valtinoni)  https://www.opernhaus.ch/spielplan/kalendarium/alice-im-wunderland/
+- 2027-01-02 苏黎世歌剧院：Fuchs & Jordan  https://www.opernhaus.ch/spielplan/kalendarium/neujahrskonzert-1/
+- 2027-01-02 悉尼歌剧院：La Bohème  https://www.sydneyoperahouse.com/opera-australia/2027-season/la-boheme
+- 2027-01-03 维也纳国家歌剧院：Geheimmission Zauberflöte (Wolfgang Amadeus Mozart,
+        
+    
+
+    
+        
+            Gerald  Resch)  https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2027-01-03/
+- 2027-01-03 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-03/
+- 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
