@@ -1,33 +1,23 @@
-📰 歌剧日报 · 2027-01-01
+📰 歌剧日报 · 2027-01-02
 
 ▍今日要闻
-- Kathleen Battle, une voix pour le Nouvel An ｜ Forum Opéra  https://www.forumopera.com/breve/kathleen-battle-un-printemps-qui-dure-depuis-quarante-ans/
-- Greek Composer-Librettist Panagiotis Karousos Publishes ‘The Dawn of Civilization’ Librettos & Scores ｜ OperaWire  https://operawire.com/greek-composer-librettist-panagiotis-karousos-publishes-the-dawn-of-civilization-librettos-scores/
-- Paris Opera Academy to Present ‘Un Air d’Italie’ ｜ OperaWire  https://operawire.com/paris-opera-academy-to-present-un-air-ditalie/
-- ‘The 3 Bitcoin Opera’ Creator’ Claudix Vanesix Announces Gallery Residency at Artivistas in Paris ｜ OperaWire  https://operawire.com/the-3-bitcoin-opera-creator-claudix-vanesix-announces-gallery-residency-at-artivistas-in-paris/
-- Pene Pati Receives Major Award in New Zealand ｜ OperaWire  https://operawire.com/pene-pati-receives-major-award-in-new-zealand/
-- Montclaire State Cali Opera & University Symphony Orchestra to Present ‘Falstaff’ ｜ OperaWire  https://operawire.com/montclaire-state-cali-opera-university-symphony-orchestra-to-present-falstaff/
-- Martinville to Release ‘Ay! Rachel’ Opera-Film ｜ OperaWire  https://operawire.com/martinville-to-release-ay-rachel-opera-film/
-- Korean National Opera & National Library of Korea Announce Partnership ｜ OperaWire  https://operawire.com/korean-national-opera-national-library-of-korea-announce-partnership/
+- Salzbourg : Lukas Crepaz rempile, le Grosses Festspielhaus ferme ｜ Forum Opéra  https://www.forumopera.com/breve/salzbourg-lukas-crepaz-rempile-le-grosses-festspielhaus-demenage/
+- MAHLER, Symphonie n°2 « Résurrection » ｜ Forum Opéra  https://www.forumopera.com/cd-dvd-livre/mahler-symphonie-n2-resurrection/
+- Pene Pati décoré, Roderick Williams devient Sir ｜ Forum Opéra  https://www.forumopera.com/breve/pene-pati-decore-roderick-williams-devient-sir/
+- Just in: Emergency at Israeli Opera ｜ Slipped Disc  https://slippedisc.com/2027/01/just-in-emergency-at-israeli-opera/?utm_source=rss&utm_medium=rss&utm_campaign=just-in-emergency-at-israeli-opera
+- Partying with the Peter Gelbs ｜ Slipped Disc  https://slippedisc.com/2027/01/partying-with-the-peter-gelbs/?utm_source=rss&utm_medium=rss&utm_campaign=partying-with-the-peter-gelbs
+- La traviata : on redoute une deuxième vague ｜ Forum Opéra  https://www.forumopera.com/breve/la-traviata-on-redoute-une-deuxieme-vague/
+- Breaking: Who’s conducting the next New Year’s concert? ｜ Slipped Disc  https://slippedisc.com/2027/01/breaking-whos-conducting-the-next-new-years-concert/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-whos-conducting-the-next-new-years-concert
+- Pianist books national stadium for concerto premiere ｜ Slipped Disc  https://slippedisc.com/2027/01/pianist-books-national-statium-for-concerto-premiere/?utm_source=rss&utm_medium=rss&utm_campaign=pianist-books-national-statium-for-concerto-premiere
 - Attic Opera to Open 2027 With ‘Fandangos (And French Soaps)’ ｜ OperaWire  https://operawire.com/attic-opera-to-open-2027-with-fandangos-and-french-soaps/
-- Estonia, Latvia & Lithuania to Boycott Vienna Philharmonic’s New Year’s Concert ｜ OperaWire  https://operawire.com/estonia-latvia-lithuania-to-boycott-vienna-philharmonics-new-years-concert/
-- Forum Opéra : la rétrospective 2026 ｜ Forum Opéra  https://www.forumopera.com/breve/__trashed-7/
-- In Munich a conductor falls ill, a pianist steps up ｜ Slipped Disc  https://slippedisc.com/2026/12/in-munich-a-conductor-falls-ill-a-pianist-steps-up/?utm_source=rss&utm_medium=rss&utm_campaign=in-munich-a-conductor-falls-ill-a-pianist-steps-up
-- À Vienne, on réveillonne toujours chez le prince Orlofsky ｜ Forum Opéra  https://www.forumopera.com/breve/a-vienne-on-reveillonne-toujours-chez-le-prince-orlofsky/
-- The US government chemist who became a Wagnerian heldentenor ｜ Slipped Disc  https://slippedisc.com/2026/12/the-us-government-chemist-who-became-a-wagnerian-heldentenor/?utm_source=rss&utm_medium=rss&utm_campaign=the-us-government-chemist-who-became-a-wagnerian-heldentenor
-- The Met’s new Minnie is no mouse ｜ Slipped Disc  https://slippedisc.com/2026/12/the-mets-new-minnie-is-no-mouse/?utm_source=rss&utm_medium=rss&utm_campaign=the-mets-new-minnie-is-no-mouse
-- Baritone becomes Sir Rod ｜ Slipped Disc  https://slippedisc.com/2026/12/baritone-becomes-sir-rod/?utm_source=rss&utm_medium=rss&utm_campaign=baritone-becomes-sir-rod
-- In Berlin, Christian Thielemann rewrites an epic film score ｜ Slipped Disc  https://slippedisc.com/2026/12/in-berlin-christian-thielemann-rewrites-an-epic-film-score/?utm_source=rss&utm_medium=rss&utm_campaign=in-berlin-christian-thielemann-rewrites-an-epic-film-score
 - Don Pasquale at Lyric Opera of Chicago ｜ Opera Today  https://operatoday.com/2026/12/don-pasquale-at-lyric-opera-of-chicago/
 - Richard Strauss and Brahms with Simone Young and the Philharmonia Orchestra ｜ Opera Today  https://operatoday.com/2026/12/richard-strauss-and-brahms-with-simone-young-and-the-philharmonia-orchestra/
 - Jenůfa at the Met ｜ Opera Today  https://operatoday.com/2026/12/jenufa-at-the-met/
+- A Blistering Performance of Kaija Saariaho’s Adriana Mater from English National Opera ｜ Opera Today  https://operatoday.com/2026/12/a-blistering-performance-of-kaija-saariahos-adriana-mater-from-english-national-opera/
+- A New Production of Un ballo in maschera for The Royal Opera House is Farcical in More Ways Than One ｜ Opera Today  https://operatoday.com/2026/12/a-new-production-of-un-ballo-in-maschera-for-the-royal-opera-house-is-farcical-in-more-ways-than-one/
+- Renunciation and Renewal in Chausson’s Le roi Arthus at Frankfurt ｜ Opera Today  https://operatoday.com/2026/12/renunciation-and-renewal-in-chaussons-le-roi-arthus-at-frankfurt/
 
 ▍排期更新
-- 2027-01-01 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
-- 2027-01-01 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-01/
-- 2027-01-01 苏黎世歌剧院：Fuchs & Jordan  https://www.opernhaus.ch/spielplan/kalendarium/neujahrskonzert-1/
-- 2027-01-01 苏黎世歌剧院：La traviata (Giuseppe Verdi AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
-- 2027-01-01 悉尼歌剧院：Great Opera Hits 2027  https://www.sydneyoperahouse.com/opera-australia/2027-season/great-opera-hits-2027
 - 2027-01-02 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2027-01-02 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-02/
 - 2027-01-02 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
@@ -44,6 +34,11 @@
 - 2027-01-03 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-03/
 - 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
 - 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2027-01-03 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
+- 2027-01-03 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
+- 2027-01-04 维也纳国家歌剧院：Werther (Jules Massenet)  https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-04/
+- 2027-01-05 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2027-01-05 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-05/
 
 ▍艺术家动态
 - 基里尔·别特连科（指挥）
@@ -64,11 +59,6 @@
   · Piotr Beczała  https://www.operadeparis.fr/saison-26-27/concert-et-recital/recital-piotr-beczala
 
 ▍未来 7 天值得关注
-- 2027-01-01 伦敦皇家歌剧院：The Magic Flute  https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar
-- 2027-01-01 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-01/
-- 2027-01-01 苏黎世歌剧院：Fuchs & Jordan  https://www.opernhaus.ch/spielplan/kalendarium/neujahrskonzert-1/
-- 2027-01-01 苏黎世歌剧院：La traviata (Giuseppe Verdi AMAG Volksvorstellung)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
-- 2027-01-01 悉尼歌剧院：Great Opera Hits 2027  https://www.sydneyoperahouse.com/opera-australia/2027-season/great-opera-hits-2027
 - 2027-01-02 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
 - 2027-01-02 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-02/
 - 2027-01-02 米兰斯卡拉歌剧院：Otello (Giuseppe Verdi)  https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html
@@ -85,3 +75,8 @@
 - 2027-01-03 维也纳国家歌剧院：Die Fleder­maus (Johann Strauß)  https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-03/
 - 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
 - 2027-01-03 米兰斯卡拉歌剧院：The Nutcracker (Rudolf Nureyev)  https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html
+- 2027-01-03 苏黎世歌剧院：La traviata (Giuseppe Verdi)  https://www.opernhaus.ch/spielplan/kalendarium/la-traviata-1/
+- 2027-01-03 苏黎世歌剧院：Die lustige Witwe  https://www.opernhaus.ch/spielplan/kalendarium/die-lustige-witwe/
+- 2027-01-04 维也纳国家歌剧院：Werther (Jules Massenet)  https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-04/
+- 2027-01-05 伦敦皇家歌剧院：The Nutcracker  https://www.rbo.org.uk/production/the-nutcracker-peter-wright
+- 2027-01-05 维也纳国家歌剧院：Swan Lake (Rudolf Nurejew)  https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-05/
